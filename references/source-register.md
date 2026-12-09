@@ -1,162 +1,215 @@
 # Source register: IFRS 18 transition, Saher Distributors Limited
 
-Last updated for Draft 3 of `paper/ifrs18-paper.md`. Draft 3 checks were run on 8–9 December 2026 (UTC); the paper date stays 8 December 2026. Local copies sit in `Sources/`. The root `.gitignore` lists `/Sources/`; files committed before that entry was added stay tracked until they are removed from the Git index.
+Updated for Draft 4 of `paper/ifrs18-paper.md`. The Draft 4 checks were run on 9 December 2026 (UTC). The paper stays dated 8 December 2026 and reports the status of pending items at that date. Local copies sit in `Sources/`.
 
-"Fetch tool" below means a tool that retrieves the page and returns a summary written by a small model. It does not return the page text, and it sometimes serves a stored copy. A fetch-tool check therefore confirms substance, dates and numbering, not exact wording.
+## How each check was made
 
-## Reference numbers: Draft 2 to Draft 3
-
-| Draft 2 | Source | Draft 3 |
-|---|---|---|
-| R1–R6 | IFRS 18, IAS 7, IAS 34, SECP S.R.O., ICAP report, Assignment | R1–R6, unchanged |
-| R7 | IFRS Foundation news release, 9 April 2024 | Not cited. Replaced by the Effects Analysis, p. 3 (new R7) |
-| R8 | IFRIC Update November 2026 | R9 |
-| R9 | Agenda Decision: Scope of the Requirement to Disclose Expenses by Nature | Not cited. Sentence dropped; ¶83 is cited directly |
-| R10 | Tentative agenda decision page, public communications | Not cited. Replaced by the dated IFRIC Update June 2026, pp. 4–5 (new R8) |
-| R11 | IASB Update July 2026 | R10 |
-| R12 | Project page, taxes that are not IAS 12 income taxes | Not cited. Replaced by the dated IASB Update September 2026 (new R11) |
-| R13 | IFRIC Update March 2026 | R13, unchanged |
-| R14 | IASB meeting page, December 2026 | R14, unchanged |
-| – | EY, *Applying IFRS: A closer look at IFRS 18* (Updated April 2026) | New R12, secondary guidance |
-| – | IASB Update April 2026 | New R15 |
-
-## A. Sources cited in the paper
-
-| Ref | Source | Issuing body | Date | URL | Local copy | How it was read | Pinpoints used | Limits |
-|---|---|---|---|---|---|---|---|---|
-| R1 | IFRS 18 *Presentation and Disclosure in Financial Statements*, 2026 issued text | IFRS Foundation (IASB) | Issued April 2024; 2026 edition | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html | `1 - ifrs-18-presentation-and-disclosure-in-financial-statements -DEC 02.pdf` (78 pp, printed pp. A999–A1075) | Local PDF, full text of each cited paragraph. Online page reached through the fetch tool (¶52 and ¶69 checked) | See section C | No Basis for Conclusions or Illustrative Examples in the local copy |
-| R2 | IAS 7 *Statement of Cash Flows*, 2026 issued text | IFRS Foundation (IASB) | 2026 edition | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html | `ias7.html` | Word for word from the local copy; fetch-tool reads of the online page agree | ¶18(b), ¶20, ¶31, ¶33A, ¶34A–34B, ¶64 | The local file carries no source URL |
-| R3 | IAS 34 *Interim Financial Reporting*, 2026 issued text | IFRS Foundation (IASB) | 2026 edition | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html | `ias34.html`; second save `ias34x.html` | Word for word from the local copy; fetch-tool reads of the online page agree; see section E | ¶10, ¶16A lead-in, ¶16A(a), ¶16A(m), ¶20(b), ¶61 | See section E for the access gap |
-| R4 | S.R.O. 2444(I)/2025, Adoption of IFRS 18 and IFRS 19 | Securities and Exchange Commission of Pakistan | 12 December 2025; posted 18 December 2025 | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ | `5 - SECP - SRO-2444-of-2025-Adoption-of-IFRS-18-and-IFRS-19 - DEC 02 (Dec 12 2025).pdf` (1 page, signed) | Local PDF, full text. Official page opened in the desktop app's browser | p. 1 | Local file matches the official attachment by name and size (153.35 KB) only. No Gazette copy seen |
-| R5 | Reports of the Boards 2025 (Annual Report 2025), Report of the Accounting Standards Board | Institute of Chartered Accountants of Pakistan | 2025 | https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf | `3 - ICAP - Reports-of-the-Boards-2025 - DEC 02.pdf` (14 pp; printed pp. 162–174 after a cover) | Local PDF, full text. URL opened through the fetch tool; it shows the IFRS 18 section on printed pp. 162–163 | Printed pp. 162–163 (PDF pp. 2–3) | The report predates the S.R.O. |
-| R6 | Graded Assignment 1, IFRS 18 Transition: Assignment Brief and Rubric, v1.3 | Institute of Chartered Accountants of Pakistan | November 2026 | No public URL | `9 - ICAP_Assignment_1_IFRS18_Brief_and_Rubric - Dec 01.pdf` (18 pp) | Local PDF, full text | pp. 5–7 (Saher's facts and figures) | Course document |
-| R7 | Effects Analysis: IFRS 18 *Presentation and Disclosure in Financial Statements* | International Accounting Standards Board | April 2024 | https://www.ifrs.org/content/dam/ifrs/publications/amendments/english/2024/effect-analysis-ifrs18-april2024.pdf | None | Fetch tool | p. 3 | See section F |
-| R8 | IFRIC Update June 2026 (PDF) | IFRS Interpretations Committee | Meeting of 16–17 June 2026 | https://www.ifrs.org/content/dam/ifrs/meetings/2026/september/ifric/ap1-ifric-update-june-2026.pdf | None | Fetch tool | pp. 4–5, tentative agenda decision on public communications (Agenda Paper 3) | Tentative. The URL path files the PDF with the Committee's September 2026 meeting papers |
-| R9 | IFRIC Update November 2026 | IFRS Interpretations Committee | Meeting of 24–25 November 2026 | https://www.ifrs.org/news-and-events/updates/ifric/2026/ifric-update-november-2026/ | None | Fetch tool, two reads | Item on public communications (Agenda Paper 9), under "Agenda decisions for the IASB's consideration" | Not final until the IASB has considered it. The page shows no publication date |
-| R10 | IASB Update July 2026 | International Accounting Standards Board | Meeting of 21 July 2026 | https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-july-2026/ | None | Fetch tool, re-read for Draft 3 (stored copy retrieved 8 December 2026) | Item on taxes that are not IAS 12 income taxes (Agenda Papers 12A–12C) | Tentative IASB decisions |
-| R11 | IASB Update September 2026 | International Accounting Standards Board | Meeting of 22–23 September 2026 | https://www.ifrs.org/content/ifrs/home/news-and-events/updates/iasb/2026/iasb-update-september-2026.html | None | Fetch tool | Item of 23 September on taxes that are not IAS 12 income taxes | Agenda paper number not recorded |
-| R12 | *Applying IFRS: A closer look at IFRS 18* (Updated April 2026) | EY | April 2026 | https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf#page=129 | None | Fetch tool | Question 4-6, printed p. 128 (PDF p. 129) | Secondary guidance. EY's view, not an IASB text |
-| R13 | IFRIC Update March 2026 | IFRS Interpretations Committee | Meeting of 17–18 March 2026 | https://www.ifrs.org/news-and-events/updates/ifric/2026/ifric-update-march-2026/ | None | Fetch tool, re-read for Draft 3 (stored copy retrieved 8 December 2026) | Agenda Paper 9A item | Cited in the end matter only |
-| R14 | IASB meeting, December 2026: agenda and papers | International Accounting Standards Board | 7–9 December 2026 | https://www.ifrs.org/news-and-events/calendar/2026/december/international-accounting-standards-board/ | None | Fetch tool, re-read for Draft 3 (stored copy retrieved 9 December 2026, 03:49 UTC) | Agenda Papers 12A and 12B | Cited in the end matter only. No outcome shown |
-| R15 | IASB Update April 2026 | International Accounting Standards Board | Meeting of 20–22 April 2026 | https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-april-2026/ | None | Fetch tool | Agenda Papers 12A–12F item | Cited in the end matter only |
-
-## B. Consulted and not cited
-
-| Source | Why it is not cited |
+| Level | Meaning |
 |---|---|
-| IFRS 18, Appendix D *Amendments to other IFRS Accounting Standards*, as issued April 2024 (IFRS Foundation). Read from a copy hosted at https://service.betterregulation.com/sites/default/files/iasb-ifrs18-APP%20D.pdf | Used only to verify IAS 34; see section E. Not on ifrs.org and not in `Sources/` |
-| IFRS Foundation news release, 9 April 2024 https://www.ifrs.org/news-and-events/news/2024/04/new-ifrs-accounting-standard-will-aid-investor-analysis-of-companies-financial-performance/ | Cited in Draft 2 as R7 for the IASB's reasons. Replaced by the Effects Analysis, p. 3, which gives a page |
-| Agenda Decision: Scope of the Requirement to Disclose Expenses by Nature (IFRS 18), April 2026 https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/2026/scope-of-the-requirement-to-disclose-expenses-by-nature-apr-26.pdf | Cited in Draft 2 as R9. Dropped in Draft 3 to stay within the word limit; the by-nature note rests on IFRS 18 ¶82–83. The IASB Update April 2026 lists it (Agenda Paper 12E) among the decisions to which the IASB did not object |
-| Tentative agenda decision page, Management-defined Performance Measures—Public Communications (IFRS 18) https://www.ifrs.org/content/ifrs/home/projects/work-plan/management-defined-performance-measures-public-communications-ifrs-18/tads-and-cls.html | Cited in Draft 2 as R10. Replaced by the dated IFRIC Update June 2026, pp. 4–5 |
-| Project page: Presentation of Taxes or Other Charges that Are Not Tax Expense or Tax Income Applying IAS 12 (IFRS 18) https://www.ifrs.org/projects/work-plan/presentation-taxes-other-changes-not-income-taxes-scope-ias-12-ifrs-18/ | Cited in Draft 2 as R12. Replaced by the dated IASB Update September 2026 |
-| Tentative Agenda Decision: Presentation of Operating Expenses (IFRS 18), June 2026 https://www.ifrs.org/projects/work-plan/presentation-of-operating-expenses-ifrs-18/tad-and-cls/ | Cited in Draft 1 only. The mixed-presentation point rests on IFRS 18 ¶78–79 and ¶B82 |
-| IFRS Foundation, IFRS 18 standard page (local print: `2- About IFRS 18 - DEC 02.pdf`, 6 pp, image only) https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/ | A web summary. Its list of Committee projects (pp. 3–4) was used to find items to check |
-| KPMG Pakistan, *Accounting newsletter* Q4 2025, p. 12 (local: `4 - KPMG - Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdF - DEC 02.pdf`) https://assets.kpmg.com/content/dam/kpmg/pk/pdf/2026/Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdf | Secondary. It agrees with R4 and is not relied on |
-| Committee item: Classification of Income and Expenses from Cash and Cash Equivalents (IFRS 18) | Fact pattern is an entity with specified main business activities. Saher is assumed to have none |
-| Committee item: Assets that Generate a Return Individually and Largely Independently of an Entity's Other Resources (IFRS 18) | Tentative; fact pattern is an investment fund. The paper anchors the dividends in IFRS 18 ¶53(c) and ¶B47(b) |
-| Committee items: Labels of Subtotals; MPMs—Hypothetical Income and Expenses; MPMs—Gross Profit Measures (IFRS 18) | None affects a specific judgement for Saher on the case facts |
-| `Sources/Project Plan IFRS 18.docx` | The workflow and grading plan. It records research questions and is not a source |
+| Direct (text) | I read the passage in a file in `Sources/` that has a text layer |
+| Direct (print) | I read the passage in an image-only print in `Sources/`. Every page was put through text recognition; pages marked "sight" were also viewed as page images |
+| Browser | Opened in the desktop app's browser |
+| Fetch | Retrieved by a tool that returns a summary written by a small model, sometimes from a stored copy. It confirms substance, dates and numbering. It does not confirm wording |
 
-Searched for and not found: an IASB Update for the December 2026 meeting; a published exposure draft on taxes that are not IAS 12 income taxes; a published agenda decision on that topic.
+## A. Inventory of `Sources/` at Draft 4
 
-## C. IFRS 18 paragraphs cited in Draft 3, with printed pages in the local copy
+| File | What it is | Pages | Text layer | Used as |
+|---|---|---|---|---|
+| `1 - ifrs-18-presentation-and-disclosure-in-financial-statements -DEC 02.pdf` | IFRS 18, the Standard with Appendices A–D | 78 (printed A999–A1075) | Yes | R1 |
+| `2- About IFRS 18 - DEC 02.pdf` | Print of the IFRS 18 page on ifrs.org | 6 | No | Not cited |
+| `3 - ICAP - Reports-of-the-Boards-2025 - DEC 02.pdf` | ICAP Reports of the Boards 2025 | 14 (printed 162–174) | Yes | R5 |
+| `4 - KPMG - Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdF - DEC 02.pdf` | KPMG Pakistan newsletter | – | Yes | Not relied on |
+| `5 - SECP - SRO-2444-of-2025-Adoption-of-IFRS-18-and-IFRS-19 - DEC 02 (Dec 12 2025).pdf` | The S.R.O., signed | 1 | Yes | R4 |
+| `6 - IAS 7.pdf` (new) | Print of the IFRS Accounting Standards Navigator page for IAS 7, headed "Standard 2026 Issued". Made with Microsoft Print to PDF on 9 December 2026 | 26 | No | R2 |
+| `7 - IAS 7 - EXAMPLES.pdf` (new) | Print of the same page's "Illustrative Examples 2026 Issued" for IAS 7 | 13 | No | R16 |
+| `8- IAS 34.pdf` (new) | Print of the Navigator page for IAS 34, headed "Standard 2026 Issued" | 22 | No | R3 |
+| `8.1 - IAS 34 EXAMPLES.pdf` (new) | Print of "Illustrative Examples 2026 Issued" for IAS 34 | 15 | No | R17 |
+| `9 - ICAP_Assignment_1_IFRS18_Brief_and_Rubric - Dec 01.pdf` | Assignment brief and rubric | 18 | Yes | R6 |
+| `10 - ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf` (new) | EY, *Applying IFRS: A closer look at IFRS 18* (Updated April 2026) | 185 | Yes | R12 |
+| `11 - Introductory_guide_IFRS_18_ca.pdf` (new) | PwC Canada, *An Introductory Guide: IFRS 18* (September 2025) | 33 | Yes | Consulted, not cited |
+| `ias7.html`, `ias34.html`, `ias34x.html` | Earlier saves of the IAS 7 and IAS 34 pages | – | Yes | Superseded by the prints above |
+| `Sources.txt`, `Project Plan IFRS 18.docx` | Link list; workflow plan | – | – | Not sources |
+
+Not in `Sources/`: the IFRS 18 Illustrative Examples (the two "EXAMPLES" files are those of IAS 7 and IAS 34), the Basis for Conclusions on IFRS 18, the December 2026 Agenda Paper 12A and meeting agenda, the Effects Analysis and the IASB Updates. Section G lists them.
+
+## B. Sources cited in the paper
+
+| Ref | Source | Issuing body | Date | URL | Local copy | Level |
+|---|---|---|---|---|---|---|
+| R1 | IFRS 18 *Presentation and Disclosure in Financial Statements*, 2026 issued text | IFRS Foundation (IASB) | Issued April 2024; 2026 edition | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html | File 1 | Direct (text) |
+| R2 | IAS 7 *Statement of Cash Flows*, 2026 issued text | IFRS Foundation (IASB) | 2026 edition | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html | `6 - IAS 7.pdf` | Direct (print) |
+| R3 | IAS 34 *Interim Financial Reporting*, 2026 issued text | IFRS Foundation (IASB) | 2026 edition | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html | `8- IAS 34.pdf` | Direct (print) |
+| R4 | S.R.O. 2444(I)/2025, Adoption of IFRS 18 and IFRS 19 | Securities and Exchange Commission of Pakistan | 12 December 2025 | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ | File 5 | Direct (text); official page in Browser |
+| R5 | Reports of the Boards 2025, Report of the Accounting Standards Board | Institute of Chartered Accountants of Pakistan | 2025 | https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf | File 3 | Direct (text) |
+| R6 | Graded Assignment 1, IFRS 18 Transition: Assignment Brief and Rubric, v1.3 | Institute of Chartered Accountants of Pakistan | November 2026 | No public URL | File 9 | Direct (text) |
+| R7 | Effects Analysis: IFRS 18 *Presentation and Disclosure in Financial Statements* | International Accounting Standards Board | April 2024 | https://www.ifrs.org/content/dam/ifrs/publications/amendments/english/2024/effect-analysis-ifrs18-april2024.pdf | None | Fetch |
+| R8 | Agenda Paper 12A, Finalisation of agenda decisions, for the IASB meeting of December 2026 (35 pp) | IFRS Foundation (staff paper) | December 2026 | https://www.ifrs.org/content/dam/ifrs/meetings/2026/december/iasb/ap12a-finalisation-of-ads.pdf | None | Fetch |
+| R9 | Agenda, IASB Board Meeting, 7–9 December 2026 (3 pp) | IFRS Foundation | December 2026 | https://www.ifrs.org/content/dam/ifrs/meetings/2026/december/iasb/agenda.pdf | None | Fetch |
+| R10 | IASB Update July 2026 | International Accounting Standards Board | Meeting of 21 July 2026 | https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-july-2026/ | None | Fetch |
+| R11 | IASB Update September 2026 | International Accounting Standards Board | Meeting of 22–23 September 2026 | https://www.ifrs.org/content/ifrs/home/news-and-events/updates/iasb/2026/iasb-update-september-2026.html | None | Fetch |
+| R12 | *Applying IFRS: A closer look at IFRS 18* (Updated April 2026) | EY | April 2026 | https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf#page=129 | File 10 | Direct (text) |
+| R13 | IFRIC Update March 2026 | IFRS Interpretations Committee | Meeting of 17–18 March 2026 | https://www.ifrs.org/news-and-events/updates/ifric/2026/ifric-update-march-2026/ | None | Fetch |
+| R14 | Basis for Conclusions on IFRS 18 *Presentation and Disclosure in Financial Statements* (174 pp in this copy) | International Accounting Standards Board; copy hosted by the Australian Accounting Standards Board | April 2024 | https://aasb.gov.au/admin/file/content105/c9/AASB18_BC_06-24.pdf | None | Fetch; cover page in Browser |
+| R15 | IASB Update April 2026 | International Accounting Standards Board | Meeting of 20–22 April 2026 | https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-april-2026/ | None | Fetch |
+| R16 | IAS 7 Illustrative Examples, 2026 issued text | IFRS Foundation (IASB) | 2026 edition | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7-ie.html | `7 - IAS 7 - EXAMPLES.pdf` | Direct (print) |
+| R17 | IAS 34 Illustrative Examples, 2026 issued text | IFRS Foundation (IASB) | 2026 edition | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34-ie.html | `8.1 - IAS 34 EXAMPLES.pdf` | Direct (print) |
+| R18 | Illustrative Examples on IFRS 18, 2026 issued text | IFRS Foundation (IASB) | 2026 edition | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18-ie.html | None | Fetch |
+
+The local prints of IAS 7 and IAS 34 carry no web address. Their first pages show the breadcrumb "IFRS Accounting Standards Navigator", the Standard's title and the label "Standard 2026 Issued" (IAS 34, p. 1, sight). The R2 and R3 addresses are the 2026 issued HTML texts read earlier through the fetch tool; those reads agree with the prints. The footer "Copyright ©2021 IFRS Foundation" noted in Draft 3 is the site's standing footer and appears on the 2026 prints as well (`6 - IAS 7.pdf`, p. 24).
+
+## C. Material claims and how each was verified
+
+Page numbers for R2, R3, R16 and R17 are pages of the local prints. Page numbers for R1 are the printed pages of the local copy.
+
+| # | Claim in the paper | Section | Source and pinpoint | Level | What I verified |
+|---|---|---|---|---|---|
+| 1 | IFRS 18 applies to annual reporting periods beginning on or after 1 January 2027; earlier application is permitted | Summary; §1 | R1 ¶C1, p. A1072 | Direct (text) | Date, and that earlier application is permitted |
+| 2 | Applied retrospectively under IAS 8 | §1 | R1 ¶C2, p. A1072 | Direct (text) | Retrospective application |
+| 3 | First annual statements reconcile each profit-or-loss line of the immediately preceding comparative period; FY2027 is that period | §1 | R1 ¶C3, p. A1072; ¶31–32, pp. A1009–A1010 | Direct (text) | The reconciliation requirement and which period it covers |
+| 4 | Reconciling FY2026 is optional | §1 | R1 ¶C6, p. A1073 | Direct (text) | Earlier periods may be reconciled; not required |
+| 5 | First-year interim statements use the expected headings and required subtotals and reconcile the comparative interim period, as part of IAS 34 ¶16A(a) | §1 | R1 ¶C4–C5, p. A1072 | Direct (text) | Both requirements and the link to ¶16A(a) |
+| 6 | IFRS 18 supersedes IAS 1 | §1 | R1 ¶C8, p. A1073 | Direct (text) | Supersession |
+| 7 | SECP replaced IAS 1 with IFRS 18 for annual reporting periods beginning on or after 1 January 2027; the S.R.O. is silent on early application | Summary; §1 | R4, p. 1 | Direct (text); Browser | Number, date, effective date; no words on early application. The official page lists the same file |
+| 8 | ICAP's board recommended adoption from 1 January 2027; the Council approved this in August 2025 and recommended the Standard to SECP | §1 | R5, printed pp. 162–163 | Direct (text) | Recommendation, approval month and referral to SECP |
+| 9 | Why the IASB issued IFRS 18 | §1 | R7, p. 3 | Fetch | Page 3 gives the four reasons the paper lists |
+| 10 | A third balance sheet is required if reclassification materially affects the opening balance sheet of the preceding period | §1 | R1 ¶37, p. A1010 | Direct (text) | The two conditions |
+| 11 | Condensed interim statements normally carry the headings and subtotals of the most recent annual statements | §1 | R3 ¶10, p. 6 | Direct (print) | The rule that IFRS 18 ¶C4 overrides in the first year |
+| 12 | Interim disclosures go in the notes or elsewhere in the interim report, with the cross-reference conditions | §1 | R3 ¶16A lead-in, pp. 8–9 | Direct (print) | Notes or elsewhere; same terms, same time; otherwise incomplete |
+| 13 | Interim reports include the MPM disclosures of IFRS 18 ¶121–125 | §1 | R3 ¶16A(m), p. 10 | Direct (print), sight | Sub-paragraph (m) and the paragraphs it names |
+| 14 | Comparatives are the comparable interim periods of the preceding year | §1 | R3 ¶20(b), p. 11 | Direct (print), sight | Sub-paragraphs (a)–(d) |
+| 15 | IFRS 18 amended IAS 34 and added ¶16A(m); first-year interim statements follow IFRS 18 ¶C4–C6 | §1 | R3 ¶61, p. 20 | Direct (print), sight | Paragraphs amended, the addition and the first-year rule |
+| 16 | Periods a quarterly reporter presents | §1 dates table | R17 Part A, A2, pp. 2–3 | Direct (print) | See section D |
+| 17 | Five categories; operating is the residual; two new required subtotals | §2 | R1 ¶47, p. A1012; ¶52, p. A1013; ¶69–71, p. A1017 | Direct (text) | Categories and subtotals |
+| 18 | Classification depends on main business activities | §2 | R1 ¶49, p. A1013; ¶B32, p. A1041; ¶B33, p. A1042 | Direct (text) | The two specified activities; customer financing; a matter of fact |
+| 19 | Deposit and T-bill income, dividends and the associate's result are investing | §2 | R1 ¶53(a)–(c), ¶54(b), p. A1014; ¶B43(a), p. A1043; ¶B46(a), ¶B47(b), p. A1044 | Direct (text) | Each asset type and the income from it |
+| 20 | The vehicle gain and the exchange loss on a supplier balance are operating | §2 | R1 ¶B48(a), ¶B49(e), p. A1045; ¶B65, p. A1050; ¶B53(a), p. A1046; ¶B67, p. A1051 | Direct (text) | Disposal gains follow the asset; exchange differences follow the item |
+| 21 | Interest on borrowings and on lease liabilities is financing | §2 | R1 ¶60, ¶61(a), p. A1015; ¶B52(a), p. A1046; ¶B54(c)–(d), p. A1047 | Direct (text) | Both interest types; IAS 19 net interest in (d) |
+| 22 | Only IAS 12 income taxes go in the income taxes category | §2 | R1 ¶67, p. A1017 | Direct (text) | Scope of the category |
+| 23 | "Other" is a label of last resort; mixed presentation rules | §2 | R1 ¶43, p. A1012; ¶B25, p. A1039; ¶78–79, p. A1019; ¶B82, p. A1055 | Direct (text) | Labelling duty; one basis per line; labels for mixed lines |
+| 24 | The by-nature note: five totals, amounts per operating line, reversals, lines outside operating | §2 | R1 ¶83(a)(iii)–(v), ¶83(b)(i)–(ii), p. A1020 | Direct (text) | Each element, including reversals in (iv) and (v) |
+| 25 | The IASB tentatively decided to propose that a charge legislated as an either-or substitute for income tax goes in the income taxes category | §2 | R10, Agenda Papers 12A–12C item | Fetch | Meeting date 21 July 2026; the decision and its condition; ten of 12 members agreed |
+| 26 | An exposure draft is expected in the fourth quarter of 2026 | §2 | R11, item of 23 September 2026 | Fetch | Expected timing; 120-day comment period |
+| 27 | MPM definition, listed subtotals, presumption, public communications | §3 | R1 ¶117–120, p. A1027; ¶B119, p. A1065; ¶B121, ¶B124, p. A1066; ¶B127, p. A1067 | Direct (text) | Three limbs; ¶118(b) wording; oral communications excluded |
+| 28 | In November 2026 the Committee voted to finalise an agenda decision that confidential presentations to a few identified investors are not public communications | §3 | R8, paragraph 1 and Appendix G, pp. 32–33 of 35 | Fetch | Listed among the decisions to finalise; fact pattern; conclusion; refers to ¶117, ¶B119 and BC335; 13 comment letters; all 14 members voted to finalise; the IASB is asked whether it objects |
+| 29 | At 8 December 2026 the decision awaited the IASB; the agenda scheduled the item for 9 December | §3 | R9, p. 3 of 3 | Fetch | Wednesday 9 December 2026, 11.30–12.15, agenda reference 12, with the IFRIC Update beneath it. Page 1 notes that timings may change |
+| 30 | Neither ¶118(b) nor its Basis for Conclusions mentions reversals | §3 | R1 ¶118(b), p. A1027; R14 BC363–BC366, printed p. 93 | Direct (text) for ¶118(b); Fetch for the BC | ¶118(b) names impairments only. The fetch read found no mention of reversals in BC360–BC368 |
+| 31 | EY's view is that the subtotal covers reversals | §3 | R12 question 4-6, printed p. 128 (PDF p. 129) | Direct (text) | The question and EY's "How we see it" answer. EY's text cites IFRS 18.118(a) at this point; the subtotal is in ¶118(b) of the Standard |
+| 32 | The IASB listed the ¶118(b) subtotal as giving information similar to many EBITDA measures | §3 | R14 BC364–BC365, printed p. 93 | Fetch; EY p. 128 Direct (text) | The fetch read places the point in BC364. EY's account, read directly, gives the same reasoning and cites BC363–BC366 |
+| 33 | "EBITDA" would not describe the ¶118(b) subtotal accurately where there is investing income | §3 | R14 BC365–BC366, printed p. 93; R1 ¶B135, p. A1069 | Fetch; EY p. 128 Direct (text); ¶B135 Direct (text) | BC365: the IASB did not use the label because operating profit excludes investing items. BC366: the label can be accurate where there is no investing income. The application to Saher is my inference |
+| 34 | Reconcile to the most directly comparable subtotal; a subtotal that is not presented must itself be reconciled, without tax and non-controlling-interest effects for that leg | §3 | R1 ¶123(c)–(e), p. A1028; ¶B136, ¶B140(a)–(b), p. A1070; ¶B141, p. A1071 | Direct (text) | Each requirement. EY printed p. 131, read directly, describes ¶B140 the same way |
+| 35 | Each reconciling item is tied to the line that includes it | §3 table | R1 ¶B137(a), p. A1070 | Direct (text) | The requirement |
+| 36 | Changes to an MPM need an explanation and restated comparatives unless impracticable | §3 | R1 ¶124, p. A1028 | Direct (text) | Sub-paragraphs (a)–(c) |
+| 37 | The indirect method starts from operating profit or loss | §4 | R2 ¶18(b), p. 9; ¶20, p. 10 | Direct (print); p. 9 sight | Both paragraphs |
+| 38 | Each interest and dividend flow is presented separately; dividends paid and interest paid are financing; interest and dividends received are investing; ¶34B applies to entities with specified main business activities | §4 | R2 ¶31, ¶33A, ¶34A, ¶34B, p. 13 | Direct (print), sight | Each paragraph. ¶34C–34D (p. 14) were also read; they apply only under ¶34B |
+| 39 | The IAS 7 amendments apply when IFRS 18 is applied | §4 | R2 ¶64, p. 23 | Direct (print) | Paragraphs amended, added and deleted; timing |
+| 40 | Layout of the indirect-method statement | §4 | R16 Example A, p. 6 | Direct (print), sight | See section D |
+| 41 | Layout of the by-nature and MPM notes | §4 rows 4 and 6 | R18 Note 1; Note 2 (IE8) | Fetch; EY printed pp. 133–134 Direct (text) | See section D |
+| 42 | Non-income taxes: the Committee concluded in March 2026; the decision is not among those to which the IASB did not object in April 2026, or those in Agenda Paper 12A | Could not verify | R13; R15; R8 | Fetch | Meeting dates; the lists of decisions |
+
+Every figure in the paper was recomputed by script from the assignment's inputs (R6, pp. 6–7).
+
+## D. Format checks against the Illustrative Examples, with Saher's figures
+
+| Example | What it shows | Saher on FY2026 figures | Result |
+|---|---|---|---|
+| IAS 7 IE, Example A, indirect method (R16, p. 6, sight) | The statement opens with operating profit, adds depreciation and amortisation, and shows a line for operating profit before depreciation and amortisation. Working-capital movements follow, then cash from operating activities before income taxes and income taxes paid. Interest received and dividends received sit in investing. Interest paid and dividends paid sit in financing | 1,665 + 280 + 20 = 1,965. Interest received 135 and dividends received 40 in investing. Interest paid 395 and dividends paid 300 in financing. Working-capital movements and tax paid are not supplied | Consistent. Sentence added to §4. Note for the dry run: the 30 gain on vehicles is in operating profit but its cash effect is investing, so it is a further adjustment under IAS 7 ¶20(c) |
+| IAS 34 IE, Part A, A2, quarterly reporter (R17, pp. 2–3) | Balance sheet at the quarter end and at the previous year end. Profit or loss for the quarter and the year to date, each with the comparable period. Cash flows and changes in equity for the year to date, with the comparable period | Quarter ended 30 September 2027, where the quarter is also the year to date: balance sheets at 30 September 2027 and 30 June 2027; the other statements for the three months ended 30 September 2027 and 30 September 2026 | Consistent with the dates table. Citation added |
+| IFRS 18 IE, Note 2, IE8 (R18, Fetch) and EY Illustration 4-1 (R12, printed pp. 133–134, Direct), which EY says is based on IE8 | A reconciliation from the IFRS subtotal to the MPM. Each reconciling item names the line that includes it and shows its tax and non-controlling-interest effects. The note states that the measure gives management's view and may not be comparable, and describes how tax effects were calculated | Operating profit 1,665 to EBITDA 2,145 through the ¶118(b) subtotal | "Line that includes it" column added to the EBITDA table (¶B137(a)). Row 6 asks for the note in this layout. EY printed p. 131, read directly, records that the IASB did not prescribe a format, so the layout is illustrative. The fetch read of R18 and EY's illustration arrange rows and columns differently; R18 was not read directly |
+| IFRS 18 IE, Note 1 (R18, Fetch) | Under each specified expense, the function lines that include it and a total, for two years | Totals of 280, 20, 1,150 and 45 are supplied; the function split is not | The paper shows supplied totals against missing splits. Row 4 asks for the note in this layout |
+| IFRS 18 IE, statement of profit or loss by function (R18, Fetch) | Function lines with some items presented separately, including lines labelled as other operating income and expenses; operating profit; profit before financing and income taxes | The paper names four lines instead of using "other" captions, because each can be given a more informative label (¶B25) | Subtotals match. No change |
+
+## E. IFRS 18 paragraphs cited in Draft 4, with printed pages in the local copy
 
 | Printed page | Paragraphs |
 |---|---|
 | A1009–A1012 | ¶31 (A1009); ¶32, ¶37 (A1010); ¶41–42 (A1011); ¶43, ¶47 (A1012) |
-| A1013–A1020 | ¶49, ¶52 (A1013); ¶53, ¶54 (A1014); ¶60–61 (A1015); ¶67, ¶69–71 (A1017); ¶78–79, ¶82 (A1019); ¶83 (A1020) |
+| A1013–A1020 | ¶49, ¶52 (A1013); ¶53, ¶54 (A1014); ¶60–61 (A1015); ¶67, ¶69–71 (A1017); ¶78–79 (A1019); ¶83 (A1020) |
 | A1027–A1028 | ¶117–120 (A1027); ¶122–124 (A1028) |
 | A1039–A1047 | ¶B25 (A1039); ¶B32 (A1041); ¶B33 (A1042); ¶B43 (A1043); ¶B46, ¶B47 (A1044); ¶B48, ¶B49 (A1045); ¶B52, ¶B53 (A1046); ¶B54 (A1047) |
 | A1050–A1055 | ¶B65 (A1050); ¶B67 (A1051); ¶B82 (A1055) |
-| A1065–A1071 | ¶B119 (A1065); ¶B121, ¶B124 (A1066); ¶B127 (A1067); ¶B135 (A1069); ¶B136, ¶B140 (A1070); ¶B141 (A1071) |
+| A1065–A1071 | ¶B119 (A1065); ¶B121, ¶B124 (A1066); ¶B127 (A1067); ¶B135 (A1069); ¶B136, ¶B137, ¶B140 (A1070); ¶B141 (A1071) |
 | A1072–A1073 | ¶C1–C5 (A1072); ¶C6, ¶C8 (A1073) |
 
-The decision table also cites the range ¶49–67 (A1013–A1017) for the classification memo. ¶B42 is no longer cited.
+The decision table also cites the range ¶49–67 (A1013–A1017). ¶B137 is new in Draft 4. ¶82(b) and ¶42 are no longer cited separately.
 
-## D. Changes to citations and wording between Draft 2 and Draft 3
+## F. Changes between Draft 3 and Draft 4
 
-| Passage | Draft 2 | Draft 3 |
+Reference numbers:
+
+| Draft 3 | Source | Draft 4 |
 |---|---|---|
-| Why the IASB issued IFRS 18 | News release, no page | Effects Analysis, p. 3 (R7) |
-| 1,965 and the ¶118(b) subtotal | 1,965 labelled operating profit plus depreciation and amortisation; reversal treatment left open | ¶118(b) subtotal stated as 1,965 + L − R. ¶118(b) names only impairments; EY question 4-6 (R12) is cited as secondary guidance for including reversals; ¶83(a)(iv) supports asking for both amounts |
-| Comparable subtotal for EBITDA | Reconciled to operating profit only | ¶123(c) and ¶B136: the ¶118(b) subtotal is selected, with reasons. ¶B140(a): because that subtotal is not presented, it is also reconciled to operating profit |
-| Tax and non-controlling-interest effects | One statement for all reconciling items | Split by leg: not required from operating profit to the ¶118(b) subtotal (¶B140(b)); required from that subtotal to EBITDA (¶123(d)); required for the gain in adjusted profit after tax (¶123(d)–(e), ¶B141) |
-| Investing category total | In the checks line only | 255 shown in the executive summary, as a row of the worked example and in the cash-flow starting point |
-| By-nature note, lines outside operating | Not covered | ¶83(b)(ii) cited; finance costs to be checked for IAS 19 net interest (¶B54(d)); associate line to be checked for IAS 36 impairment or reversal (¶54(b)) |
-| Public communications decision | Tentative agenda decision page | IFRIC Update June 2026, pp. 4–5 (R8), and IFRIC Update November 2026 (R9) |
-| IASB proposal on non-income taxes | Stated without its condition; project page for timing | Stated with its condition: legislation makes the entity pay income tax or the specified charge (R10). Timing from IASB Update September 2026 (R11) |
-| Changes to an MPM | Restated comparatives | Restated comparatives unless impracticable (¶124(c)) |
-| Expenses-by-nature agenda decision | Cited as R9 | Sentence dropped; see section B |
+| R1–R7, R10–R13, R15 | Unchanged sources | Same numbers |
+| R8 | IFRIC Update June 2026, pp. 4–5 | Not cited. R8 is now Agenda Paper 12A, which carries the final wording in Appendix G |
+| R9 | IFRIC Update November 2026 | Not cited. R9 is now the meeting agenda, p. 3 |
+| R14 | IASB meeting page, December 2026 | Not cited. R14 is now the Basis for Conclusions on IFRS 18 |
+| – | IAS 7 Illustrative Examples | New R16 |
+| – | IAS 34 Illustrative Examples | New R17 |
+| – | Illustrative Examples on IFRS 18 | New R18 |
 
-## E. IAS 34 verification record and remaining access gap
+Passages:
 
-| Route | Result |
-|---|---|
-| ifrs.org 2026 issued page in the desktop app's browser | Refused on four attempts, including one after a one-time access grant. No direct reading of the live page was possible |
-| ifrs.org 2026 issued page through the fetch tool | Reads agree with the local copy on paragraph numbers and substance. The tool summarises, so this is not a word-for-word check |
-| Local copy `Sources/ias34.html` | Read word for word: ¶10; ¶16A lead-in; ¶16A(a); ¶16A(m); ¶20(a)–(d); ¶61 |
-| Second local save `Sources/ias34x.html` | Identical to `ias34.html` except for a ten-byte session token inside a script. It adds no independent evidence |
-| April 2024 Appendix D, printed pp. 147–149, third-party copy through the fetch tool | Yes or no checks only; see below |
+| Passage | Draft 3 | Draft 4 |
+|---|---|---|
+| Comparator for EBITDA | ¶118(b) subtotal, "a judgement for the auditor to confirm" | ¶118(b) subtotal on the case facts, as you decided. Fallback added: if management selects operating profit, tax and non-controlling-interest effects are needed for every reconciling item, including depreciation and amortisation (¶123(d)). Management owns and documents the judgement |
+| IASB's EBITDA rationale | Not cited | BC364–BC365 cited for why the subtotal is listed; BC365–BC366 for the label |
+| Reversals | EY's view, with the Basis for Conclusions unread | ¶118(b) and BC363–BC366 are silent; EY's view read directly from the local copy |
+| Public communications | Tentative decision of June 2026; discussions concluded in November 2026 | The Committee voted in November 2026 to finalise; final wording in Agenda Paper 12A, Appendix G; at 8 December 2026 the IASB's consideration was scheduled for 9 December |
+| EBITDA reconciliation table | Three columns | Fourth column ties each item to its line (¶B137(a)) |
+| Cash-flow starting point | Explanation of the 155 | Adds the layout of IAS 7 IE Example A with Saher's 1,665, 300 and 1,965 |
+| Decision rows 4 and 6 | Draft notes | Notes in the layout of IFRS 18 IE Note 1 and Note 2; memo on the comparator and reversals |
+| Workers' funds | IASB proposal with its condition | Same, shortened |
+| ICAP bullet | Named the three cities consulted | Shortened; the recommendation, approval and referral remain |
+| Lender and investor lines in the summary | 37 words | 33 words |
+| "Could not verify" | 10 items | 7 items. Removed: origin of the IAS 7 and IAS 34 copies; Appendix D of April 2024; EY read through the fetch tool |
 
-Remaining gap, stated exactly: neither local file records the address it was saved from, and both footers read "Copyright ©2021 IFRS Foundation". The text contains ¶16A(m) and ¶61, which IFRS 18 added, so it is a post-IFRS 18 text; but the files alone do not prove they are the 2026 issued edition at the R3 address. The paper cites the R3 address because the fetch-tool reads of that page agree with the local text. A reviewer can close the gap by opening R3 in a browser and comparing the six passages below.
+## G. Sources still not read word for word
 
-What the local copy confirms, in my words:
+Each of these opens at the address given. A print saved into `Sources/`, as you did for IAS 7 and IAS 34, would let me read it directly.
 
-- ¶10: condensed statements carry at least the headings and subtotals of the most recent annual statements, and the entity applies IFRS 18 ¶41–45 and IAS 8 ¶6A–6N.
-- ¶16A lead-in: the listed information goes in the notes to the interim statements or elsewhere in the interim report. Disclosures are given in the interim statements or by cross-reference from them to another statement, such as management commentary or a risk report, that users can get on the same terms and at the same time. Without that access the interim report is incomplete. The information is normally year to date.
-- ¶16A(a): a statement that accounting policies are unchanged or, if changed, the nature and effect of the change.
-- ¶16A(m): the MPM disclosures required by IFRS 18 ¶121–125.
-- ¶20(b): statements of financial performance for the current interim period and the year to date, with comparatives for the comparable interim periods of the preceding year.
-- ¶61: IFRS 18 amended ¶1–5, ¶7–10, ¶11A–12, ¶19, ¶20 and ¶24 and added ¶16A(m); the amendments apply when IFRS 18 is applied; first-year interim statements follow IFRS 18 ¶C4–C6.
-
-What the Appendix D read confirms (printed pp. 147–149 of the April 2024 standard; the IAS 34 section runs from p. 145 to p. 150):
-
-- The instruction line lists ¶1–5, ¶7–10, ¶11A–12, ¶19, ¶20 and ¶24 as amended and ¶16A(m) and ¶61 as added.
-- p. 147 carries ¶8A, ¶9, ¶10, ¶11A and ¶12. ¶10 refers to headings and subtotals, IFRS 18 ¶41–45 and IAS 8 ¶6A–6N.
-- p. 148 carries ¶16A, ¶19 and ¶20. The ¶16A lead-in includes the notes-or-elsewhere wording, and (m) refers to IFRS 18 ¶121–125. ¶20(b) refers to the comparable interim periods of the preceding year.
-- p. 149 carries ¶24 and the effective-date paragraph, which says the amendments apply when IFRS 18 is applied and mentions ¶C4–C6.
-
-Not verified from Appendix D: which words are deleted and which are new, because the mark-up is not visible in the extracted text; the paragraph number 61 beside the effective-date paragraph, which is inferred from the instruction line; and the cross-reference sentences of the ¶16A lead-in, which were checked only against the local copy.
-
-The same gap applies to IAS 7 (`ias7.html`): no source address in the file; word-for-word check against the local copy only.
-
-## F. Claims retained from IASB, Committee and EY publications, and what each check confirmed
-
-All checks in this section were made through the fetch tool. None of these publications could be opened in a browser, and none is held in `Sources/`.
-
-| Ref | Claim in the paper | What the dated publication confirmed | Not confirmed |
+| Exact title | URL | Pinpoint | Claim it would settle |
 |---|---|---|---|
-| R7, p. 3 | IFRS lacked detailed requirements on classifying income and expenses, on subtotals and on grouping; investors found performance hard to compare; company-defined measures lacked transparency; important detail was often obscured | Page 3 carries the executive summary, with the headings "What is IFRS 18?" and "Why develop IFRS 18?". It gives those four reasons | Page 3 does not say that measurement is unchanged. The paper no longer makes that statement |
-| R8, pp. 4–5 | In June 2026 the Committee tentatively decided that confidential presentations to a few identified investors are not public communications | Meeting of 16–17 June 2026; Agenda Paper 3; comments due 9 September 2026. Fact pattern: a private entity presenting under confidentiality agreements, with nothing posted online or given to the press or analysts. Tentative conclusion: not public communications. The decision refers to IFRS 18 ¶117 and ¶B119 | Exact wording |
-| R9 | Discussions concluded in November 2026; the decision awaits IASB consideration and is not final | Meeting of 24–25 November 2026; Agenda Paper 9; listed under "Agenda decisions for the IASB's consideration". The Committee considered feedback on the June tentative decision and concluded its discussions. The IASB is to consider it at a future meeting; if the IASB does not object, it is published as an addendum | The update does not restate the conclusion, name the IASB meeting or show a publication date |
-| R10 | The IASB has tentatively decided to propose that a charge imposed as a direct substitute for income tax, where legislation makes an entity pay one or the other, goes in the income taxes category | Meeting of 21 July 2026; Agenda Papers 12A–12C. Ten of 12 members agreed. Related tentative decisions cover separate presentation and disclosure of such charges, their effect on MPM reconciling items, and IFRS 18 ¶B63–B64 | The update gives no exposure-draft date |
-| R11 | An exposure draft is expected in the fourth quarter of 2026 | Meeting of 22–23 September 2026, item on 23 September. Publication expected in the fourth quarter of 2026; 120-day comment period; retrospective application proposed; two members intend to dissent | Whether the draft has since been published. None was found |
-| R12, Q4-6, p. 128 | EY's view is that the ¶118(b) subtotal covers reversals as well as impairment losses | Question 4-6 on printed p. 128 gives that view as EY's own | It is not an IASB or Committee text and cites none for the point |
-| R13 | The Committee concluded its discussions on non-income taxes in March 2026; the update does not state its conclusion | Meeting of 17–18 March 2026; Agenda Paper 9A; listed under "Agenda decisions for the IASB's consideration"; discussions concluded; the IASB to consider it at a future meeting | The conclusion itself and the month of IASB consideration |
-| R14 | The IASB met on 7–9 December 2026; its agenda lists a paper on finalisation of agenda decisions without naming them | Dates 7–9 December 2026. Agenda Paper 12A, Finalisation of agenda decisions; Agenda Paper 12B, IFRIC Update November 2026. No listed title names the public communications decision | The outcome. The page shows no meeting summary |
-| R15 | The non-income taxes agenda decision is not among the six to which the IASB did not object in April 2026 | Meeting of 20–22 April 2026. Six agenda decisions (Agenda Papers 12A–12F), including 12E on the scope of the requirement to disclose expenses by nature. The non-income taxes decision is not mentioned | Why it was not included |
+| Basis for Conclusions on IFRS 18 *Presentation and Disclosure in Financial Statements* (IASB, April 2024) | https://aasb.gov.au/admin/file/content105/c9/AASB18_BC_06-24.pdf | BC363–BC366, printed p. 93, under "Operating profit before depreciation, amortisation and specified impairments" | Claims 30, 32 and 33: the IASB's EBITDA rationale, the label point and the silence on reversals |
+| Agenda Paper 12A, Finalisation of agenda decisions, IASB meeting, December 2026 | https://www.ifrs.org/content/dam/ifrs/meetings/2026/december/iasb/ap12a-finalisation-of-ads.pdf | Paragraphs 1 and 12–15; Appendix G, pp. 32–33 of 35 | Claim 28: the November vote and the final wording on public communications |
+| Agenda, IASB Board Meeting, 7–9 December 2026 | https://www.ifrs.org/content/dam/ifrs/meetings/2026/december/iasb/agenda.pdf | p. 3 of 3, Wednesday 9 December, 11.30–12.15, reference 12 | Claim 29: status at 8 December 2026 |
+| Illustrative Examples on IFRS 18, 2026 issued text | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18-ie.html | Note 1; Note 2 (IE8) | Claim 41: layout of the by-nature and MPM notes |
+| Effects Analysis: IFRS 18 (IASB, April 2024) | https://www.ifrs.org/content/dam/ifrs/publications/amendments/english/2024/effect-analysis-ifrs18-april2024.pdf | p. 3 | Claim 9: the IASB's reasons |
+| IASB Update July 2026 | https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-july-2026/ | Agenda Papers 12A–12C item | Claim 25: the tax proposal and its condition |
+| IASB Update September 2026 | https://www.ifrs.org/content/ifrs/home/news-and-events/updates/iasb/2026/iasb-update-september-2026.html | Item of 23 September | Claim 26: exposure-draft timing |
 
-## G. Reviewer checklist
+What I tried for the Basis for Conclusions: the address opened in the desktop app's browser and showed the cover (IFRS 18, April 2024, Basis for Conclusions), but the viewer exposes no text and would not move to p. 93. ifrs.org pages refused that browser on each earlier attempt.
+
+Not found anywhere: an IASB text on whether reversals fall within the ¶118(b) subtotal; a published exposure draft or agenda decision on taxes that are not IAS 12 income taxes; an IASB Update for the December 2026 meeting.
+
+## H. Consulted and not cited
+
+| Source | Why it is not cited |
+|---|---|
+| PwC Canada, *An Introductory Guide: IFRS 18* (September 2025), `Sources/` file 11 | Secondary. Its treatment of EBITDA (PDF p. 19) and of the IAS 7 changes (PDF p. 13) agrees with the paper |
+| EY guide, other passages read directly: printed p. 131 (¶B137, ¶B140; no prescribed format), pp. 133–134 (Illustration 4-1), p. 137 (IAS 7), p. 144 (IAS 34), pp. 145–146 (transition) | Secondary. Used to cross-check; only question 4-6 is cited |
+| Agenda Paper 12A, Appendix H, Presentation of Operating Expenses (IFRS 18), and Appendix E, Labels of Subtotals (IFRS 18) | Read through the fetch tool. Both are at the same stage as Appendix G. Appendix H is consistent with the paper's reliance on ¶78–79 and ¶B82; neither changes a judgement for Saher |
+| IFRIC Update June 2026, pp. 4–5 https://www.ifrs.org/content/dam/ifrs/meetings/2026/september/ifric/ap1-ifric-update-june-2026.pdf | Cited in Draft 3 as R8. Superseded by Agenda Paper 12A |
+| IFRIC Update November 2026 https://www.ifrs.org/news-and-events/updates/ifric/2026/ifric-update-november-2026/ | Cited in Draft 3 as R9. Superseded by Agenda Paper 12A |
+| IASB meeting page, December 2026 https://www.ifrs.org/news-and-events/calendar/2026/december/international-accounting-standards-board/ | Cited in Draft 3 as R14. Used to find the agenda and Agenda Paper 12A |
+| IFRS 18, Appendix D, as issued April 2024, third-party copy https://service.betterregulation.com/sites/default/files/iasb-ifrs18-APP%20D.pdf | Used in Drafts 2 and 3 to check IAS 34. No longer needed |
+| IFRS Foundation news release, 9 April 2024; Agenda Decision on the scope of ¶83 (April 2026); project and tentative-decision pages | Cited in earlier drafts; replaced by dated or primary sources |
+| KPMG Pakistan, *Accounting newsletter* Q4 2025, p. 12 | Secondary. It agrees with R4 and is not relied on |
+| `Sources/Project Plan IFRS 18.docx` | The workflow and grading plan, not a source |
+
+## I. Reviewer checklist
 
 Tick each line after opening the source and confirming the point.
 
-- [ ] IFRS 18 ¶C1: annual reporting periods beginning on or after 1 January 2027; earlier application permitted
-- [ ] IFRS 18 ¶C3: reconciliation for the comparative period immediately preceding first application (FY2027)
-- [ ] IFRS 18 ¶C5: first-year interim reconciliations, given as part of IAS 34 ¶16A(a)
+- [ ] IFRS 18 ¶C1, ¶C3, ¶C5: effective date; comparative-period reconciliation; first-year interim reconciliation
 - [ ] SECP S.R.O. 2444(I)/2025, p. 1: number, date and the 1 January 2027 date
-- [ ] ICAP Reports of the Boards 2025, printed pp. 162–163: consultations in three cities, recommendation, Council approval in August 2025
-- [ ] IAS 7 ¶18(b) and ¶20: indirect method starts from operating profit or loss
-- [ ] IAS 7 ¶33A and ¶34A: dividends paid and interest paid are financing; interest and dividends received are investing
-- [ ] IAS 7 ¶64: IFRS 18 amendments listed; applied when IFRS 18 is applied
-- [ ] IAS 34 ¶16A lead-in: notes or elsewhere, with the cross-reference conditions
-- [ ] IAS 34 ¶16A(m) and ¶20(b): MPM disclosures in interim reports; comparative interim periods
-- [ ] IAS 34 ¶61: IFRS 18 amendments; first-year interim statements follow IFRS 18 ¶C4–C6
-- [ ] IAS 34: R3 opened in a browser and the six passages in section E compared with the local copy
+- [ ] ICAP Reports of the Boards 2025, printed pp. 162–163: recommendation and Council approval in August 2025
+- [ ] IAS 7 ¶18(b), ¶20, ¶31, ¶33A, ¶34A–34B, ¶64 (`6 - IAS 7.pdf`, pp. 9, 10, 13, 23)
+- [ ] IAS 34 ¶10, ¶16A lead-in, ¶16A(m), ¶20(b), ¶61 (`8- IAS 34.pdf`, pp. 6, 8–11, 20)
+- [ ] IAS 7 IE Example A (`7 - IAS 7 - EXAMPLES.pdf`, p. 6) and IAS 34 IE A2 (`8.1 - IAS 34 EXAMPLES.pdf`, pp. 2–3)
 - [ ] IFRS 18 ¶83(a)(iv)–(v) and ¶83(b)(ii): reversals; lines outside operating
-- [ ] IFRS 18 ¶117–118 and ¶B119: MPM definition, listed subtotals, public communications
-- [ ] IFRS 18 ¶123(c)–(e), ¶B136 and ¶B140: comparable subtotal; reconciliation of a subtotal that is not presented; where tax and non-controlling-interest effects are required
-- [ ] EY question 4-6, printed p. 128: reversals within the ¶118(b) subtotal (secondary guidance)
-- [ ] Effects Analysis, p. 3: the IASB's reasons
-- [ ] IFRIC Update June 2026, pp. 4–5, and IFRIC Update November 2026: status of the public communications decision
-- [ ] IASB Updates July and September 2026: the tax proposal, its condition and the exposure-draft timing
+- [ ] IFRS 18 ¶117–118, ¶B119: MPM definition, listed subtotals, public communications
+- [ ] IFRS 18 ¶123(c)–(e), ¶B136, ¶B137(a), ¶B140: comparator; line items; subtotal not presented; tax and non-controlling-interest effects
+- [ ] EY question 4-6, printed p. 128 (`Sources/` file 10, PDF p. 129)
+- [ ] Basis for Conclusions on IFRS 18, BC363–BC366 (section G)
+- [ ] Agenda Paper 12A, Appendix G, pp. 32–33, and the meeting agenda, p. 3 (section G)
+- [ ] Effects Analysis, p. 3; IASB Updates July and September 2026 (section G)
 - [ ] Calculation inputs agreed to the assignment brief, pp. 6–7

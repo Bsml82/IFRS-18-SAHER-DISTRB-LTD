@@ -1,0 +1,37 @@
+Four-part brief 1 | CFO paper for Saher Distributors Limited
+1. Outcome
+Write a decision paper for Saher’s CFO on moving from IAS 1 to IFRS 18. The CFO needs to know which close is affected, why reported operating profit could change, what to tell lenders and investors, and what to authorize now. Open with those decisions and their reasons.
+
+Done when the CFO can identify the first annual and interim reporting periods, trace the supplied example from its original profit to its IFRS 18 presentation, and assign the recommended actions, and every pass-or-fail check below has passed.
+2. Context
+Saher Distributors Limited is a fictional Pakistan Stock Exchange listed distributor in Karachi. It has a 30 June year end, publishes quarterly reports under IAS 34, and presents expenses by function. The ICAP assignment brief, pp. 5–7, controls its facts and figures. My working project plan records questions for research. Use mandatory adoption as the base case, with no assumed early adoption.
+
+For accounting requirements, use the issued IFRS 18 text and the consequentially amended IAS 7 and IAS 34. For Pakistan’s adoption, use the SECP notification itself. For ICAP’s recommendation, use ICAP’s own report. Where an authority is silent, identify the judgement and the evidence needed. If the primary document cannot be opened, identify the access gap and distinguish what an accessible secondary source actually supports. An earlier draft or newsletter cannot override an applicable primary source. My reference documents are in references/local/ and links are in references/source-register.md when available.
+
+Begin the date check with IFRS 18, Appendix C, SECP’s notification, downloadable on its official page and ICAP’s Reports of the Boards 2025, printed pp. 162–163. Read the text before citing it.
+3. Format
+Draft and revise paper/ifrs18-paper.md, about 2,000–3,000 words. Use a short executive decision summary, then cover the following.
+1. Explain why the IASB issued IFRS 18, what changed from IAS 1, the effective date, retrospective transition, and Pakistan’s adoption. Separate ICAP’s recommendation from SECP’s notification. Show Saher’s first annual period, comparative year and first quarterly close. Identify the role of the supplied year ended 30 June 2026.
+2. Explain the five profit-or-loss categories, the two new required subtotals, and how Saher’s business activities affect classification. Bridge the supplied IAS 1 statement to an IFRS 18 statement in Rs million. Unpack other income of 310, other expenses of 95, finance costs of 410 and the equity-accounted associate. Show operating profit, profit before financing and income taxes, profit before tax and profit for the year. Identify grouping, disaggregation and the by-nature disclosures implicated by the current function presentation.
+3. Address both EBITDA and adjusted profit after tax. Test each against the management-defined performance measure (MPM) definition, relevant exceptions, actual calculation and form of public communication. Give the reconciliation or a formula with the missing inputs identified. Show the current EBITDA-to-finance-costs ratio, a clearly labelled alternative using the new operating subtotal, the 4.0× floor, and what the CFO should confirm with the lender. Address investor messaging separately.
+4. Explain the amended indirect cash flow starting point and trace interest paid, interest received, dividends received and dividends paid to their applicable categories. Close with a short decision table giving the action, responsible role, timing and evidence the CFO should request.
+Put an openable citation with a paragraph or printed page beside each technical or regulatory claim, including tables. End with a “Could not verify” list and a reference list giving title, issuing body, date and URL. Keep round scores and review correspondence in the chat. After I accept the final Markdown, I will ask you to convert it to paper/ifrs18-paper.docx.
+4. Constraints
+Cite a source I can open, with a paragraph or page, for every statement about IFRS 18, IAS 7, SECP or ICAP. Apply the same standard to IAS 34. Never invent a source, quote, S.R.O. number or paragraph number. If you cannot find a source, say so. Saher is fictional. Use only figures I give you and calculations you can show from them. Identify missing inputs, including any item-specific tax effect, function allocation or loan definition.
+
+You may choose headings, table layouts and plain-language explanations. Bring me material classification or MPM judgements, conflicting evidence and covenant wording that would change the conclusion. I decide the assumptions, approve the final draft, and handle Git commits and pushes. On this first turn, inventory the files you can open, propose a CFO outline, show the reporting dates with their sources, and identify the decisions you need from me. Pause for my response before writing the paper.
+Pass-or-fail checks
+- The adoption paragraph points to the actual SECP instrument and page, or records exactly why it was unavailable and cites the best accessible evidence. The dated annual, comparative and first interim periods follow from primary text. The FY2026 case is labelled as a worked example.
+- Every input amount traces to the assignment. Each mixed line is mapped once, the required subtotals are visible, and the bridge reconciles to original profit before tax of 1,510 and profit for the year of 1,060, in Rs million.
+- Both investor measures have a reasoned MPM assessment. Covenant calculations identify numerator, denominator, threshold and missing contract terms. The original 2,145 EBITDA remains traceable.
+- The four cash movements use cash amounts. The by-nature analysis distinguishes supplied totals from missing allocations. External claims have openable pinpoint citations and the end matter is complete.
+- The paper fits the brief, has concrete CFO decisions, and identifies each remaining material uncertainty and the evidence needed to settle it.
+Graded areas
+Area	What earns 10/10
+Authority and citation quality	A reader can open every cited source at the paragraph or page supporting the exact claim and distinguish international authority, local adoption and ICAP’s role.
+Numerical accuracy	A reader can reproduce the mixed-line splits, subtotals, cash classifications and covenant calculations from the case, with all differences explained.
+Professional judgement	The MPM, lender and disclosure conclusions identify their factual conditions and missing evidence. Every material uncertainty has a proposed resolution.
+Usefulness to the CFO	The opening identifies the decisions. The conclusion assigns each recommendation to a role and date or reporting milestone, with evidence of completion.
+
+
+On each grading request, report each check as pass or fail, grade each area out of 10 with evidence from the file, and identify the smallest change that would improve it. The target is at least 9.5 in every area.

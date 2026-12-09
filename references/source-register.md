@@ -1,6 +1,6 @@
 # Source register: IFRS 18 transition, Saher Distributors Limited
 
-Updated for Draft 7 of `paper/ifrs18-paper.md`. The Draft 7 citation check was run on 9 December 2026 against the sources saved in `Sources/` that day. The paper stays dated 8 December 2026 and reports the status of pending items at that date. Local copies sit in `Sources/`.
+Updated for Draft 7 of `paper/ifrs18-paper.md` and `paper/ifrs18-paper.docx`, as approved for Word conversion and then amended as recorded in section F. The checks were run on 9 December 2026 against the sources saved in `Sources/` that day. The paper stays dated 8 December 2026 and reports the status of pending items at that date. Local copies sit in `Sources/`.
 
 ## How each check was made
 
@@ -11,7 +11,7 @@ Updated for Draft 7 of `paper/ifrs18-paper.md`. The Draft 7 citation check was r
 | Browser | Opened in the desktop app's browser |
 | Fetch | Retrieved by a tool that returns a summary written by a small model, sometimes from a stored copy. It confirms substance, dates and numbering. It does not confirm wording |
 
-Of the 135 citations in the body of Draft 7, 132 are to sources read directly. The other 3 are to IAS 8 (R19), which was read only through the fetch tool because no copy is saved.
+All 135 citations in the body of Draft 7 are to sources read directly. Your live check of three links is recorded separately, in section K.
 
 ## A. Inventory of `Sources/` at Draft 7
 
@@ -34,7 +34,7 @@ Of the 135 citations in the body of Draft 7, 132 are to sources read directly. T
 | `14 - agenda papers 12 a 12 c.pdf` (new at Draft 6) | Despite its name, a print of the IASB Update July 2026 web page | 15 | No | R10 |
 | `14 - effect-analysis-ifrs18-april2024.pdf` (new at Draft 6) | IASB Effects Analysis on IFRS 18, April 2024 | 64 | Yes | R7 |
 | `15 - IASB Update September 2026.pdf` (new at Draft 6) | Print of the IASB Update September 2026 web page | 15 | No | R11 |
-| `16 - Draft FAQs on IFRS 18.pdf` (new at Draft 6) | ICAP, *Frequently Asked Questions on IFRS 18* (December 2026), prepared by ICAP's Accounting Standards Board. The file name calls it a draft | 47 | Yes | Consulted, not cited; see section H |
+| `16 - Draft FAQs on IFRS 18.pdf` (new at Draft 6) | ICAP, *Frequently Asked Questions on IFRS 18* (December 2026), prepared by ICAP's Accounting Standards Board. The file name calls it a draft | 47 | Yes | Consulted, not cited; see section I |
 | `17 - EY - IFRS 18.pdf` (new at Draft 6) | The same EY guide as file 10 | 185 | Yes | Duplicate |
 | `17 - KPMG IFRS 18 Application Guide` (new, no extension) | KPMG, *Illustrative disclosures: Guide to annual financial statements, Initial application of IFRS 18* (October 2026) | 213 | Yes | Not consulted for Draft 6 |
 | `18 - BDO - IFRS 18.pdf` (new at Draft 6) | BDO, *IFRS Accounting Standards in Practice: IFRS 18* (2024/2025) | 108 | Yes | Not consulted for Draft 6 |
@@ -48,10 +48,11 @@ Of the 135 citations in the body of Draft 7, 132 are to sources read directly. T
 | `26 - agenda - dEC 2026.pdf` (new at Draft 7) | Agenda, IASB Board Meeting, 7–9 December 2026 | 3 | Yes | R9 |
 | `ifrs18X.html` (new at Draft 7) | Saved page of IFRS 18, the Standard. Its metadata carries a 2026 copyright notice | – | Yes | R1, for the paragraph anchors |
 | `ifrs18XX.html` (new at Draft 7) | The same IFRS 18 page saved a second time. It differs from `ifrs18X.html` only in one site script parameter | – | Yes | Duplicate |
+| `27 - ias-8-basis-of-preparation-of-financial-statements.pdf` (new at Draft 7) | IAS 8 *Basis of Preparation of Financial Statements*, from the IFRS Foundation's 2026 issued volume (document title "RB2026-A – Issued IFRS Standards", created 11 February 2026) | 28 (printed A1189–A1215) | Yes | R19 |
 | `ias7.html`, `ias34.html`, `ias34x.html` | Saved pages of IAS 7 and IAS 34, 2026 issued text | – | Yes | Used to verify paragraph anchors; see section J |
 | `Sources.txt`, `Project Plan IFRS 18.docx` | Link list; workflow plan | – | – | Not sources |
 
-Not in `Sources/`: IAS 8. Section H gives its title and address.
+Every source cited in the paper now has a local copy, except the IASB Update July and September prints' web addresses, which are given in section B.
 
 ## B. Sources cited in the paper
 
@@ -75,7 +76,7 @@ Not in `Sources/`: IAS 8. Section H gives its title and address.
 | R16 | IAS 7 Illustrative Examples, 2026 issued text | IFRS Foundation (IASB) | 2026 edition | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7-ie.html | `7 - IAS 7 - EXAMPLES.pdf` | Direct (print) |
 | R17 | IAS 34 Illustrative Examples, 2026 issued text | IFRS Foundation (IASB) | 2026 edition | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34-ie.html | `8.1 - IAS 34 EXAMPLES.pdf` | Direct (print) |
 | R18 | Illustrative Examples on IFRS 18, 2026 issued text | IFRS Foundation (IASB) | 2026 edition | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18-ie.html | `ifrs18-ie.html` | Direct (text) |
-| R19 | IAS 8 *Basis of Preparation of Financial Statements*, 2026 issued text | IFRS Foundation (IASB) | 2026 edition | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias8.html | None | Fetch |
+| R19 | IAS 8 *Basis of Preparation of Financial Statements*, 2026 issued text | IFRS Foundation (IASB) | 2026 edition | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias8.html | File 27 (PDF edition of the same 2026 issued text) | Direct (text) |
 
 On R15: the address is the one printed on each page of your saved copy, without its tracking parameter. Draft 6 used a fetch-tool address for the same page.
 
@@ -96,7 +97,7 @@ Page numbers for R2, R3, R10, R11, R16 and R17 are pages of the local prints. Pa
 | 7 | SECP replaced IAS 1 with IFRS 18 for annual reporting periods beginning on or after 1 January 2027; the S.R.O. is silent on early application | Summary; §1 | R4, p. 1 | Direct (text); Browser | Number, date, effective date; no words on early application |
 | 8 | ICAP's board recommended adoption from 1 January 2027; the Council approved this in August 2025 and recommended the Standard to SECP | §1 | R5, printed pp. 162–163 | Direct (text) | Recommendation, approval month and recommendation to SECP |
 | 9 | Why the IASB issued IFRS 18 | §1 | R7, p. 3 | Direct (text) | Page 3, "Why develop IFRS 18?": no detailed requirements on classification, subtotals or grouping; diversity makes comparison difficult; concern about the transparency of management's measures; important information obscured |
-| 10 | Before IFRS 18 applies, annual statements disclose that it has not been applied and its known or reasonably estimable effect; FY2027 is the last such year | Summary; §1; §4 row 4 | R19 ¶30–31 | Fetch | ¶30: disclose the fact and known or reasonably estimable information on the possible effect in the period of initial application. ¶31: the items to consider, including a discussion of the expected effect or a statement that it is not known or reasonably estimable. Corroborated, not replaced, by two local secondary sources read directly: KPMG's illustrative disclosures (October 2026, printed p. 199, note 45) cite IAS 8.30–31 for the note on standards issued but not yet effective, and ICAP's draft FAQs (printed p. 34) restate ¶30–31 |
+| 10 | Before IFRS 18 applies, annual statements disclose that it has not been applied and its known or reasonably estimable effect; FY2027 is the last such year | Summary row 1; §1 dates table; §4 row 4 | R19 ¶30–31, printed p. A1203 (PDF p. 15 of file 27) | Direct (text) | ¶30: when an entity has not applied a new IFRS that is issued but not yet effective, it discloses (a) that fact and (b) known or reasonably estimable information relevant to assessing the possible impact in the period of initial application. ¶31: in complying, it considers disclosing the title, the nature of the change, the required and planned dates, and either a discussion of the expected impact or, if the impact is not known or reasonably estimable, a statement to that effect. Wording check: see section F. KPMG's illustrative disclosures (October 2026, printed p. 199, note 45) and ICAP's draft FAQs (printed p. 34) agree |
 | 11 | A third balance sheet is required if reclassification materially affects the opening balance sheet of the preceding period | §1 | R1 ¶37, p. A1010 | Direct (text) | The two conditions |
 | 12 | Interim headings and subtotals; notes or elsewhere with cross-reference conditions; MPM disclosures; comparatives; IFRS 18 amendments | §1 | R3 ¶10, p. 6; ¶16A lead-in, pp. 8–9; ¶16A(m), p. 10; ¶20(b), p. 11; ¶61, p. 20 | Direct (print); pp. 10, 11 and 20 sight | Each paragraph |
 | 13 | Periods a quarterly reporter presents | §1 dates table | R17 Part A, A2, pp. 2–3 | Direct (print) | Quarter and year-to-date periods with comparatives |
@@ -162,12 +163,29 @@ Draft 7 changes citations only. No figure, judgement or recommendation changed.
 | IAS 8 link | Opened `#IAS08_30`, untested | Opens the top of the IAS 8 page; the label still names ¶30 or ¶30–31 | No saved copy of IAS 8, and no saved IFRS Foundation page links to `#IAS08_30` (section J) |
 | §3, status of the public communications decision | "IASB meeting agenda, p. 3" | "IASB meeting agenda, item 12, p. 3" | The agenda names item 12, not the decision; Agenda Paper 12A is agenda reference 12A (claim 30) |
 | "Could not verify", item 8 | "The IASB's agenda scheduled the public communications decision" | States what the agenda shows and how Agenda Paper 12A ties to it | Claim 30 |
-| "Could not verify", item 11 | Four sources read only through the fetch tool | IAS 8 only, with its action | Section H |
+| "Could not verify", item 11 | Four sources read only through the fetch tool | IAS 8 only, with its action; after your approval, replaced by the live-link item | Sections F and H |
 | R9, R13, R15 | Fetch | Direct, from files 24–26 | Claims 20, 21 and 30 |
 | R15 address | Fetch-tool address | Address printed on the saved copy | Section B |
 | Header | Draft 6 | Draft 7 | – |
 
 Body word count: 2,998 (Draft 6: 2,996). The two added words are "item 12".
+
+### Changes after your approval of Draft 7 for Word conversion
+
+| Passage | Approved Draft 7 | Final Draft 7 | Reason |
+|---|---|---|---|
+| Summary decision 1 | "disclose IFRS 18's expected effect in the 30 June 2027 annual statements" | "disclose IFRS 18's known or reasonably estimable effect in the 30 June 2027 annual statements" | IAS 8 ¶30(b), read directly: the requirement is known or reasonably estimable information on the possible impact, not an expected effect |
+| Decision row 4, evidence | "note with each effect estimable from FY2027 data, or why none is" | "note quantifying effects known from row 3 data, and stating any not reasonably estimable" | IAS 8 ¶31(e): a discussion of the impact, or a statement that it is not known or reasonably estimable. By the 30 June 2027 statements Saher holds FY2027 on both bases (row 3), so most effects are known in amount |
+| Dates table, FY2027 role | "its annual statements carry the pre-adoption note" | "its statements carry the pre-adoption note" | Word count |
+| Citations note | "from the assignment brief" | "from *IFRS 18 Transition, Graded Assignment 1: Assignment Brief and Rubric*, version 1.3" | Your instruction to cite the brief by full title, version and page |
+| R6 in References | Short title | Full title, version and course | Same |
+| "Could not verify", item 11 | IAS 8 read only through a summarising tool | Live links tested against saved copies; IAS 8 ¶30–31 on printed p. A1203 | IAS 8 now read directly from file 27 |
+| R19 in References | ¶30–31 | ¶30–31, printed p. A1203 | Verified page reference, because the IAS 8 web anchor still cannot be tested |
+| Six sentences in §1–§4 | – | Wording tightened with no change of meaning (for example "from its IAS 1 amount to its restated amount" became "from IAS 1 amounts to restated amounts") | Word count |
+
+Body word count after these changes: 2,998.
+
+In the Word file the course brief is cited by full title and version in the citations note, and by page in each of the eight in-text citations ("Assignment p. 6"). Those citations carry no link in Word, because the Markdown link points to the repository copy.
 
 ## G. Changes between Draft 5 and Draft 6
 
@@ -204,11 +222,7 @@ Citations and verification status:
 
 ## H. Sources still not read word for word
 
-| Exact title | URL | Pinpoint | Claim it would settle |
-|---|---|---|---|
-| IAS 8 *Basis of Preparation of Financial Statements*, 2026 issued text | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias8.html | ¶30–31 | Claim 10: the pre-adoption disclosure; and whether the page has an anchor for ¶30 |
-
-Your two new pages, `ifrs18X.html` and `ifrs18XX.html`, are both IFRS 18. Saving the IAS 8 page the same way would let me read ¶30–31 word for word and test its anchor. Until then the claim rests on the fetch read, corroborated by KPMG and by ICAP's draft FAQs (claim 10).
+None. IAS 8 was the last; it was read directly from file 27 (claim 10).
 
 Not found anywhere: an IASB text on whether reversals fall within the ¶118(b) subtotal; a published exposure draft on taxes that are not IAS 12 income taxes; a public copy of ICAP's FAQs on IFRS 18; a public address for the assignment brief.
 
@@ -235,7 +249,7 @@ Not found anywhere: an IASB text on whether reversals fall within the ¶118(b) s
 | IAS 7 (R2) | `#IAS07_<paragraph>`, for example `#IAS07_34A` | Each of the six anchors used exists as an element id in your saved `ias7.html` |
 | IAS 34 (R3) | `#IAS34_<paragraph>`, for example `#IAS34_16A` | Each of the four anchors used exists as an element id in your saved `ias34.html` |
 | IFRS 18 (R1) | `#IFRS18_<paragraph>`, for example `#IFRS18_C5` | Tested one by one on 9 December 2026 against your saved `ifrs18X.html`. Each of the 55 anchors exists as an element id, and the text of each element begins with the cited paragraph number. Separately, 44 of the 55 are also targets of links in the IFRS Foundation's other saved pages. The live page could not be opened from here (see below) |
-| IAS 8 (R19) | None from Draft 7 | Not confirmed, so removed. No copy of IAS 8 is saved. The saved IFRS Foundation pages link to 17 IAS 8 anchors, among them `#IAS08_10`, `#IAS08_28`, `#IAS08_39` and `#IAS08_6A`, but none to `#IAS08_30`. The link opens the top of the IAS 8 page and the citation names the paragraph. The page's address is the one the saved IFRS 18 page uses for its own IAS 8 links, relative to its folder |
+| IAS 8 (R19) | None from Draft 7 | Not confirmed, so removed. Your IAS 8 copy is a PDF (file 27), which has no web-page anchors, and the saved IFRS Foundation pages link to 17 IAS 8 anchors, among them `#IAS08_10`, `#IAS08_28`, `#IAS08_39` and `#IAS08_6A`, but none to `#IAS08_30`. The link opens the top of the IAS 8 page, the citation names the paragraph, and the References give the verified page, printed p. A1203. The page's address is the one the saved IFRS 18 page uses for its own IAS 8 links |
 | IFRS 18 Illustrative Examples (R18) | `#IFRS18_IE8`, `#IFRS18_IE_note_1` | Both exist as element ids in your saved `ifrs18-ie.html` |
 | Assignment (R6) | `#page=6`, `#page=7` on the copy in `Sources/` | Printed pages 6 and 7 are PDF pages 6 and 7. The link is relative, so it works in your folder and in the repository while the file stays there |
 | Effects Analysis (R7); Agenda Paper 12A (R8) | `#page=3`; `#page=11` and `#page=32` | Printed and PDF page numbers agree in the saved copies |
@@ -254,7 +268,19 @@ How the IFRS 18 page was checked:
 - *Wording.* Twelve cited paragraphs (¶53, ¶67, ¶82, ¶118, ¶123, ¶B67, ¶B68, ¶B119, ¶B135, ¶C1, ¶C5, ¶C6) were compared with the local PDF (file 1). The text agrees, apart from bracketed "[Refer: …]" cross-reference notes that appear only on the web page.
 - *Live destinations.* Neither the live page nor the anchors could be opened from here. ifrs.org refused the built-in browser, the Claude in Chrome extension was not connected, and the workspace and your computer's shell both lack network access to ifrs.org. The test is therefore against your saved copy of the page, not the live site.
 
-## K. Reviewer checklist
+## K. Your live link check, recorded separately from my saved-file checks
+
+My checks in section J tested each anchor against your saved copies of the IFRS Foundation's pages. This section records only what you saw when you clicked the links on the live site.
+
+| Link in the paper | Expected destination | Your result |
+|---|---|---|
+| ¶C5 | `ifrs18.html#IFRS18_C5` | Not received |
+| ¶82 | `ifrs18.html#IFRS18_82` | Not received |
+| ¶122 | `ifrs18.html#IFRS18_122` | Not received |
+
+Your message of 9 December 2026 contained the placeholder "[enter the result for ¶C5, ¶82 and ¶122]" in place of the results, so none is recorded yet.
+
+## L. Reviewer checklist
 
 Tick each line after opening the source and confirming the point.
 
@@ -262,7 +288,7 @@ Tick each line after opening the source and confirming the point.
 - [ ] IFRS 18 ¶C1, ¶C3, ¶C5: effective date; comparative-period reconciliation; first-year interim reconciliations for quarter and year to date
 - [ ] SECP S.R.O. 2444(I)/2025, p. 1: number, date and the 1 January 2027 date
 - [ ] ICAP Reports of the Boards 2025, printed pp. 162–163: recommendation and Council approval in August 2025
-- [ ] IAS 8 ¶30–31: the pre-adoption disclosure (section H)
+- [ ] IAS 8 ¶30–31, printed p. A1203: the pre-adoption disclosure
 - [ ] IAS 7 ¶18(b), ¶20, ¶31, ¶33A, ¶34A–34B, ¶64
 - [ ] IAS 34 ¶10, ¶16A lead-in, ¶16A(m), ¶20(b), ¶61
 - [ ] IFRS 18 ¶67, ¶68, ¶69–71, ¶73: income taxes; discontinued operations; subtotals and the exception

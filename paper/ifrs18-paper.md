@@ -1,6 +1,6 @@
 # IFRS 18 transition: decision paper for the Chief Financial Officer
 
-**Saher Distributors Limited** (a fictional company) · Draft 4 · 8 December 2026 · Amounts in Rs million
+**Saher Distributors Limited** · Draft 5 · 8 December 2026 · Amounts in Rs million
 
 *Citations.* A bare ¶ reference is to IFRS 18. Saher's facts and figures are from the assignment brief, pp. 6–7 ("Assignment"). FY2026, the year ended 30 June 2026, is a **worked example**, not a period Saher will restate.
 
@@ -36,7 +36,7 @@ The S.R.O., not ICAP's report, is the adopting instrument. It is silent on early
 
 | Period | Dates | Role | Authority |
 |---|---|---|---|
-| FY2026 | 1 July 2025 – 30 June 2026 | Worked example only; precedes the required comparative, so reconciling it is optional | [¶C3][R1], [¶C6][R1] |
+| FY2026 | 1 July 2025 – 30 June 2026 | Worked example; precedes the required comparative, so reconciling it is optional | [¶C3][R1], [¶C6][R1] |
 | FY2027 | 1 July 2026 – 30 June 2027 | Required comparative: the period immediately before first application; restated and reconciled | [¶C3][R1], [¶31–32][R1] |
 | Q1 FY2028 | Quarter ended 30 September 2027 | First quarterly close; September 2026 quarter restated as its comparative | [¶C4–C5][R1]; [IAS 34 ¶20(b)][R3]; [IAS 34 IE, A2][R17] |
 | FY2028 | 1 July 2027 – 30 June 2028 | First annual statements: first year beginning on or after 1 January 2027 | [¶C1][R1]; [S.R.O. p. 1][R4] |
@@ -101,7 +101,7 @@ Checks: 3,600 − 1,350 − 620 + 100 + 30 − 70 − 25 = 1,665; 1,665 + 255 = 
 **Grouping, labels and judgements.**
 
 - *Labels.* "Other" is a label of last resort, so Saher's "other income" and "other expenses" captions should go ([¶43][R1], [¶B25][R1]). Two expenses shown by nature beside function lines make a mixed presentation: each line uses one basis and its label says what it includes ([¶78–79][R1], [¶B82][R1]).
-- *Workers' funds (provisional).* The 70 stays in operating only if neither fund is an IAS 12 income tax ([¶67][R1]). Finance should split the single figure by fund and document each fund's accounting treatment and legal basis. The IASB has tentatively decided to propose that a charge legislated as an either-or substitute for income tax goes in the income taxes category; an exposure draft is expected in the fourth quarter of 2026 ([IASB Update, July 2026][R10]; [IASB Update, September 2026][R11]). A fund meeting that test would move, raising profit before tax.
+- *Workers' funds (provisional).* The 70 stays in operating only if neither fund is an IAS 12 income tax ([¶67][R1]). Finance should split the figure by fund and document each fund's accounting treatment and legal basis. The IASB has tentatively decided to propose that a charge legislated as an either-or substitute for income tax goes in the income taxes category; an exposure draft is expected in the fourth quarter of 2026 ([IASB Update, July 2026][R10]; [IASB Update, September 2026][R11]). A fund meeting that test would move, raising profit before tax.
 
 **By-nature note.** Because Saher presents function lines, one note must give the totals of five specified expenses and the amount of each in every operating line ([¶83][R1]). It must also list any line outside operating that includes part of a total ([¶83(b)(ii)][R1]). The case puts the four supplied totals inside the function lines, so none is identified; Finance must check whether finance costs include IAS 19 net interest ([¶B54(d)][R1]) and whether the associate line includes an IAS 36 impairment or reversal ([¶54(b)][R1]).
 
@@ -119,7 +119,7 @@ Checks: 3,600 − 1,350 − 620 + 100 + 30 − 70 − 25 = 1,665; 1,665 + 255 = 
 
 **The test.** An MPM is a subtotal of income and expenses that (a) is used in public communications outside the financial statements, (b) conveys management's view of an aspect of the whole entity's performance, and (c) is neither listed in ¶118 nor required by IFRS ([¶117][R1]). Limb (b) is presumed unless rebutted ([¶119–120][R1]). Investor presentations and press releases are public communications; oral communications and their transcripts are not ([¶B119][R1]).
 
-**Assumption.** Both measures appear in written slides that Saher distributes publicly; the conclusions below depend on that. If the briefings were oral only, and neither measure appeared in any other qualifying public communication, limb (a) would fail and neither would be an MPM ([¶B119][R1]). In November 2026 the Interpretations Committee voted to finalise an agenda decision that confidential presentations to a few identified investors are not public communications ([IASB Agenda Paper 12A, Appendix G, pp. 32–33][R8]). At 8 December 2026 the decision still awaited the IASB, whose agenda scheduled the item for 9 December ([IASB meeting agenda, p. 3][R9]).
+**Assumption.** Both measures appear in written slides that Saher distributes publicly; the conclusions below depend on that. If the briefings were oral only, and neither measure appeared in any other qualifying public communication, limb (a) would fail and neither would be an MPM ([¶B119][R1]). In November 2026 the Interpretations Committee voted to finalise ([IASB Agenda Paper 12A, ¶15, p. 11][R8]) an agenda decision that confidential presentations to a few identified investors are not public communications ([Appendix G, pp. 32–33][R8]). At 8 December 2026 the decision still awaited the IASB, whose agenda scheduled the item for 9 December ([IASB meeting agenda, p. 3][R9]).
 
 | Test | EBITDA | Adjusted profit after tax |
 |---|---|---|
@@ -145,7 +145,7 @@ Checks: 3,600 − 1,350 − 620 + 100 + 30 − 70 − 25 = 1,665; 1,665 + 255 = 
 
 Adjusted profit after tax reconciles directly to profit for the year, a presented total: 1,060 − 30 + T = 1,030 + T. The gain needs its tax effect, T, and any non-controlling-interest effect, with the method disclosed ([¶123(d)–(e)][R1], [¶B141][R1]). *Missing inputs:* L and R; T; the tax effects of the 140 and the 40; and whether Saher has non-controlling interests.
 
-**Options for EBITDA.** Keep 2,145 with the MPM note, or switch to the exempt ¶118(b) subtotal and explain the break in trend. Because Saher has investing income, "EBITDA" would not describe that subtotal accurately; use the ¶118(b) wording ([¶B135][R1]; [BC365–BC366][R14]). Decide before FY2028: later changes need an explanation and restated comparatives unless impracticable ([¶124][R1]).
+**Options for EBITDA.** Keep 2,145 with the MPM note, or switch to the exempt ¶118(b) subtotal and explain the break in trend. If Saher switches, use the ¶118(b) wording, not "EBITDA": its current EBITDA includes 180 of deposit, T-bill and dividend income that the redefined subtotal excludes ([¶B135][R1]; [BC365–BC366][R14]). Decide before FY2028: later changes need explanation and restated comparatives unless impracticable ([¶124][R1]).
 
 **Covenant.** EBITDA must be at least 4 times finance costs (Assignment p. 6).
 
@@ -161,13 +161,13 @@ The floor is 4.0 × 410 = 1,640. Both ratios exceed it, but that is arithmetic, 
 - any accounting-change or frozen-GAAP clause; and
 - the test dates and measurement period.
 
-Then confirm with the lender, in writing, which basis applies from the first test date on or after 30 September 2027. If the definition tracks reported operating profit, the numerator falls by 180; if it is self-contained, nothing changes.
+Then confirm with the lender, in writing, which basis applies from the first test on or after 30 September 2027. If the definition tracks reported operating profit, the numerator falls by 180; if it is self-contained, nothing changes.
 
 **Investor messaging.** The FY2026 example leaves profit and cash unchanged; operating profit is 180 lower because treasury income moves to investing, which adds 255 to reach a new subtotal of 1,920. Saher will state its EBITDA definition and show both figures during the transition.
 
 ## 4. Cash flows and decisions
 
-**Starting point.** Under the amended IAS 7, the indirect method adjusts operating profit or loss ([IAS 7 ¶18(b), ¶20][R2]); Saher starts today from profit before taxation. On FY2026 figures the start rises by 155, from 1,510 to 1,665: finance costs of 410 less the investing category's 255. A higher start does not itself change operating cash flow: the adjustments that follow change with it. In the layout of IAS 7's illustrative statement, Saher's would open with operating profit of 1,665 and add depreciation and amortisation of 300 to show 1,965 ([IAS 7 IE, Example A][R16]). The amendments apply when IFRS 18 is applied ([IAS 7 ¶64][R2]).
+**Starting point.** Under the amended IAS 7, the indirect method adjusts operating profit or loss ([IAS 7 ¶18(b), ¶20][R2]); Saher starts today from profit before taxation. On FY2026 figures the start rises by 155, from 1,510 to 1,665: finance costs of 410 less the investing category's 255. A higher start does not itself change operating cash flow: the later adjustments change with it. In the layout of IAS 7's illustrative statement, Saher's would open with operating profit of 1,665 and add depreciation and amortisation of 300 to show 1,965 ([IAS 7 IE, Example A][R16]). The amendments apply when IFRS 18 is applied ([IAS 7 ¶64][R2]).
 
 **Interest and dividends.** With no specified main business activity assumed, ¶34A of IAS 7 applies rather than ¶34B ([IAS 7 ¶34A–34B][R2]); each flow is presented separately ([IAS 7 ¶31][R2]).
 
@@ -216,7 +216,7 @@ Resolved since Draft 3: IAS 7 and IAS 34 were read directly from prints of the I
 | R5 | Reports of the Boards 2025, Report of the Accounting Standards Board, printed pp. 162–163 (Annual Report 2025) | Institute of Chartered Accountants of Pakistan | 2025 | https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf |
 | R6 | Graded Assignment 1, IFRS 18 Transition: Assignment Brief and Rubric, version 1.3, pp. 5–7 ("Assignment") | Institute of Chartered Accountants of Pakistan | November 2026 | No public URL; course document held locally |
 | R7 | Effects Analysis: IFRS 18 *Presentation and Disclosure in Financial Statements*, p. 3 | International Accounting Standards Board | April 2024 | https://www.ifrs.org/content/dam/ifrs/publications/amendments/english/2024/effect-analysis-ifrs18-april2024.pdf |
-| R8 | Agenda Paper 12A, Finalisation of agenda decisions (staff paper for the IASB meeting of December 2026), Appendix G: Management-defined Performance Measures—Public Communications (IFRS 18), pp. 32–33 of 35 | IFRS Foundation | December 2026 | https://www.ifrs.org/content/dam/ifrs/meetings/2026/december/iasb/ap12a-finalisation-of-ads.pdf |
+| R8 | Agenda Paper 12A, Finalisation of agenda decisions (staff paper for the IASB meeting of December 2026): ¶15, p. 11 of 35, the Committee's vote; Appendix G, pp. 32–33 of 35, Management-defined Performance Measures—Public Communications (IFRS 18) | IFRS Foundation | December 2026 | https://www.ifrs.org/content/dam/ifrs/meetings/2026/december/iasb/ap12a-finalisation-of-ads.pdf |
 | R9 | Agenda, IASB Board Meeting, 7–9 December 2026, p. 3 of 3 | IFRS Foundation | December 2026 | https://www.ifrs.org/content/dam/ifrs/meetings/2026/december/iasb/agenda.pdf |
 | R10 | IASB Update July 2026 (Agenda Papers 12A–12C item) | International Accounting Standards Board | Meeting of 21 July 2026 | https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-july-2026/ |
 | R11 | IASB Update September 2026 (item on taxes that are not IAS 12 income taxes) | International Accounting Standards Board | Meeting of 22–23 September 2026 | https://www.ifrs.org/content/ifrs/home/news-and-events/updates/iasb/2026/iasb-update-september-2026.html |

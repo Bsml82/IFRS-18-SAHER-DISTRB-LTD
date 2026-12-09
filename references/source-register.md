@@ -1,6 +1,6 @@
 # Source register: IFRS 18 transition, Saher Distributors Limited
 
-Updated for Draft 4 of `paper/ifrs18-paper.md`. The Draft 4 checks were run on 9 December 2026 (UTC). The paper stays dated 8 December 2026 and reports the status of pending items at that date. Local copies sit in `Sources/`.
+Updated for Draft 5 of `paper/ifrs18-paper.md`. Draft 5 is Draft 4 with the two corrections and five one-word trims listed at the end of section F. The source checks were run for Draft 4 on 9 December 2026 (UTC), with one further read of Agenda Paper 12A for Draft 5. The paper stays dated 8 December 2026 and reports the status of pending items at that date. Local copies sit in `Sources/`.
 
 ## How each check was made
 
@@ -11,7 +11,7 @@ Updated for Draft 4 of `paper/ifrs18-paper.md`. The Draft 4 checks were run on 9
 | Browser | Opened in the desktop app's browser |
 | Fetch | Retrieved by a tool that returns a summary written by a small model, sometimes from a stored copy. It confirms substance, dates and numbering. It does not confirm wording |
 
-## A. Inventory of `Sources/` at Draft 4
+## A. Inventory of `Sources/` at Drafts 4 and 5
 
 | File | What it is | Pages | Text layer | Used as |
 |---|---|---|---|---|
@@ -90,12 +90,12 @@ Page numbers for R2, R3, R16 and R17 are pages of the local prints. Page numbers
 | 25 | The IASB tentatively decided to propose that a charge legislated as an either-or substitute for income tax goes in the income taxes category | §2 | R10, Agenda Papers 12A–12C item | Fetch | Meeting date 21 July 2026; the decision and its condition; ten of 12 members agreed |
 | 26 | An exposure draft is expected in the fourth quarter of 2026 | §2 | R11, item of 23 September 2026 | Fetch | Expected timing; 120-day comment period |
 | 27 | MPM definition, listed subtotals, presumption, public communications | §3 | R1 ¶117–120, p. A1027; ¶B119, p. A1065; ¶B121, ¶B124, p. A1066; ¶B127, p. A1067 | Direct (text) | Three limbs; ¶118(b) wording; oral communications excluded |
-| 28 | In November 2026 the Committee voted to finalise an agenda decision that confidential presentations to a few identified investors are not public communications | §3 | R8, paragraph 1 and Appendix G, pp. 32–33 of 35 | Fetch | Listed among the decisions to finalise; fact pattern; conclusion; refers to ¶117, ¶B119 and BC335; 13 comment letters; all 14 members voted to finalise; the IASB is asked whether it objects |
+| 28 | In November 2026 the Committee voted to finalise an agenda decision that confidential presentations to a few identified investors are not public communications | §3 | R8: ¶12(e), p. 10 of 35 (the decision is listed); ¶15, p. 11 of 35 (the vote); Appendix G, pp. 32–33 of 35 (the decision wording) | Fetch, three reads | ¶12 lists six agenda decisions, with public communications at (e). ¶15 records that all 14 Committee members voted to finalise them. Appendix G gives the fact pattern and conclusion and refers to ¶117, ¶B119 and BC335. 13 comment letters were received. The question to the IASB, on p. 11, is whether it objects. You supplied the ¶15, p. 11 pinpoint; the third fetch read agrees with it |
 | 29 | At 8 December 2026 the decision awaited the IASB; the agenda scheduled the item for 9 December | §3 | R9, p. 3 of 3 | Fetch | Wednesday 9 December 2026, 11.30–12.15, agenda reference 12, with the IFRIC Update beneath it. Page 1 notes that timings may change |
 | 30 | Neither ¶118(b) nor its Basis for Conclusions mentions reversals | §3 | R1 ¶118(b), p. A1027; R14 BC363–BC366, printed p. 93 | Direct (text) for ¶118(b); Fetch for the BC | ¶118(b) names impairments only. The fetch read found no mention of reversals in BC360–BC368 |
 | 31 | EY's view is that the subtotal covers reversals | §3 | R12 question 4-6, printed p. 128 (PDF p. 129) | Direct (text) | The question and EY's "How we see it" answer. EY's text cites IFRS 18.118(a) at this point; the subtotal is in ¶118(b) of the Standard |
 | 32 | The IASB listed the ¶118(b) subtotal as giving information similar to many EBITDA measures | §3 | R14 BC364–BC365, printed p. 93 | Fetch; EY p. 128 Direct (text) | The fetch read places the point in BC364. EY's account, read directly, gives the same reasoning and cites BC363–BC366 |
-| 33 | "EBITDA" would not describe the ¶118(b) subtotal accurately where there is investing income | §3 | R14 BC365–BC366, printed p. 93; R1 ¶B135, p. A1069 | Fetch; EY p. 128 Direct (text); ¶B135 Direct (text) | BC365: the IASB did not use the label because operating profit excludes investing items. BC366: the label can be accurate where there is no investing income. The application to Saher is my inference |
+| 33 | If Saher redefines EBITDA as the ¶118(b) subtotal, it should use the ¶118(b) wording, because its current EBITDA includes 180 of deposit, T-bill and dividend income that the redefined subtotal excludes | §3 | R6, pp. 6–7 (140 + 40 = 180, inside the 2,145); R1 ¶B135, p. A1069; R14 BC365–BC366, printed p. 93 | R6 and ¶B135 Direct (text); BC Fetch; EY p. 128 Direct (text) | The reason is Saher's own figures: 2,145 includes the 180 and the redefined subtotal does not. The investing total of 255 also includes the associate's 75, which is in neither measure. ¶B135: a label must represent the characteristics of the subtotal. BC365: the IASB did not call the subtotal EBITDA because operating profit excludes investing items. BC366 gives an example, an entity with no investing-category income, of when the label could be accurate; it does not state a condition. The recommendation is the paper's judgement, accepted by you |
 | 34 | Reconcile to the most directly comparable subtotal; a subtotal that is not presented must itself be reconciled, without tax and non-controlling-interest effects for that leg | §3 | R1 ¶123(c)–(e), p. A1028; ¶B136, ¶B140(a)–(b), p. A1070; ¶B141, p. A1071 | Direct (text) | Each requirement. EY printed p. 131, read directly, describes ¶B140 the same way |
 | 35 | Each reconciling item is tied to the line that includes it | §3 table | R1 ¶B137(a), p. A1070 | Direct (text) | The requirement |
 | 36 | Changes to an MPM need an explanation and restated comparatives unless impracticable | §3 | R1 ¶124, p. A1028 | Direct (text) | Sub-paragraphs (a)–(c) |
@@ -118,7 +118,7 @@ Every figure in the paper was recomputed by script from the assignment's inputs 
 | IFRS 18 IE, Note 1 (R18, Fetch) | Under each specified expense, the function lines that include it and a total, for two years | Totals of 280, 20, 1,150 and 45 are supplied; the function split is not | The paper shows supplied totals against missing splits. Row 4 asks for the note in this layout |
 | IFRS 18 IE, statement of profit or loss by function (R18, Fetch) | Function lines with some items presented separately, including lines labelled as other operating income and expenses; operating profit; profit before financing and income taxes | The paper names four lines instead of using "other" captions, because each can be given a more informative label (¶B25) | Subtotals match. No change |
 
-## E. IFRS 18 paragraphs cited in Draft 4, with printed pages in the local copy
+## E. IFRS 18 paragraphs cited in Draft 5, with printed pages in the local copy
 
 | Printed page | Paragraphs |
 |---|---|
@@ -130,9 +130,9 @@ Every figure in the paper was recomputed by script from the assignment's inputs 
 | A1065–A1071 | ¶B119 (A1065); ¶B121, ¶B124 (A1066); ¶B127 (A1067); ¶B135 (A1069); ¶B136, ¶B137, ¶B140 (A1070); ¶B141 (A1071) |
 | A1072–A1073 | ¶C1–C5 (A1072); ¶C6, ¶C8 (A1073) |
 
-The decision table also cites the range ¶49–67 (A1013–A1017). ¶B137 is new in Draft 4. ¶82(b) and ¶42 are no longer cited separately.
+The decision table also cites the range ¶49–67 (A1013–A1017). ¶B137 is new in Draft 4. ¶82(b) and ¶42 are no longer cited separately. Draft 5 cites the same paragraphs as Draft 4.
 
-## F. Changes between Draft 3 and Draft 4
+## F. Changes between Draft 3 and Draft 4, and between Draft 4 and Draft 5
 
 Reference numbers:
 
@@ -151,7 +151,7 @@ Passages:
 | Passage | Draft 3 | Draft 4 |
 |---|---|---|
 | Comparator for EBITDA | ¶118(b) subtotal, "a judgement for the auditor to confirm" | ¶118(b) subtotal on the case facts, as you decided. Fallback added: if management selects operating profit, tax and non-controlling-interest effects are needed for every reconciling item, including depreciation and amortisation (¶123(d)). Management owns and documents the judgement |
-| IASB's EBITDA rationale | Not cited | BC364–BC365 cited for why the subtotal is listed; BC365–BC366 for the label |
+| IASB's EBITDA rationale | Not cited | BC364–BC365 cited for why the subtotal is listed; BC365–BC366, with ¶B135, for the label |
 | Reversals | EY's view, with the Basis for Conclusions unread | ¶118(b) and BC363–BC366 are silent; EY's view read directly from the local copy |
 | Public communications | Tentative decision of June 2026; discussions concluded in November 2026 | The Committee voted in November 2026 to finalise; final wording in Agenda Paper 12A, Appendix G; at 8 December 2026 the IASB's consideration was scheduled for 9 December |
 | EBITDA reconciliation table | Three columns | Fourth column ties each item to its line (¶B137(a)) |
@@ -162,6 +162,15 @@ Passages:
 | Lender and investor lines in the summary | 37 words | 33 words |
 | "Could not verify" | 10 items | 7 items. Removed: origin of the IAS 7 and IAS 34 copies; Appendix D of April 2024; EY read through the fetch tool |
 
+Changes between Draft 4 and Draft 5 (9 December 2026):
+
+| Passage | Draft 4 | Draft 5 |
+|---|---|---|
+| Header line | Labelled Draft 4, with a bracketed descriptor after the company name | "Saher Distributors Limited · Draft 5 · 8 December 2026". The bracketed descriptor was removed at your request; the paper date is unchanged |
+| Label if EBITDA is redefined (§3, Options for EBITDA) | "Because Saher has investing income, 'EBITDA' would not describe that subtotal accurately" | The reason is now Saher's figures: current EBITDA includes 180 of deposit, T-bill and dividend income that the redefined subtotal excludes. BC366 is treated as an example, not a condition |
+| Agenda Paper 12A pinpoint (§3, Assumption; reference R8) | One citation to Appendix G, pp. 32–33 | The vote is cited to ¶15, p. 11; the decision wording to Appendix G, pp. 32–33 |
+| Five small trims to hold the word limit | "an explanation"; "the single figure"; "the adjustments that follow"; "first test date"; "Worked example only" | "explanation"; "the figure"; "the later adjustments"; "first test"; "Worked example" |
+
 ## G. Sources still not read word for word
 
 Each of these opens at the address given. A print saved into `Sources/`, as you did for IAS 7 and IAS 34, would let me read it directly.
@@ -169,7 +178,7 @@ Each of these opens at the address given. A print saved into `Sources/`, as you 
 | Exact title | URL | Pinpoint | Claim it would settle |
 |---|---|---|---|
 | Basis for Conclusions on IFRS 18 *Presentation and Disclosure in Financial Statements* (IASB, April 2024) | https://aasb.gov.au/admin/file/content105/c9/AASB18_BC_06-24.pdf | BC363–BC366, printed p. 93, under "Operating profit before depreciation, amortisation and specified impairments" | Claims 30, 32 and 33: the IASB's EBITDA rationale, the label point and the silence on reversals |
-| Agenda Paper 12A, Finalisation of agenda decisions, IASB meeting, December 2026 | https://www.ifrs.org/content/dam/ifrs/meetings/2026/december/iasb/ap12a-finalisation-of-ads.pdf | Paragraphs 1 and 12–15; Appendix G, pp. 32–33 of 35 | Claim 28: the November vote and the final wording on public communications |
+| Agenda Paper 12A, Finalisation of agenda decisions, IASB meeting, December 2026 | https://www.ifrs.org/content/dam/ifrs/meetings/2026/december/iasb/ap12a-finalisation-of-ads.pdf | ¶15, p. 11 of 35 (the vote); Appendix G, pp. 32–33 of 35 (the decision wording) | Claim 28: the November vote and the final wording on public communications |
 | Agenda, IASB Board Meeting, 7–9 December 2026 | https://www.ifrs.org/content/dam/ifrs/meetings/2026/december/iasb/agenda.pdf | p. 3 of 3, Wednesday 9 December, 11.30–12.15, reference 12 | Claim 29: status at 8 December 2026 |
 | Illustrative Examples on IFRS 18, 2026 issued text | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18-ie.html | Note 1; Note 2 (IE8) | Claim 41: layout of the by-nature and MPM notes |
 | Effects Analysis: IFRS 18 (IASB, April 2024) | https://www.ifrs.org/content/dam/ifrs/publications/amendments/english/2024/effect-analysis-ifrs18-april2024.pdf | p. 3 | Claim 9: the IASB's reasons |
@@ -210,6 +219,6 @@ Tick each line after opening the source and confirming the point.
 - [ ] IFRS 18 ¶123(c)–(e), ¶B136, ¶B137(a), ¶B140: comparator; line items; subtotal not presented; tax and non-controlling-interest effects
 - [ ] EY question 4-6, printed p. 128 (`Sources/` file 10, PDF p. 129)
 - [ ] Basis for Conclusions on IFRS 18, BC363–BC366 (section G)
-- [ ] Agenda Paper 12A, Appendix G, pp. 32–33, and the meeting agenda, p. 3 (section G)
+- [ ] Agenda Paper 12A: ¶15, p. 11 (the vote) and Appendix G, pp. 32–33 (the wording); the meeting agenda, p. 3 (section G)
 - [ ] Effects Analysis, p. 3; IASB Updates July and September 2026 (section G)
 - [ ] Calculation inputs agreed to the assignment brief, pp. 6–7

@@ -198,7 +198,7 @@ Open facts and source limits at 8 December 2026, each with the decision-table ro
 8. **IASB decisions after the paper date.** The IASB's agenda put item 12, Maintenance and Consistent Application, on 9 December 2026 ([IASB meeting agenda, p. 3][R9]); Agenda Paper 12A, which carries the public communications decision, belongs to that item. The outcome is not reported here. An exposure draft on taxes that are not IAS 12 income taxes was expected in the fourth quarter of 2026 ([IASB Update, September 2026][R11]); none was found. *Action: rows 7 and 8, status each quarter.*
 9. **Early application in Pakistan.** The S.R.O. is silent; the base case is unaffected. *No action: the paper assumes mandatory adoption.*
 10. **Other case gaps.** The evidence for the main business activity assessment; the split between cash equivalents and other T-bills; the split of interest paid between borrowings and leases; any capitalised interest; any dividend from the associate; any IAS 19 net interest or associate impairment in later years. *Action: row 2 for the assessment, row 5 for lines outside operating, row 9 for the cash flow items.*
-11. **Live links.** Paragraph anchors were tested against saved copies of the IFRS Foundation's pages, not the live site. The IAS 8 link opens the top of its page; ¶30–31 are on printed p. A1203 of the 2026 issued edition. *Action: test sample links on the live site before issue.*
+11. **Live links.** Paragraph anchors were tested against saved copies of the IFRS Foundation's pages, and a live check of three IFRS 18 links (¶C5, ¶82, ¶122) found no problem. The IAS 8 link opens the top of its page; ¶30–31 are on printed p. A1203 of the 2026 issued edition. *No action before issue.*
 
 ## References
 

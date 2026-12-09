@@ -179,7 +179,7 @@ Body word count: 2,998 (Draft 6: 2,996). The two added words are "item 12".
 | Dates table, FY2027 role | "its annual statements carry the pre-adoption note" | "its statements carry the pre-adoption note" | Word count |
 | Citations note | "from the assignment brief" | "from *IFRS 18 Transition, Graded Assignment 1: Assignment Brief and Rubric*, version 1.3" | Your instruction to cite the brief by full title, version and page |
 | R6 in References | Short title | Full title, version and course | Same |
-| "Could not verify", item 11 | IAS 8 read only through a summarising tool | Live links tested against saved copies; IAS 8 ¶30–31 on printed p. A1203 | IAS 8 now read directly from file 27 |
+| "Could not verify", item 11 | IAS 8 read only through a summarising tool | Live links: anchors tested against saved copies, your live check of ¶C5, ¶82 and ¶122 found no problem; IAS 8 ¶30–31 on printed p. A1203; no action before issue | IAS 8 now read directly from file 27; your live result (section K), received after the first Word build, so the Word file was rebuilt |
 | R19 in References | ¶30–31 | ¶30–31, printed p. A1203 | Verified page reference, because the IAS 8 web anchor still cannot be tested |
 | Six sentences in §1–§4 | – | Wording tightened with no change of meaning (for example "from its IAS 1 amount to its restated amount" became "from IAS 1 amounts to restated amounts") | Word count |
 
@@ -249,7 +249,7 @@ Not found anywhere: an IASB text on whether reversals fall within the ¶118(b) s
 | IAS 7 (R2) | `#IAS07_<paragraph>`, for example `#IAS07_34A` | Each of the six anchors used exists as an element id in your saved `ias7.html` |
 | IAS 34 (R3) | `#IAS34_<paragraph>`, for example `#IAS34_16A` | Each of the four anchors used exists as an element id in your saved `ias34.html` |
 | IFRS 18 (R1) | `#IFRS18_<paragraph>`, for example `#IFRS18_C5` | Tested one by one on 9 December 2026 against your saved `ifrs18X.html`. Each of the 55 anchors exists as an element id, and the text of each element begins with the cited paragraph number. Separately, 44 of the 55 are also targets of links in the IFRS Foundation's other saved pages. The live page could not be opened from here (see below) |
-| IAS 8 (R19) | None from Draft 7 | Not confirmed, so removed. Your IAS 8 copy is a PDF (file 27), which has no web-page anchors, and the saved IFRS Foundation pages link to 17 IAS 8 anchors, among them `#IAS08_10`, `#IAS08_28`, `#IAS08_39` and `#IAS08_6A`, but none to `#IAS08_30`. The link opens the top of the IAS 8 page, the citation names the paragraph, and the References give the verified page, printed p. A1203. The page's address is the one the saved IFRS 18 page uses for its own IAS 8 links |
+| IAS 8 (R19) | None from Draft 7 | Not confirmed, so removed. Your IAS 8 copy is a PDF (file 27), which has no web-page anchors, and the saved IFRS Foundation pages link to 17 IAS 8 anchors, among them `#IAS08_10`, `#IAS08_28`, `#IAS08_39` and `#IAS08_6A`, but none to `#IAS08_30`. The link opens the top of the IAS 8 page, the citation names the paragraph, and the References give the verified page, printed p. A1203. You mentioned saving `Sources/ias8.html`; when checked on 9 December 2026 it was not in `Sources/` or elsewhere in the connected folder, so the web anchor `#IAS08_30` remains untested. The page's address is the one the saved IFRS 18 page uses for its own IAS 8 links |
 | IFRS 18 Illustrative Examples (R18) | `#IFRS18_IE8`, `#IFRS18_IE_note_1` | Both exist as element ids in your saved `ifrs18-ie.html` |
 | Assignment (R6) | `#page=6`, `#page=7` on the copy in `Sources/` | Printed pages 6 and 7 are PDF pages 6 and 7. The link is relative, so it works in your folder and in the repository while the file stays there |
 | Effects Analysis (R7); Agenda Paper 12A (R8) | `#page=3`; `#page=11` and `#page=32` | Printed and PDF page numbers agree in the saved copies |
@@ -266,7 +266,7 @@ How the IFRS 18 page was checked:
 
 - *What the saved page is.* `ifrs18X.html` holds 777 element ids beginning `IFRS18_`. Its title is IFRS 18 and its metadata reads "(C) Copyright 2026". Its relative links to other Standards (`ias8.html`, `ias12.html` and so on) fit the folder of the address in R1. The page does not state its own address, so the match to the 2026 issued folder rests on those links and the copyright year.
 - *Wording.* Twelve cited paragraphs (¶53, ¶67, ¶82, ¶118, ¶123, ¶B67, ¶B68, ¶B119, ¶B135, ¶C1, ¶C5, ¶C6) were compared with the local PDF (file 1). The text agrees, apart from bracketed "[Refer: …]" cross-reference notes that appear only on the web page.
-- *Live destinations.* Neither the live page nor the anchors could be opened from here. ifrs.org refused the built-in browser, the Claude in Chrome extension was not connected, and the workspace and your computer's shell both lack network access to ifrs.org. The test is therefore against your saved copy of the page, not the live site.
+- *Live destinations.* I could not open the live page or its anchors. ifrs.org refused the built-in browser, the Claude in Chrome extension was not connected, and the workspace and your computer's shell both lack network access to ifrs.org. My test is therefore against your saved copy. Your own live check of three links is recorded separately, in section K.
 
 ## K. Your live link check, recorded separately from my saved-file checks
 
@@ -274,17 +274,17 @@ My checks in section J tested each anchor against your saved copies of the IFRS 
 
 | Link in the paper | Expected destination | Your result |
 |---|---|---|
-| ¶C5 | `ifrs18.html#IFRS18_C5` | Not received |
-| ¶82 | `ifrs18.html#IFRS18_82` | Not received |
-| ¶122 | `ifrs18.html#IFRS18_122` | Not received |
+| ¶C5 | `ifrs18.html#IFRS18_C5` | Fine |
+| ¶82 | `ifrs18.html#IFRS18_82` | Fine |
+| ¶122 | `ifrs18.html#IFRS18_122` | Fine |
 
-Your message of 9 December 2026 contained the placeholder "[enter the result for ¶C5, ¶82 and ¶122]" in place of the results, so none is recorded yet.
+Your report, 9 December 2026, verbatim: "My live IFRS 18 link-check result was fine." It covers the three links named in your earlier message and gives no per-link detail, so the same result is shown against each. I did not see the live pages myself. An earlier message the same day carried a placeholder instead of the result.
 
 ## L. Reviewer checklist
 
 Tick each line after opening the source and confirming the point.
 
-- [ ] Three IFRS 18 links chosen at random open at the cited paragraph on the live site
+- [x] Three IFRS 18 links open at the cited paragraph on the live site: ¶C5, ¶82 and ¶122, reported fine by you on 9 December 2026 (section K)
 - [ ] IFRS 18 ¶C1, ¶C3, ¶C5: effective date; comparative-period reconciliation; first-year interim reconciliations for quarter and year to date
 - [ ] SECP S.R.O. 2444(I)/2025, p. 1: number, date and the 1 January 2027 date
 - [ ] ICAP Reports of the Boards 2025, printed pp. 162–163: recommendation and Council approval in August 2025

@@ -1,14 +1,14 @@
 # IFRS 18 transition: operating manual for the finance team
 
-**Saher Distributors Limited** · Draft 3 · 9 December 2026 · Amounts in Rs million
+**Saher Distributors Limited** · Draft 4 · 10 December 2026 · Amounts in Rs million
 
-*Baseline.* This manual applies the final CFO paper dated 8 December 2026, commit 30c4bed ([CFO paper][P]). Company facts come from the course brief, version 1.3 ([Assignment pp. 6–7][R6-p6]). A bare ¶ is IFRS 18. SECP adopted IFRS 18 for annual periods beginning on or after 1 January 2027 ([S.R.O. p. 1][R4]), so Saher first applies it from 1 July 2027 ([¶C1][R1-C1]); FY2027 is the restated comparative year and FY2026 a worked example.
+*Baseline.* This manual applies the final CFO paper of 8 December 2026, commit 30c4bed ([CFO paper][P]). Company facts come from the course brief, version 1.3 ([Assignment pp. 6–7][R6-p6]). A bare ¶ is IFRS 18. SECP adopted IFRS 18 for annual periods beginning on or after 1 January 2027 ([S.R.O. p. 1][R4]), so Saher first applies it from 1 July 2027 ([¶C1][R1-C1]); FY2027 is the restated comparative year and FY2026 a worked example.
 
 ## 0. How to use this manual
 
 **Labels.** *Std* marks a Standard's requirement, *Law* a legal deadline ("s." is a Companies Act 2017 section), *Prop* a proposed role, control or date for the CFO to confirm; every WP owner and due date is *Prop*.
 
-**Working papers (WP).** The preparer completes, evidences, initials and dates each WP; the named reviewer performs its review check, logs exceptions in WP-16 and signs. File as `WP-nn_name_period`; number each source document E-nn and quote it wherever its amount reappears.
+**Working papers (WP).** The preparer completes, evidences, initials and dates each WP; the named reviewer performs its review check, logs exceptions in WP-16 and signs. File as `WP-nn_name_period`; index each source document as E-nn, with its owner, and quote that number wherever its amount reappears.
 
 **Exceptions.** Escalate preparer → reviewer → Financial Controller ("Controller"), the IFRS 18 owner → CFO → audit committee. Any change to the CFO paper's figures, categories, judgements or open facts needs CFO approval first (*Prop*).
 
@@ -20,7 +20,7 @@
 | Comparative periods are incomplete or wrong | 04 | Head of Financial Reporting | Agrees to published reports; moves net to zero; profit unchanged | Copy per period; ledger extracts | Unreconciled difference or profit change: Controller |
 | An MPM is missed or mislabelled | 07–09 | Head of Investor Relations | Inventory agrees to website and briefings; reconciliations tie | Inventory; note draft; tax schedule | New public subtotal or label: CFO, then audit committee |
 | A covenant statement uses the wrong basis | 11, 12 | Head of Treasury | Clauses extracted; ratio on agreed definition; lender confirmation | Clause extract; computation; lender letter | Agreement silent on accounting changes, or reading below 4.0×: CFO |
-| A report is late or incomplete | 00, 14, 15 | Controller | Company Secretary confirms *Law* dates and PSX notices; package agrees to WP-14 or 15 | Close calendar; PSX intimations; signed package; acknowledgements | Date unconfirmed, or component missing, 10 working days before due: CFO |
+| A report is late or incomplete | 00, 14, 15 | Controller | *Law* dates and PSX notices confirmed; package agrees to WP-14 or 15 | Close calendar; PSX intimations; signed package; acknowledgements | Date unconfirmed, or component missing, 10 working days before due: CFO |
 
 ## 1. Transition timetable (WP-00)
 
@@ -38,20 +38,20 @@ Preparer: Controller. Reviewer: CFO. Due 31 December 2026. *Law* dates run from 
 | 31 May 2027 | Cash flows re-presented; September and December 2027 packages dry-run | Prop | Head of Financial Reporting → Controller | WP-04, 10 | WP-10, 14 |
 | 30 Jun 2027 | Lender confirmation; pre-adoption note drafted; FY2027 captured on both bases | Prop | Head of Treasury, CFO; Controller → CFO | WP-04, 11 | WP-11, 13 |
 | 28 Oct 2027 | FY2027 statements, IAS 1 with pre-adoption note, laid at the AGM | Law ([s. 132(1)][R20], [s. 223(2)][R20]) | Controller → CFO, board | WP-13 | Signed statements |
-| AGM + 30 days | Adopted statements filed with the registrar, each year | Law ([s. 233(1)][R20]) | Company Secretary → Controller | Adopted statements | Registrar acknowledgement |
+| AGM + 30 days | Adopted statements filed with registrar | Law ([s. 233(1)][R20]) | Company Secretary → Controller | Adopted statements | Registrar acknowledgement |
 | 30 Oct 2027 (Sat): Company Secretary to confirm | First IFRS 18 interim: quarter to 30 September 2027 | Law (s. 237(1)); Std ([¶C4–C5][R1-C4]) | Head of Financial Reporting → Controller | WP-04, 08, 10 | WP-14 |
 | 29 Feb 2028; 30 Apr 2028 (Sun): Company Secretary to confirm | Half-year to 31 December 2027, auditor-reviewed; quarter to 31 March 2028 | Law (s. 237(1)) | As above | WP-14 rolled forward | WP-14 |
 | 28 Oct 2028 (Sat): Company Secretary to confirm | First IFRS 18 annual statements laid at the AGM | Law (s. 132(1), s. 223(2)); Std ([¶C3][R1-C3]) | Controller → CFO, audit committee, board | WP-04, 15 | WP-15 |
 
-**Notice, filing and publication** (*Law*). Give PSX a week's notice of the board meeting on the accounts ([PSX 5.9.2][R23]); observe the closed period ([PSX 5.6.4][R23]); release results to the Commission and PSX first ([PSX 5.6.1(a)][R23]). Post each quarterly report on the website and send it to the Commission, PSX and the registrar ([s. 237(2)][R20]). Send the annual report to members, the Commission, the registrar and PSX, and post it, 21 days before the AGM ([s. 223(6)–(7)][R20], [PSX 5.6.9(a)][R23]), with 21 days' notice ([s. 132(3)][R20]); send PSX any AGM extension letter within 48 hours ([s. 132(1)][R20], [PSX 5.7.1(b)][R23]). Hold a corporate briefing session within 30 days after the AGM, publishing the presentation a day ahead ([PSX 5.7A.1, 5.7A.3(c)][R23]). The Company Secretary keeps each file sent and its timestamped acknowledgement (*Prop*).
+**Notice, filing and publication** (*Law*). Give PSX a week's notice of the board meeting on the accounts ([PSX 5.9.2][R23]); observe the closed period ([PSX 5.6.4][R23]); release results to the Commission and PSX first ([PSX 5.6.1(a)][R23]). Post quarterly reports online and send them to the Commission, PSX and registrar ([s. 237(2)][R20]). Send the annual report to members, the Commission, registrar and PSX, and post it, 21 days before the AGM ([s. 223(6)–(7)][R20], [PSX 5.6.9(a)][R23]), with 21 days' notice ([s. 132(3)][R20]); send PSX any extension letter within 48 hours ([s. 132(1)][R20], [PSX 5.7.1(b)][R23]). Hold the corporate briefing session within 30 days of the AGM, publishing slides a day ahead ([PSX 5.7A.1, 5.7A.3(c)][R23]). The Company Secretary makes each posting and submission, keeping the file and its timestamped acknowledgement (*Prop*).
 
-Review check: each milestone has an owner, input and evidence; before approval, the Company Secretary confirms in writing each *Law* date and the law in force, including the Companies (Amendment) Bill, 2026 ([National Assembly][R26]).
+Review check: each milestone has an owner, input and evidence; before approval, the Company Secretary confirms in writing each *Law* date and the law in force, including the Companies (Amendment) Bill, 2026 ([bill text][R26]; open item 11).
 
-**Controller decision: FY2027 interim reports** (December 2026 half-year; March 2027 quarter). IFRS 18 does not yet apply ([¶C1][R1-C1]). If condensed, as the paper's use of ¶C4 assumes, a sentence on it is voluntary ([IAS 34 ¶10][R3-10], [IAS 34 ¶16A][R3-16A], [IAS 34 ¶23][R3-23]); if a complete set, include the [IAS 8 ¶30–31][R19] note ([IAS 34 ¶7][R3-7], [IAS 34 ¶9][R3-9]). The Controller confirms the form and signs (*Prop*).
+**Controller decision: FY2027 interim reports.** IFRS 18 does not yet apply ([¶C1][R1-C1]). If condensed, as the paper's use of ¶C4 assumes, a sentence on it is voluntary ([IAS 34 ¶10][R3-10], [IAS 34 ¶16A][R3-16A], [IAS 34 ¶23][R3-23]); if a complete set, include the [IAS 8 ¶30–31][R19] note ([IAS 34 ¶7][R3-7], [IAS 34 ¶9][R3-9]). The Controller confirms the form and signs (*Prop*).
 
 ## 2. Classify and map
 
-**WP-01 Classification memo.** Preparer: Head of Financial Reporting. Reviewer: Controller; the external auditor reviews. Due 31 January 2027.
+**WP-01 Classification memo.** Preparer: Head of Financial Reporting. Reviewer: Controller, then the external auditor. Due 31 January 2027.
 
 1. *Main business activity.* Record whether investing in assets or financing customers is a main business activity, with evidence such as board-approved activity descriptions and retailer credit terms ([¶49][R1-49], [¶B32–B33][R1-B32]). The paper assumes neither.
 2. *Exchange loss of 25.* Obtain the foreign supplier's terms. Without interest on extended credit it is operating ([¶B65][R1-B65]); otherwise the whole difference goes to one category by judgement, or to operating on undue cost or effort ([¶B67–B68][R1-B67]).
@@ -173,7 +173,7 @@ Review check: presentation changes only; captions match the MPM note and investo
 
 1. Log each communication outside the financial statements ([¶B119][R1-B119]) and test each subtotal: public use; management's view of the whole entity, presumed unless rebutted; not listed in ¶118 or required by IFRS ([¶117–120][R1-117]). Record internal use ([¶B121][R1-B121], [¶B127][R1-B127]).
 2. Carry the paper's conclusion: on the written-slides assumption, EBITDA (2,145) and adjusted profit after tax (1,030 + T) are MPMs ([CFO paper §3][P]). Oral-only briefings would fail the public-use test.
-3. Each quarter-end, record the status of the pending agenda decision, whose facts are narrower than Saher's ([Agenda Paper 12A, Appendix G, pp. 32–33][R8-p32]), and its outcome ([project page][R21]).
+3. Each quarter-end, record the pending agenda decision's status and outcome ([project page][R21]); its facts are narrower than Saher's ([Agenda Paper 12A, Appendix G, pp. 32–33][R8-p32]).
 
 | Communication | Date | Access and redistribution | Subtotals used | Public use | Management's view | Not listed or required | MPM? |
 |---|---|---|---|---|---|---|---|
@@ -203,13 +203,13 @@ Review check: the inventory agrees to the investor relations calendar and websit
 | Gain on disposal of delivery vehicles | (30) | Same name | T | WP-09 |
 | **Adjusted profit after tax** | **1,030 + T** | | | |
 
-Review check: 1,965 + L − R + 140 + 40 − L + R = 2,145; amounts agree to WP-03. If EBITDA is redefined, use the ¶118(b) wording, not "EBITDA" ([CFO paper §3][P]).
+Review check: 1,965 + L − R + 140 + 40 − L + R = 2,145; 1,060 − 30 + T = 1,030 + T; amounts agree to WP-03. If EBITDA is redefined, use the ¶118(b) wording, not "EBITDA" ([CFO paper §3][P]).
 
 **WP-09 Tax and non-controlling-interest effects.** Preparer: Head of Tax. Reviewer: Controller. Due 31 March 2027; proposal status quarterly.
 
-1. Compute the tax effect of T, the 140, the 40, L and R at the statutory rate, by reasonable pro rata allocation or by a more appropriate method, using the tax computation's rates; record the method ([¶B141][R1-B141], [¶123(e)][R1-123]).
-2. Confirm from the consolidation schedule whether Saher has non-controlling interests; if so, compute their share of each item.
-3. Write a memo per workers' fund: statutory basis, IAS 12 or IAS 19 scope, and whether any amount is in the 1,150. Track the IASB proposal, which covers only a charge legislated as an either-or substitute for income tax ([IASB Update, July 2026][R10]).
+1. Compute the tax effect of T, the 140, the 40, L and R at the statutory rate, by reasonable pro rata allocation or another more appropriate method, using the tax computation's rates; record the method ([¶B141][R1-B141], [¶123(e)][R1-123]).
+2. Confirm from the consolidation schedule whether Saher has non-controlling interests; if so, compute their share of each item from the entity that recorded it.
+3. Write a memo per workers' fund: statutory basis, IAS 12 or IAS 19 scope, and whether any amount is in the 1,150. Track the IASB proposal, limited to charges legislated as either-or substitutes for income tax ([IASB Update, July 2026][R10]).
 
 | Item | Amount | Method | Rate or basis | Tax effect | Non-controlling share | Evidence |
 |---|---:|---|---|---|---|---|
@@ -225,8 +225,8 @@ Review check: one method applied consistently, agreed to the tax computation.
 **WP-10 Cash flow re-presentation.** Preparer: Head of Financial Reporting with Treasury data. Reviewer: Controller. Due 31 May 2027.
 
 1. Start the indirect method from operating profit ([IAS 7 ¶18(b)][R2-18]); the amendments apply with IFRS 18 ([IAS 7 ¶64][R2-64]). FY2026 starts at 1,665, not 1,510: 155 higher (410 − 255).
-2. Adjust for non-cash items and for operating items whose cash effects are investing, such as the 30 gain ([IAS 7 ¶20][R2-20]); its disposal proceeds are investing ([IAS 7 ¶16(b)][R2-16]).
-3. Take cash amounts from the treasury cash book, not the profit-or-loss amounts of 410 and 140 ([Assignment p. 6][R6-p6]), listing every interest and dividend flow, including the 300 paid, with its evidence number, and present each separately ([IAS 7 ¶31][R2-31]). Treasury also gives the borrowings and leases split of interest paid, and any capitalised interest.
+2. Adjust for non-cash items and for operating items whose cash effects are investing, such as the 30 gain ([IAS 7 ¶20][R2-20]); its disposal proceeds, agreed to the bank receipt, are investing ([IAS 7 ¶16(b)][R2-16]).
+3. Take cash amounts from the treasury cash book, not the profit-or-loss amounts of 410 and 140 ([Assignment p. 6][R6-p6]), listing every interest and dividend flow, including the 300 paid, with its evidence number, and present each separately ([IAS 7 ¶31][R2-31]). Treasury also splits interest paid between borrowings and leases and reports any capitalised interest.
 
 | Cash item | Cash | Today | Amended IAS 7 | Operating | Investing | Financing |
 |---|---:|---|---|---:|---:|---:|
@@ -236,9 +236,9 @@ Review check: one method applied consistently, agreed to the tax computation.
 | Dividends paid ([IAS 7 ¶33A][R2-33A]) | 300 | Financing | Financing | – | – | – |
 | **Movement** | | | | **+220** | **+175** | **−395** |
 
-4. Check that movements sum to zero (220 + 175 − 395 = 0); as that cannot reveal a flow missing from both versions, also tie opening cash plus net cash flow to closing cash on both bases ([IAS 7 ¶45][R2-45]), balances the case omits.
+4. Check that movements sum to zero (220 + 175 − 395 = 0); as that misses a flow absent from both versions, also tie opening plus net cash flow to closing cash on both bases ([IAS 7 ¶45][R2-45]), balances the case omits.
 
-Layout: as [IAS 7 IE, Example A][R16]. Review check: each amount traces to the cash book and bank; the cash tie agrees on both bases.
+Keep both versions, laid out as [IAS 7 IE, Example A][R16]. Review check: each amount traces to the cash book and bank; the cash tie agrees on both bases.
 
 **WP-11 Covenant review.** Preparer: Head of Treasury. Reviewer: CFO. Clauses by 31 January 2027; lender by 30 June 2027.
 
@@ -255,24 +255,24 @@ Review check: no compliance statement before steps 1 and 4; clause extract, comp
 |---|---|---|---|---|---|
 | 1 | Audit committee | MPM decision and labels | WP-07, 08 | CFO | |
 | 2 | Lender | Covenant basis | WP-11 | CFO | |
-| 3 | Investors, with FY2027 results | Profit unchanged; operating profit redefined; FY2027 bridge from signed WP-04, any 1,845 to 1,665 labelled FY2026; measures and labels | WP-04, 08, 10 | CFO | |
+| 3 | Investors, with FY2027 results | Profit unchanged; operating profit redefined; FY2027 bridge from signed WP-04; any 1,845 to 1,665 bridge labelled the FY2026 worked example; measures and labels | WP-04, 08, 10 | CFO | |
 
 Review check: every figure agrees to a signed WP and states its year; no covenant statement before WP-11.
 
 ## 6. Reporting packages
 
-**WP-13 FY2027 pre-adoption note.** Preparer: Controller. Reviewer: CFO. Draft by 30 June 2027; final with the statements. Disclose that IFRS 18 is not yet applied and its known or reasonably estimable effect ([IAS 8 ¶30][R19]), covering title, nature of change, required and planned date (1 July 2027), and expected effect or that it is not reasonably estimable ([IAS 8 ¶31][R19]). Quantify the operating profit change, investing category and new subtotal from WP-04's annual column, and the cash flow reclassification from the FY2027 WP-10. Review check: amounts agree to the signed WP-04 and WP-10.
+**WP-13 FY2027 pre-adoption note.** Preparer: Controller. Reviewer: CFO. Draft by 30 June 2027. Disclose that IFRS 18 is not yet applied and its known or reasonably estimable effect ([IAS 8 ¶30][R19]), covering title, nature of change, required and planned date (1 July 2027), and expected effect or that it is not reasonably estimable ([IAS 8 ¶31][R19]). Quantify, from the signed FY2027 WP-04 and WP-10, the operating profit change, investing category, new subtotal and cash flow reclassification. Review check: amounts agree to those WPs.
 
 **WP-14 First interim package: quarter ended 30 September 2027.** Preparer: Head of Financial Reporting. Reviewer: Controller; the CFO approves. Dry run by 31 May 2027.
 
 | Component | Requirement | Saher content | Evidence |
 |---|---|---|---|
-| Statements and periods | [IAS 34 ¶8][R3-8], [IAS 34 ¶20][R3-20]; [IAS 34 IE, A2][R17] | Balance sheet at 30 September 2027 and 30 June 2027; profit or loss and comprehensive income for the quarter (also year to date) against the quarter ended 30 September 2026; changes in equity and cash flows (from operating profit, [IAS 7 ¶18(b)][R2-18]), year to date with comparatives | WP-04, 10 |
-| Earnings per share | [IAS 34 ¶11][R3-11] | Basic and diluted, in the profit-or-loss statement | EPS computation |
+| Statements and periods | [IAS 34 ¶8][R3-8], [IAS 34 ¶20][R3-20]; [IAS 34 IE, A2][R17] | Balance sheet at 30 September 2027 and 30 June 2027; profit or loss and comprehensive income, quarter and year to date; changes in equity and cash flows (from operating profit, [IAS 7 ¶18(b)][R2-18]), year to date; each against FY2027's same periods | WP-04, 10 |
+| Earnings per share | [IAS 34 ¶11][R3-11] | Basic and diluted, with profit or loss | EPS computation |
 | Headings and subtotals | [¶C4][R1-C4] | Operating profit and profit before financing and income taxes, despite [IAS 34 ¶10][R3-10] | Mock statement |
-| Transition reconciliation | [¶C5][R1-C5] | Each profit-or-loss line, previously reported to restated, for the comparative quarter and comparative year to date | WP-04 |
+| Transition reconciliation | [¶C5][R1-C5] | Each profit-or-loss line, previously reported to restated, for the comparative quarter and year to date | WP-04 |
 | Policy change | [IAS 34 ¶16A(a)][R3-16A] | Nature and effect of adopting IFRS 18 | Draft note |
-| MPMs | [IAS 34 ¶16A(m)][R3-16A] | The WP-08 note for the period, cross-referenced only to documents available on the same terms and time ([IAS 34 ¶16A][R3-16A]) | WP-08 |
+| MPMs | [IAS 34 ¶16A(m)][R3-16A] | The WP-08 note, cross-referenced only to documents available on the same terms and time ([IAS 34 ¶16A][R3-16A]) | WP-08 |
 
 Later FY2028 interim reports repeat it, reconciling the comparative quarter and six or nine months ([¶C5][R1-C5]). Only the ¶C4–C5 rows are first-year rules ([IAS 34 ¶61][R3-61]); every later report keeps the statements, EPS and MPM note. Review check: reconciliations agree to WP-04; every row is present.
 
@@ -301,12 +301,12 @@ Preparers tick; the reviewer tests and signs; the Controller signs before each r
 | 9 | Reporting package | Four statements, EPS, headings, reconciliations and MPM note | WP-13 to 15 |
 | 10 | Deadline, filing and paper | Law in force and dates confirmed; submissions acknowledged; figures, terms and open facts match the paper or have CFO approval | Close calendar; acknowledgements |
 
-**Open exceptions.** The reviewer logs each; no output on hold is released until its exception clears (*Prop*).
+**Open exceptions.** The reviewer logs each and may sign; no output on hold is released until the reviewer records its clearance (*Prop*).
 
-| Exception | Evidence number | Owner | Clears by | Output on hold |
-|---|---|---|---|---|
-| T and disposal proceeds for the 30 gain | | Head of Tax; Fixed Assets Accountant | | WP-08 to 10 |
-| | | | | |
+| Exception | Evidence number | Owner | Clears by | Output on hold | Cleared (date, initials) |
+|---|---|---|---|---|---|
+| T, recording entity and proceeds for the 30 gain | Per WP-09, 10 | Head of Tax; Fixed Assets Accountant | 31 Mar 2027 | WP-08 to 10 | |
+| | | | | | |
 
 Preparer ____ date ____ · Reviewer ____ date ____ · Controller ____ date ____
 
@@ -318,15 +318,14 @@ Preparer ____ date ____ · Reviewer ____ date ____ · Controller ____ date ____
 - **Specified expenses:** the five by-nature totals ([¶83][R1-83]; WP-05).
 - **MPM:** management-defined performance measure ([¶117][R1-117]).
 - **¶118(b) subtotal:** operating profit before depreciation, amortisation and IAS 36 impairments ([¶118(b)][R1-118]); 1,965 + L − R.
-- **EBITDA as Saher defines it:** 1,845 + 300 = 2,145.
-- **Adjusted profit after tax:** 1,060 − 30 + T.
+- **Saher's MPMs:** EBITDA, 1,845 + 300 = 2,145; adjusted profit after tax, 1,060 − 30 + T.
 - **L, R, T:** operating IAS 36 losses, reversals, and the tax effect of the 30 gain; all open.
 - **Workers' funds:** Workers' Profit Participation Fund and Workers' Welfare Fund; 70, operating, provisional.
 - **Pre-adoption note:** the [IAS 8 ¶30][R19] note in the FY2027 statements.
 
 ## Could not verify
 
-Open facts at 9 December 2026. Items 1–10 carry the CFO paper's list; items 11–13 are new to this manual. Each names the working paper that resolves it.
+Open facts at 9 December 2026; item 11 is updated to 10 December 2026. Items 1–10 carry the CFO paper's list; items 11–13 are new to this manual. Each names the working paper that resolves it.
 
 1. **Loan terms.** The case gives only the 4× floor ([Assignment p. 6][R6-p6]): no EBITDA or finance costs definition, accounting-change clause, measurement period or test date. *WP-11.*
 2. **Investor briefings.** What material existed, which measures it contained, who could access it and whether it could be redistributed. *WP-07.*
@@ -338,7 +337,7 @@ Open facts at 9 December 2026. Items 1–10 carry the CFO paper's list; items 11
 8. **IASB decisions after the paper date.** At 9 December 2026 the IASB had published neither its decision on the public communications agenda decision ([project page][R21]) nor the exposure draft on taxes that are not IAS 12 income taxes ([project page][R22]); no IASB Update for December 2026 was available. This matches the paper. *Quarterly status note; WP-07, WP-09.*
 9. **Early application in Pakistan.** The S.R.O. is silent ([S.R.O. p. 1][R4]); the manual assumes mandatory adoption. *No action.*
 10. **Other case gaps.** Evidence for the main business activity assessment; the split between cash equivalents and other T-bills; the split of interest paid between borrowings and leases; any capitalised interest; any dividend from the associate; any IAS 19 net interest or associate impairment in later years; the vehicle disposal proceeds; opening and closing cash. *WP-01, WP-05, WP-10.*
-11. **Legal dates (new).** Sections 132, 223, 233 and 237 were read in SECP's consolidated Act of 18 August 2022 ([Companies Act][R20]). SECP lists no amending Act since ([SECP Acts page][R24]). A Companies (Amendment) Bill, 2026 was introduced in the National Assembly on 19 October 2026 ([National Assembly][R26]). Its text, a 58-page scan, could not be read here, so the sections it would change, and whether it has passed or commenced, are unverified; the Company Secretary reads it before each calendar is approved. PSX clauses follow the Rule Book updated 23 September 2026 ([PSX Regulations][R23]); later PSX notices were not reviewed. Weekend due dates, day counts and holidays: Company Secretary to confirm. *WP-00.*
+11. **Legal dates (new).** Sections 132, 223, 233 and 237 were read in SECP's consolidated Act of 18 August 2022 ([Companies Act][R20]); SECP lists no amending Act since ([SECP Acts page][R24]). The Companies (Amendment) Bill, 2026, introduced on 19 October 2026, would amend all four ([bill text][R26]): clause 78 replaces s. 132(3)–(4), keeping 21 days' AGM notice for a listed company but letting the Commission notify a shorter period (PDF pp. 27–28); clause 126 rewrites s. 223(5)–(6) and lets s. 223(7) copies go by post or electronically to the registrar and the exchange, no longer the Commission (PDF pp. 44–45); clause 130 replaces only the s. 233(3) exemptions (PDF p. 46); clause 132 replaces quarterly with half-yearly statements under s. 237, the Commission able to require quarterly statements for up to two years after a modified audit opinion, going-concern uncertainty or fraudulent reporting (PDF p. 47). Clause 1(2) brings the Act into force at once on enactment (PDF p. 1). At 10 December 2026 the bill was not on the National Assembly's list of government bills passed ([bills passed][R27]) and no such Act was listed ([Acts][R28]), so no deadline changes. *Company Secretary follow-up:* check both lists, the Senate and the Gazette at each month-end and before approving WP-00; on enactment, re-date the *Law* rows from commencement, confirm whether PSX still requires quarterly accounts ([PSX 5.6.8, 5.6.9(c)][R23]) and report to the CFO. PSX clauses follow the Rule Book updated 23 September 2026 ([PSX Regulations][R23]); later PSX notices were not reviewed. Weekend due dates, day counts and holidays: Company Secretary to confirm. *WP-00.*
 12. **Sources read only through a summarising tool (new).** The September 2026 PSX Rule Book (R23), which matches the February 2026 copy read directly for every clause cited; SECP's Acts page (R24); the two IFRS project pages (R21, R22). *Company Secretary and Financial Controller to open each before relying on it.*
 13. **Form of interim statements (new).** Whether Saher publishes condensed or complete interim statements; the case does not say, and the paper's use of ¶C4 assumes condensed. If condensed, IAS 34 sets the notes ([IAS 34 ¶15][R3-15], [IAS 34 ¶16A][R3-16A]) and materiality is judged on interim data ([IAS 34 ¶23][R3-23], [IAS 34 ¶25][R3-25]); none requires mention of a Standard not yet applied. *Controller decision, §1.*
 
@@ -368,7 +367,9 @@ Links in the text open the cited paragraph or page where the source allows it. T
 | R22 | Presentation of Taxes or Other Charges that Are Not Tax Expense or Tax Income Applying IAS 12 Income Taxes (IFRS 18), work plan page | IFRS Foundation | Read 9 December 2026 | https://www.ifrs.org/projects/work-plan/presentation-taxes-other-changes-not-income-taxes-scope-ias-12-ifrs-18/ |
 | R23 | PSX Regulations (Rule Book), updated 23 September 2026: clauses 5.6.1(a), p. 54; 5.6.4, p. 55; 5.6.9(a), p. 56; 5.7.1(b), 5.7A.1, p. 57; 5.7A.3(c), p. 58; 5.9.2, p. 59 (of 196) | Pakistan Stock Exchange Limited | 23 September 2026 | https://www.psx.com.pk/psx/themes/psx/uploads/PSX-Regulations-September-23-2026.pdf |
 | R24 | Laws: Acts (list of the Companies Act 2017 and its amendments) | Securities and Exchange Commission of Pakistan | Read 9 December 2026 | https://www.secp.gov.pk/laws/acts/ |
-| R26 | Government bills introduced: item 118, The Companies (Amendment) Bill, 2026, Monday 19 October 2026 (bill text: scanned PDF, 58 pages, https://na.gov.pk/uploads/documents/6ad62cdf9d2aa_660.pdf) | National Assembly of Pakistan | Read 9 December 2026 | https://na.gov.pk/en/bills.php?type=1 |
+| R26 | The Companies (Amendment) Bill, 2026, as introduced (government bill 118, 19 October 2026): clause 1(2), PDF p. 1; clause 78, pp. 27–28; clause 126, pp. 44–45; clause 130, p. 46; clause 132, p. 47 (scanned, 58 pages) | National Assembly of Pakistan | 19 October 2026 | https://na.gov.pk/uploads/documents/6ad62cdf9d2aa_660.pdf |
+| R27 | Government bills passed, to item 129 (10 December 2026) | National Assembly of Pakistan | Read 10 December 2026 | https://na.gov.pk/en/bills-passed.php?type=1 |
+| R28 | Acts, to Act No. LVIII of 2026 (18 November 2026) | National Assembly of Pakistan | Read 10 December 2026 | https://na.gov.pk/en/acts.php |
 
 Not relied on: ICAP, *Frequently Asked Questions on IFRS 18* (December 2026, draft), held locally; no public copy found.
 
@@ -450,7 +451,9 @@ Not relied on: ICAP, *Frequently Asked Questions on IFRS 18* (December 2026, dra
 [P]: ../paper/ifrs18-paper.md
 [R23]: https://www.psx.com.pk/psx/themes/psx/uploads/PSX-Regulations-September-23-2026.pdf
 [R24]: https://www.secp.gov.pk/laws/acts/
-[R26]: https://na.gov.pk/en/bills.php?type=1
+[R26]: https://na.gov.pk/uploads/documents/6ad62cdf9d2aa_660.pdf
+[R27]: https://na.gov.pk/en/bills-passed.php?type=1
+[R28]: https://na.gov.pk/en/acts.php
 [R3-8]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html#IAS34_8
 [R3-11]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html#IAS34_11
 [R2-16]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html#IAS07_16

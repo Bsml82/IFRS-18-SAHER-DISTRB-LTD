@@ -305,7 +305,7 @@ Tick each line after opening the source and confirming the point.
 
 # Part 2. Finance team transition manual (`manual/ifrs18-manual.md`)
 
-Updated for Draft 2 of the manual, dated 9 December 2026; checks run on 9–10 December 2026. Part 1 above remains the register for the CFO paper. The manual reuses the paper's reference numbers R1–R19 and adds R20–R25. The verification levels are those defined at the top of this register.
+Updated for Draft 3 of the manual, dated 9 December 2026; checks run on 9–10 December 2026 (UTC). Part 1 above remains the register for the CFO paper. The manual reuses the paper's reference numbers R1–R19 and adds R20–R24 and R26; R25, cited in Draft 2, is withdrawn in Draft 3. The verification levels are those defined at the top of this register.
 
 ## M1. Baseline
 
@@ -315,6 +315,8 @@ Updated for Draft 2 of the manual, dated 9 December 2026; checks run on 9–10 D
 | SHA-256 of the paper | 041c2377265396d41ed5f4579651c86767a2a5484e1943087b8d278d67131acf |
 | Word export | `paper/ifrs18-paper.docx`, SHA-256 da01a4f504fc4a2320e0e13dc4eade5b058ccc253a39f1c7e83f944bfdf3fa50 |
 | Manual Draft 1 | Commit 8e4b2eb |
+| Manual Draft 2 | Commit 2c81d81; SHA-256 7ce54ef440e1332c28387ab7e5e6ff81d177e232ab037815e26b1a3324f62984 |
+| Independent review of Draft 2 | Summary received 9 December 2026: six high-severity findings and a disposal-gain walkthrough. The summary says the review has 13 findings (six high, six medium, one low); the six medium and one low were not supplied |
 | Company facts | Assignment brief, version 1.3, pp. 6–7 (R6) |
 | Manual requirements | Assignment brief, p. 8; `briefs/02-Finance-Manual-Brief.md` |
 
@@ -324,8 +326,8 @@ Updated for Draft 2 of the manual, dated 9 December 2026; checks run on 9–10 D
 |---|---|---|---|
 | P | The final CFO paper | Figures, judgements, decision-table owners and dates, open facts | Direct (text) |
 | R1 | IFRS 18 | Every IFRS 18 rule in the procedures | Direct (text): PDF (file 1) and saved page `ifrs18X.html` |
-| R2 | IAS 7 | WP-10, WP-14 | Direct (print); anchors checked in `ias7.html` |
-| R3 | IAS 34 | Controller decision, WP-14 | Direct (text) from `ias34.html` |
+| R2 | IAS 7 | WP-10, WP-14 | Direct (print); ¶16 and ¶45 also read in `ias7.html`; anchors checked there |
+| R3 | IAS 34 | Controller decision; WP-14 statements, EPS and first-year rules; open item 13 | Direct (text) from `ias34.html` |
 | R4 | S.R.O. 2444(I)/2025 | Adoption; early application | Direct (text) |
 | R6 | Assignment brief | Company facts | Direct (text) |
 | R8 | Agenda Paper 12A, Appendix G | WP-07 | Direct (text) |
@@ -342,7 +344,9 @@ Updated for Draft 2 of the manual, dated 9 December 2026; checks run on 9–10 D
 | R22 | IFRS Foundation work plan page: Presentation of Taxes or Other Charges that Are Not Tax Expense or Tax Income Applying IAS 12 | Status at 9 December 2026 | Fetch |
 | R23 | PSX Regulations (Rule Book), updated 23 September 2026 | Exchange notices, closed period, AGM extension, corporate briefing session | Direct (text) for your copy updated 9 February 2026 (`Sources/29 - PSX-Regulations-February-09-2026-new.pdf`); Fetch for the 23 September 2026 version cited |
 | R24 | SECP, Laws: Acts | Amendment check | Fetch |
-| R25 | SECP press release, 11 June 2026 | Amendment check | Fetch |
+| R26 | National Assembly of Pakistan, government bills introduced: item 118, The Companies (Amendment) Bill, 2026, 19 October 2026 | Bill status; Company Secretary step in WP-00; open item 11 | Direct (text) for the list entry and its PDF link, read in the built-in browser on 10 December 2026 (UTC). Bill text not read: a 58-page scan with no text layer (M3.25) |
+
+R25 (SECP press release, 11 June 2026) was cited in Draft 2 for the amendment check. Draft 3 withdraws it: the bill in R26 is the later and more direct evidence.
 
 Not cited: R5 (ICAP's report), R7, R9, R11 and R15. The manual makes no statement about ICAP's recommendation.
 
@@ -358,16 +362,25 @@ PDF pages are pages of your saved files; printed pages are the page numbers prin
 | M3.4 | Statements sent to members at least 21 days before the AGM; a listed company sends them at the same time to the Commission, registrar and securities exchange and posts them on its website | §1 | R20 s. 223(6)–(7), printed pp. 128–129 | Direct (text) | Wording of both subsections |
 | M3.5 | A listed company files adopted statements with the registrar within 30 days of the AGM | §1 | R20 s. 233(1), printed p. 134 (PDF p. 160) | Direct (text) | Time limit for listed companies |
 | M3.6 | Quarterly statements within 30 days of the first and third quarter ends and 60 days of the second, the half-year receiving the auditor's limited scope review; transmission to the Commission, exchange and registrar within the same period | §1; WP-14 | R20 s. 237(1)–(2), printed pp. 135–136 (PDF pp. 161–162) | Direct (text) | Each limit and the review requirement. A further proviso lets the Commission extend first-quarter filing by up to 30 days where the s. 223 period was extended; Draft 2 no longer states it, to save words, and the Company Secretary covers extensions |
-| M3.7 | No amendment to the Companies Act 2017 after the 18 August 2022 consolidation | Could not verify, item 11 | R24; R25 | Fetch | SECP's Acts page lists the Companies (Amendment) Act 2021 and the 18 August 2022 consolidation, then only Schedule changes. The 11 June 2026 press release says SECP submitted draft amendments to the Finance Division; it does not mention these sections. The saved Act's footnotes show the 2021 Act already incorporated |
+| M3.7 | No amending Act to the Companies Act 2017 after the 18 August 2022 consolidation | Could not verify, item 11 | R24 | Fetch | SECP's Acts page lists the Companies (Amendment) Act 2021 and the 18 August 2022 consolidation, then only Schedule changes. The saved Act's footnotes show the 2021 Act already incorporated. Draft 2 also cited SECP's 11 June 2026 press release (R25) to say the draft amendments did not touch these sections; that statement is withdrawn (see M3.25) |
 | M3.8 | PSX notices: price-sensitive information to the Commission and PSX first (5.6.1(a)); closed period before results (5.6.4 proviso); annual report to PSX 21 days before the AGM (5.6.9(a)); AGM extension letter within 48 hours (5.7.1(b)); corporate briefing session within 30 days of the AGM, presentation published a day ahead (5.7A.1, 5.7A.3(c)); board meeting on the accounts notified a week ahead (5.9.2) | §1; WP-07 | R23, pp. 54–59 of 196 (23 September 2026 version); pp. 53–58 in the 9 February 2026 copy | Direct (text) for the February copy; Fetch for September | Each clause read in your February copy (PDF pp. 77–82). A fetch read of the September 2026 version found the same requirements, each one page later |
 | M3.9 | A condensed interim report has no requirement to mention a Standard not yet applied; a complete set includes other Standards' disclosures, so IAS 8 ¶30–31 applies | §1, Controller decision | R3 ¶7, ¶9, ¶10, ¶15, ¶16A, ¶23, ¶25; R19 ¶30–31 | Direct (text) | ¶7: complete interim statements include the disclosures other IFRSs require. ¶9: form and content follow IFRS 18 for a complete set. ¶23 and ¶25: materiality judged on interim data. The phrases "not yet effective" and "issued but" do not occur in IAS 34. The case does not say which form Saher uses (open item 13) |
-| M3.10 | Cash and cash equivalents agree to the statement of financial position | WP-10 | R2 ¶45 | Direct (text) | Read in `ias7.html` |
+| M3.10 | Cash and cash equivalents in the statement of cash flows reconcile to the statement of financial position | WP-10, step 4 (opening-to-closing tie on both bases) | R2 ¶45 | Direct (text) | Read in `ias7.html`: the entity presents a reconciliation of the amounts in its statement of cash flows with the equivalent items in the statement of financial position |
 | M3.11 | Additional line items and subtotals must meet ¶24 | WP-06 | R1 ¶24 | Direct (text) | Read in `ifrs18X.html` |
 | M3.12 | Tax effects of MPM reconciling items: statutory rate, reasonable pro rata allocation or a more appropriate method | WP-09 | R1 ¶B141 | Direct (text) | Read in `ifrs18X.html` |
 | M3.13 | Labels and descriptions of MPMs | WP-08 | R1 ¶B134 | Direct (text) | Read in `ifrs18X.html` |
 | M3.14 | Depreciation in the by-nature note includes amounts under IFRS 16 ¶53(a) | WP-05 | R1 ¶83(a)(i) | Direct (text) | Hence "with right-of-use assets" in WP-05 |
 | M3.15 | No IASB outcome on the public communications agenda decision at 9 December 2026 | WP-07; Could not verify, item 8 | R21 | Fetch | Checked on 9 and again on 10 December 2026 (UTC): the page still says the IASB "will consider" the decision at its December 2026 meeting, with no outcome or addendum. The IASB Update December 2026 address returned an error both times, and searches found no such Update |
 | M3.16 | No exposure draft on taxes that are not IAS 12 income taxes at 9 December 2026 | Could not verify, item 8 | R22 | Fetch | The page gives the exposure draft as the next milestone, expected Q4 2026; latest dated item 23 September 2026 |
+| M3.17 | An interim report includes at least a condensed statement of financial position, statement(s) of financial performance, statement of changes in equity, statement of cash flows and selected notes | WP-14 | R3 ¶8 | Direct (text) | Read in `ias34.html`. Draft 2's WP-14 omitted the statement of changes in equity and comprehensive income (review finding 1) |
+| M3.18 | Basic and diluted earnings per share are presented for the interim period when the entity is within IAS 33 | WP-14 | R3 ¶11 | Direct (text) | Read in `ias34.html` |
+| M3.19 | Periods: financial performance for the quarter and year to date with comparatives; changes in equity and cash flows cumulatively for the year to date with comparatives | WP-14 | R3 ¶20(b)–(c) | Direct (text) | Read in `ias34.html` |
+| M3.20 | IFRS 18's amendments to IAS 34 apply with IFRS 18; only ¶C4–C6 are limited to first-year interim statements; ¶16A(m) is an added, continuing requirement | WP-14 closing sentence | R3 ¶61 | Direct (text) | Draft 2 said "These rules apply in the first year only" after a table that included the MPM note; Draft 3 limits the statement to the ¶C4–C5 rows (review finding 1). Matches the paper, which calls the MPM disclosure ongoing |
+| M3.21 | The by-nature note gives, for each specified total, the amount related to each line item in the operating category | WP-05 | R1 ¶83(b)(i) | Direct (text) | Read in `ifrs18X.html`. Draft 2's table had only the three function columns; Draft 3 adds "Other operating lines", such as Workers' funds (review finding 5) |
+| M3.22 | Inventory write-downs and reversals are the amounts IAS 2 ¶36(e) and ¶36(f) require, so both are shown | WP-05 | R1 ¶83(a)(v) | Direct (text) | Supports the paper's open question whether the 45 is net of reversals, which Draft 2 had dropped (review finding 5) |
+| M3.23 | Cash receipts from sales of property, plant and equipment are investing cash flows | WP-10, step 2 | R2 ¶16(b) | Direct (text) | Read in `ias7.html`. The case gives no disposal proceeds (open item 10) |
+| M3.24 | Quarterly statements are posted on the website and transmitted electronically to the Commission, the exchange and the registrar; annual statements are sent to the same three and posted on the website | §1, Notice, filing and publication | R20 s. 237(2), printed p. 136 (PDF p. 162); s. 223(7), printed pp. 128–129 | Direct (text) | Read in file 28. Draft 3 adds the evidence to keep for each submission (review finding 4) |
+| M3.25 | A Companies (Amendment) Bill, 2026 was introduced in the National Assembly on 19 October 2026; its effect on ss. 132, 223, 233 and 237 is unverified | §1 review check; Could not verify, item 11 | R26 | Direct (text) for the listing; bill text not read | The government bills page lists item 118, "The Companies (Amendment) Bill, 2026", Monday 19 October 2026, linking a 58-page scanned PDF (17.5 MB, no text layer). The text could not be extracted here: the shell's network refused the file, and loading a PDF reader into the page was blocked by this session's permission check. Not cited in the manual: Bloom Pakistan (20 October 2026) reports the bill was introduced and referred to a standing committee; Pakera (20 October 2026) reports a 162-clause bill tabled by the Finance Minister, including a change to s. 132(3) notice periods that keeps 21 days for companies other than private ones. The independent review says the bill addresses all four sections and that its clause 132 changes quarterly reporting; that is not verified here. The Nation (8 December 2026) reports that the National Assembly Standing Committee on Finance deferred "The Companies (Amendment) Bill, 2026", without saying which of the year's bills of that name |
 
 ## M4. Statutory dates computed for Saher
 
@@ -401,18 +414,22 @@ Each date is the period end plus the statutory number of days (M3.1, M3.3, M3.6)
 | Paper item 11, live links | About the paper's own links | Not carried; the manual's anchors are recorded in M6 | Reconciled difference |
 | Status date | 8 December 2026 | 9 December 2026; both IASB items unchanged (M3.15–M3.16) | Reconciled difference |
 | PSX corporate briefing session | Not mentioned; the paper assumes written slides distributed publicly | WP-07 lists the briefing presentation PSX requires to be published (M3.8) | Supports the paper's assumption; no conflict |
-| New in the manual | – | Legal and PSX dates; risk-and-control table; templates; proposed roles; open items 11–13 | Additions, no conflict |
+| Inventory write-downs | §2 table: "Reversals; whether the 45 is net of them" | Draft 2 dropped the net-of-reversals question; Draft 3 restores it (WP-05 table and review check; open item 4) | Agrees |
+| Interim MPM disclosures | "The other is ongoing: every interim report includes the MPM disclosures" (IAS 34 ¶16A(m)) | Draft 2's WP-14 closing sentence could be read as first year only; Draft 3: only the ¶C4–C5 rows are first-year rules (M3.20) | Agrees |
+| Investor message with FY2027 results | §3: "Give the bridge from 1,845 to 1,665"; decision row 7: investors with FY2027 results | WP-12 row 3: FY2027 bridge from the signed WP-04 annual column; any 1,845 to 1,665 bridge labelled FY2026 | Refinement for your approval: keeps the paper's bridge, labelled by year, and adds the FY2027 figures that the pre-adoption note (paper row 4) already quantifies |
+| New in the manual | – | Legal and PSX dates; risk-and-control table; templates; proposed roles; evidence numbers and the open-exceptions log; open items 11–13 | Additions, no conflict |
 
 ## M6. Paragraph anchors in the manual's links
 
-Tested on 10 December 2026 (UTC) against your saved pages `ifrs18X.html`, `ias7.html`, `ias34.html` and `ifrs18-ie.html`.
+Tested again for Draft 3 on 10 December 2026 (UTC) against your saved pages `ifrs18X.html`, `ias7.html`, `ias34.html` and `ifrs18-ie.html`: 68 of 68 pass.
 
 | Link type | Count | Result |
 |---|---:|---|
-| IFRS 18, IAS 7, IAS 34 and IFRS 18 IE paragraph anchors | 65 | Each exists as an element id, and each element begins with the cited paragraph number |
+| IFRS 18, IAS 7, IAS 34 and IFRS 18 IE paragraph anchors, Draft 2 | 65 | Each exists as an element id, and each element begins with the cited paragraph number |
 | New in Draft 2 | 4 | `IAS34_7`, `IAS34_9`, `IAS34_23`, `IAS34_25`: all pass. `IAS34_28` is no longer cited |
+| New in Draft 3 | 3 | `IAS34_8`, `IAS34_11`, `IAS07_16`: all pass |
 | PDF page fragments | 6 | R6 pp. 6–7 (repository copy), R8 p. 32, R12 p. 129, R13 p. 9, R14 p. 92 |
-| No fragment | 11 | R4, R10, R16, R17, R19, R20, R21, R22, R23, R24, R25: the label gives the section, clause, paragraph or item |
+| No fragment | 11 | R4, R10, R16, R17, R19, R20, R21, R22, R23, R24, R26: the label gives the section, clause, paragraph or item |
 | Relative links | 2 | `../paper/ifrs18-paper.md` and the assignment brief: both targets exist |
 
 The live site was not opened from here; your live check of three IFRS 18 links is in section K of Part 1.
@@ -431,3 +448,33 @@ The live site was not opened from here; your live check of three IFRS 18 links i
 | Could not verify | 12 items | 13 items: item 11 now records the direct read of the Act and the amendment check; item 12 the sources read through a summarising tool; item 13 the form of interim statements | M3.7–M3.9 |
 | References | R20–R22 | R20 updated with pages; R23–R25 added | M2 |
 | Body word count | 3,858 | 3,996 | Same counting rule |
+
+## M8. Changes between manual Draft 2 and Draft 3
+
+Draft 3 answers the independent review's six high-severity findings and its disposal-gain walkthrough. Each finding was checked against the manual, the paper and the cited source before any change.
+
+| # | Finding (working papers) | Verified? | Draft 3 change | Evidence |
+|---|---|---|---|---|
+| 1 | First-quarter package omits the statement of changes in equity, comprehensive income and EPS; closing sentence could end interim MPM disclosures after year one (WP-14, WP-16) | Yes | WP-14 "Statements and periods" row lists all four statements with periods; EPS row added; closing sentence limited to the ¶C4–C5 rows; checklist row 9 tests four statements, EPS and the MPM note | M3.17–M3.20 |
+| 2 | FY2027 investor release points to the FY2026 bridge; pre-adoption note takes cash-flow effects from WP-04, which holds only profit or loss (WP-12, WP-13) | Yes | WP-12 row 3 uses the FY2027 bridge from signed WP-04 and labels any FY2026 bridge by year; approved version and acknowledgement column; WP-13 takes the cash flow reclassification from the FY2027 WP-10 | M5, investor message row (for your approval) |
+| 3 | October 2026 Companies (Amendment) Bill missed (WP-00) | Bill's introduction verified; content not verified | WP-00 review check: the Company Secretary confirms in writing the law in force, including the bill, before approving the calendar; open item 11 rewritten; R26 added; R25 withdrawn | M3.7, M3.25 |
+| 4 | Calendar can close without evidence of website posting, electronic transmission or the post-AGM registrar filing (WP-00, WP-12) | Yes | "AGM + 30 days" registrar filing row; §1 paragraph renamed "Notice, filing and publication", adding quarterly posting and transmission and the evidence to keep; risk row 5 and checklist row 10 test acknowledgements | M3.5, M3.24 |
+| 5 | By-nature table forces three function columns; net-of-reversals question dropped (WP-05, WP-06) | Yes | "Other operating lines" column; step 2 cites ¶83(b)(i); inventory row shows the 45 as "gross or net unconfirmed" with the provision roll-forward; workers' fund adjustment reconciled to the 1,150; checklist row 4 | M3.21–M3.22; M5 |
+| 6 | Zero-sum test cannot find a flow omitted from both versions; no opening or closing cash (WP-10, WP-16) | Yes | Step 3 lists every interest and dividend flow, including the 300 paid, with its evidence number; step 4 adds the opening-to-closing cash tie on both bases; review check traces to cash book and bank; open item 10 adds opening and closing cash | M3.10 |
+| W | Disposal gain walkthrough: T, ownership evidence and proceeds missing; WP-16 has no exceptions log | Yes | Evidence numbers (E-nn) carried from source to WP-16 (§0, WP-02, WP-10); open-exceptions log in WP-16 with owner, clearing date and output on hold; proceeds classified as investing (WP-10 step 2); open item 10 adds the proceeds | M3.23 |
+
+Cuts made to stay within 4,000 words, none removing a procedure or citation:
+
+- the course brief's full title in the Baseline (still in reference R6);
+- the separate Adoption paragraph, merged into the Baseline;
+- "Financial Controller" shortened to "Controller" after its definition in §0;
+- the (*Prop*) tag on each working-paper heading, replaced by one statement in §0;
+- the Controller decision's ¶15 and ¶25 detail, moved to open item 13;
+- the WP-14 limited-scope review clause (still in the timetable);
+- the WP-14 Cash flows and Cross-references rows, merged into the Statements and MPM rows;
+- the two FY2028 interim timetable rows, merged into one;
+- "auditor reviews memo" in the timetable (still in WP-01);
+- the dated "no outcome" in WP-07 step 3 (still in open item 8);
+- three glossary entries already defined in the text: Worked example and Comparative period (Baseline), and Covenant sensitivity (WP-11).
+
+Body word count: 3,996 in Draft 2; 3,995 in Draft 3, same counting rule.

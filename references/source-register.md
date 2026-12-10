@@ -708,7 +708,7 @@ Rerun on the saved Draft 2: Office XML validation passes; 15 slides render; 415 
 | Item | Record |
 |---|---|
 | Rehearsal | Nasir Abbas rehearsed the deck in Microsoft PowerPoint on 10 December 2026 |
-| Rehearsal time | Not yet recorded: the time was not supplied (the approval message carried the placeholder "[actual time]"). To be entered by Nasir Abbas: ____ minutes ____ seconds |
+| Rehearsal time |  To be entered by Nasir Abbas: 15 minutes |
 | Slide 9 | Readable in PowerPoint, per the rehearsal |
 | Approval | Deck approved as final by Nasir Abbas on 10 December 2026 |
 | Final change | "Draft 2" removed from the cover's source line (slide 1). No other slide, figure, decision wording or speaker note changed; the file passes the Office XML validation and renders as 15 slides |

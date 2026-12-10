@@ -685,3 +685,20 @@ The deck cites only sources already recorded in Parts 1 and 2, plus the paper, t
 ## D5. Deck checks
 
 The file passes the Office XML validation, opens in python-pptx, and renders in LibreOffice as 15 slides at 13.33 × 7.5 inches. Microsoft PowerPoint was not available to this session; the LibreOffice render was used for the slideshow check. Smallest visible text: 10 pt (footer, circled numbers); source lines 11 pt; decision wording 13 pt; table figures 12–12.5 pt. Timing: slide slots total 15:00; the spoken script is 1,357 words, 10:26 at 130 words a minute, leaving 8–35 seconds a slide for members to read exhibits; 5:00 is kept for questions and decisions. Notes on slides 3 and 11 say how to shorten if the meeting runs late.
+
+## D6. Draft 2 changes (10 December 2026)
+
+Requested by Nasir Abbas: period and unit labels on slide 9, L and R defined beside its reconciliation, and a check of every other financial exhibit, including the rupee amounts on slide 8. No figure, position or decision wording changed; D1–D6 on slide 2 are identical to Draft 1.
+
+| Slide | Change |
+|---|---|
+| 1 | Cover marked "Draft 2" |
+| All content slides | Footer adds "Amounts in Rs million" |
+| 2 | Source line notes that D3's figures are the FY2026 worked example in Rs million |
+| 5 | Judgement headings read "Workers' funds, Rs 70 million" and "Exchange loss, Rs 25 million" |
+| 7 | Control-totals panel labelled "FY2026 worked example · Rs million" |
+| 8 | Threshold label "floor Rs 1,640 million (4.0 × 410)"; table headers give Rs million for numerator, finance costs and headroom and "times" for the ratio; lease interest shown as Rs 60 million |
+| 9 | "FY2026 worked example · Rs million" added; EBITDA shown as the paper's reconciliation (1,665 + 300 + L − R = 1,965 + L − R; + 140 + 40 − L + R = 2,145), with the row "Operating IAS 36 losses (L) less reversals (R)" and a key defining L, R and T and naming who supplies them; adjusted profit after tax shown as 1,060 − 30 + T = 1,030 + T; source line adds ¶B136 and ¶B140 (paper §3) |
+| 15 | Amounts in the Head of Tax and Head of Financial Reporting cards carry Rs million |
+
+Rerun on the saved Draft 2: Office XML validation passes; 15 slides render; 415 numeric tokens trace to the paper or manual except the two slide 8 chart segment values; 21 dates and 187 paragraph pinpoints trace; all 45 paragraph anchors resolve in the saved copies; the spoken script is 1,372 words, 10:33 at 130 words a minute, within the 15:00 plan.

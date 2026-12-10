@@ -1,12 +1,12 @@
 # IFRS 18 transition: operating manual for the finance team
 
-**Saher Distributors Limited** · Draft 5 · 10 December 2026 · Amounts in Rs million
+**Saher Distributors Limited** · Draft 6 · 10 December 2026 · Amounts in Rs million
 
 *Baseline.* This manual applies the final CFO paper of 8 December 2026, commit 30c4bed ([CFO paper][P]). Company facts come from the course brief, version 1.3 ([Assignment pp. 6–7][R6-p6]). A bare ¶ is IFRS 18. SECP adopted IFRS 18 for annual periods beginning on or after 1 January 2027 ([S.R.O. p. 1][R4]), so Saher first applies it from 1 July 2027 ([¶C1][R1-C1]); FY2027 is the restated comparative year and FY2026 a worked example.
 
 ## 0. How to use this manual
 
-**Labels.** *Std* marks a Standard's requirement, *Law* a legal deadline, *Prop* a proposed role, control or date for the CFO to confirm; every WP owner, due date and control is *Prop*.
+**Labels.** *Std* marks a Standard's requirement, *Law* a legal deadline, *Prop* a proposal for the CFO to confirm, including every WP owner, due date and control.
 
 **Working papers (WP).** The preparer completes, evidences, initials and dates each WP; the named reviewer performs its review check, logs exceptions in WP-16 and signs. File as `WP-nn_name_period`; index each source document as E-nn with its owner, quoting that number wherever its amount reappears. At sign-off each input shows an amount, evidenced 0, n/a or "open" (WP-16).
 
@@ -31,7 +31,7 @@ Preparer: Controller. Reviewer: CFO. Due 31 December 2026. *Law* dates run from 
 | 31 Dec 2026 | Owner and plan approved | Prop | Controller → CFO | This manual | WP-00 signed |
 | 31 Jan 2027 | Classification memo, mapping, line items, FY2026 dry run | Prop | Head of Financial Reporting; GL Accountant → Controller | Ledger; supplier terms; fund records | WP-01 with auditor's response; WP-02, 03, 06 |
 | 31 Jan 2027 | Loan clauses extracted; briefing inventory | Prop | Heads of Treasury and Investor Relations → CFO | Signed agreement; briefing files | WP-11, 07 |
-| 28 Feb 2027 | September 2026 quarter restated; non-controlling interests confirmed | Prop | Head of Financial Reporting → Controller | Ledger; consolidation schedule | WP-04; signed ownership conclusion (WP-09) |
+| 28 Feb 2027 | September 2026 quarter restated; ownership confirmed | Prop | Head of Financial Reporting → Controller | Ledger; consolidation schedule | WP-04; signed ownership conclusion (WP-09) |
 | 1 Mar 2027 | Half-year to 31 December 2026 (IAS 1), auditor-reviewed | Law ([Companies Act s. 237(1)][R20]) | Head of Financial Reporting → Controller | §1 decision | Board-approved report |
 | 31 Mar 2027 | By-nature note; MPM decision and audit committee; tax effects | Prop | As WP-05, 07–09 | Data owners' schedules | WP-05, 07, 08, 09 |
 | 30 Apr 2027 | Quarter to 31 March 2027 (IAS 1) | Law ([s. 237(1)][R20]) | As 1 Mar 2027 | §1 decision | Board-approved report |
@@ -54,7 +54,7 @@ Review check: each milestone has an owner, input and evidence; before approval t
 **WP-01 Classification memo.** Preparer: Head of Financial Reporting. Reviewer: Controller, then the external auditor. Due 31 January 2027.
 
 1. *Main business activity.* Record whether investing in assets or financing customers is a main business activity, with evidence such as board-approved activity descriptions and retailer credit terms ([¶49][R1-49], [¶B32–B33][R1-B32]). The paper assumes neither.
-2. *Exchange loss of 25.* Obtain the foreign supplier's terms. Without interest on extended credit it is operating ([¶B65][R1-B65]); otherwise the whole difference goes to one category by judgement, or to operating on undue cost or effort ([¶B67–B68][R1-B67]).
+2. *Exchange loss of 25.* Per the foreign supplier's terms, without interest on extended credit it is operating ([¶B65][R1-B65]); otherwise the whole difference goes to one category by judgement, or to operating on undue cost or effort ([¶B67–B68][R1-B67]).
 3. *Workers' funds of 70.* Only IAS 12 income taxes go in the income taxes category ([¶67][R1-67], [May 2026 Agenda Paper 12B, pp. 9–10][R13]), so the 70 stays in operating, provisionally (WP-09); do not reclassify on a proposal.
 4. *Balance sheet at 1 July 2026.* Assess whether reclassification materially affects it; if so, plan a third balance sheet ([¶37][R1-37]).
 
@@ -70,7 +70,7 @@ Review check: each conclusion cites its paragraph and evidence; any difference f
 | Administrative expenses | (620) | Head office staff, rent, IT, software amortisation | Operating → Administrative expenses | By function ([¶52][R1-52], [¶78][R1-78]) | Amortisation to WP-05 |
 | Other income 310 | 140 | Profit on bank deposits and T-bills | Investing → same name | [¶53(b)–(c)][R1-53], [¶B46(a)][R1-B46]; working assumption | Deposit register |
 | | 40 | Dividends from listed shares | Investing → same name | [¶53(c)][R1-53], [¶B47(b)][R1-B47] | Dividend vouchers |
-| | 30 | Gain on disposal of delivery vehicles | Operating → same name | [¶B48(a)][R1-B48], [¶B49(e)][R1-B49] | Disposal schedule |
+| | 30 | Gain on disposal of delivery vehicles | Operating → same name | [¶B48(a)][R1-B48], [¶B49(e)][R1-B49] | Disposal schedule: asset, proceeds, carrying amount |
 | | 100 | Scrap sales | Operating → same name | [¶52][R1-52] | Sales ledger |
 | Other expenses 95 | 70 | Workers' Profit Participation Fund and Workers' Welfare Fund | Operating (provisional) → Workers' funds | [¶52][R1-52], [¶67][R1-67] | WP-09 memo per fund |
 | | 25 | Exchange loss on foreign supplier balance | Operating → Exchange loss on supplier balances | [¶B65][R1-B65], [¶B53(a)][R1-B53]; WP-01 step 2 | Supplier terms |
@@ -118,7 +118,7 @@ Review check: moves sum to zero (−310 + 95 + 100 + 30 − 70 − 25 + 140 + 40
 | Profit before financing and income taxes (subtotal) | not presented | | | Recomputed |
 | Profit before tax; profit for the period (subtotal) | | | | Recomputed; equals IAS 1 |
 
-Review check: detail moves sum to zero, subtotals excluded; each line agrees to that period's issued or draft statements; any profit change goes to the CFO as an error.
+Review check: detail moves sum to zero, subtotals excluded; each line agrees to that period's issued or draft statements; any profit change is an error for the CFO.
 
 ## 4. New notes
 
@@ -132,9 +132,9 @@ Review check: detail moves sum to zero, subtotals excluded; each line agrees to 
 | Depreciation ([¶83(a)(i)][R1-83]) | 280 | | | | | Fixed Assets Accountant: register, with right-of-use assets |
 | Amortisation ([¶83(a)(ii)][R1-83]) | 20 | | | | | Fixed Assets Accountant: software register |
 | Employee benefits ([¶83(a)(iii)][R1-83]) | 1,150, as supplied | | | | | Payroll Manager: payroll by cost centre |
-| Workers' fund adjustment | Blank | | | | | Payroll and Tax: each fund's treatment, reconciled to the 1,150 (WP-09) |
-| Inventory write-downs and reversals ([¶83(a)(v)][R1-83]) | 45, gross or net unconfirmed; reversals blank | 45 | – | – | – | Inventory Controller: provision roll-forward, gross |
-| IAS 36 impairment losses and reversals ([¶83(a)(iv)][R1-83]) | L and R blank | | | | | Controller: signed nil-or-amount impairment review |
+| Workers' fund adjustment | Open | | | | | Payroll and Tax: each fund's treatment, reconciled to the 1,150 (WP-09) |
+| Inventory write-downs and reversals ([¶83(a)(v)][R1-83]) | 45, gross or net unconfirmed; reversals open | 45 | – | – | – | Inventory Controller: provision roll-forward, gross |
+| IAS 36 impairment losses and reversals ([¶83(a)(iv)][R1-83]) | L and R open | | | | | Controller: signed nil-or-amount impairment review |
 
 Review check: each total agrees to its sub-ledger, the GL and the line-item columns; write-downs and reversals are shown gross.
 
@@ -157,11 +157,11 @@ Review check: presentation changes only; captions match the MPM note and investo
 **WP-07 MPM identification.** Preparer: Head of Investor Relations with the Head of Financial Reporting. The CFO decides. Inventory by 31 January 2027; decision and audit committee by 31 March 2027.
 
 1. Log each communication outside the financial statements for the period, including any routinely issued after them, testing quarter and year separately ([¶B119–B122][R1-B119]). Test each subtotal: public use; management's view of the whole entity, presumed unless rebutted; not listed in ¶118 or required by IFRS ([¶117–120][R1-117]); record internal use ([¶B127][R1-B127]).
-2. Per the paper, on the written-slides assumption, EBITDA (2,145) and adjusted profit after tax (1,030 + T) are MPMs ([CFO paper §3][P]). Oral briefings and transcripts do not count.
+2. On the written-slides assumption, EBITDA (2,145) and adjusted profit after tax (1,030 + T) are MPMs ([CFO paper §3][P]). Oral briefings and transcripts do not count.
 3. Each quarter-end, record the pending agenda decision's status ([project page][R21]), noting its narrower facts ([Agenda Paper 12A, Appendix G, pp. 32–33][R8-p32]).
 4. Record each measure's CFO decision (keep, redefine or retire), comparator, reversals view, label and date; for later changes apply [¶124–125][R1-124].
 
-| Communication | Date | Access and redistribution | Subtotals used | Tests met | MPM? |
+| Communication | Date and period | Access and redistribution | Subtotals used | Tests met | MPM? |
 |---|---|---|---|---|---|
 | Corporate briefing session presentation | | Public; see §1 | | | |
 | Investor briefing slides | | | EBITDA; adjusted profit after tax | | |
@@ -191,9 +191,9 @@ Review check: the inventory agrees to the investor relations calendar and websit
 
 Review check: 1,965 + L − R + 140 + 40 − L + R = 2,145; 1,060 − 30 + T = 1,030 + T; amounts agree to WP-03. If EBITDA is redefined, use the ¶118(b) wording, not "EBITDA" ([CFO paper §3][P]).
 
-**WP-09 Tax and non-controlling-interest effects.** Preparer: Head of Tax. Reviewer: Controller. Due 31 March 2027; proposal status quarterly.
+**WP-09 Tax and non-controlling-interest effects.** Preparer: Head of Tax. Reviewer: Controller. Due 31 March 2027.
 
-1. Compute the tax effect of T, the 140, the 40, L and R separately, by entity and line, at the statutory rate, by reasonable pro rata allocation or another more appropriate method; record each method, explaining any mix ([¶B141–B142][R1-B141], [¶123(e)][R1-123]), and any nil.
+1. Compute the tax effect of T, the 140, the 40, L and R separately, by entity and line, at the statutory rate, by reasonable pro rata allocation of current and deferred tax or another more appropriate method; record each method, explaining any mix ([¶B141–B142][R1-B141], [¶123(e)][R1-123]), and any nil.
 2. Confirm from the consolidation schedule whether Saher has non-controlling interests; if so, compute their share of each item from the entity that recorded it; sign the ownership conclusion by 28 February 2027.
 3. Write a memo per workers' fund: statutory basis, IAS 12 or IAS 19 scope, and whether any amount is in the 1,150. The IASB's exposure draft (December 2026; comments by 9 April 2027) covers only charges legislated as alternatives to income tax ([ED/2026/2][R29]); the 70 stays provisionally in operating.
 
@@ -212,7 +212,7 @@ Review check: each item's method stated and any mix explained; nil effects reaso
 **WP-10 Cash flow re-presentation.** Preparer: Head of Financial Reporting with Treasury data. Reviewer: Controller. Due 31 May 2027.
 
 1. Start the indirect method from operating profit ([IAS 7 ¶18(b)][R2-18]); the amendments apply with IFRS 18 ([IAS 7 ¶64][R2-64]). FY2026 starts at 1,665, not 1,510: 155 higher (410 − 255); drop the old adjustments for finance costs and investing income.
-2. Adjust for non-cash items and for operating items whose cash effects are investing, such as the 30 gain ([IAS 7 ¶20][R2-20]); its disposal proceeds, agreed to the bank receipt, are investing ([IAS 7 ¶16(b)][R2-16]).
+2. Adjust for non-cash items, working-capital changes and operating items whose cash effects are investing, such as the 30 gain ([IAS 7 ¶20][R2-20]); its disposal proceeds, agreed to the bank receipt, are investing ([IAS 7 ¶16(b)][R2-16]).
 3. Take cash amounts from the treasury cash book, not the profit-or-loss amounts of 410 and 140 ([Assignment p. 6][R6-p6]); list every interest and dividend flow, including the 300 paid, with its evidence number, presented separately ([IAS 7 ¶31][R2-31]), and split interest paid between borrowings and leases, including any capitalised ([IAS 7 ¶32][R2-32]).
 
 | Cash item | Cash | Today | Amended IAS 7 | Operating | Investing | Financing |
@@ -223,7 +223,7 @@ Review check: each item's method stated and any mix explained; nil effects reaso
 | Dividends paid ([IAS 7 ¶33A][R2-33A]) | 300 | Financing | Financing | – | – | – |
 | **Movement** | | | | **+220** | **+175** | **−395** |
 
-4. Check that movements sum to zero (220 + 175 − 395 = 0); as that misses a flow absent from both versions, also tie opening plus net cash flow to closing cash on both bases ([IAS 7 ¶45][R2-45]), balances the case omits.
+4. Check that movements sum to zero (220 + 175 − 395 = 0); as that misses a flow absent from both versions, also tie opening cash, net cash flow and any exchange effect ([IAS 7 ¶28][R2-28]) to closing cash on both bases ([IAS 7 ¶45][R2-45]).
 
 Keep both versions, laid out as [IAS 7 IE, Example A][R16]. Review check: each amount traces to the cash book and bank; the cash tie agrees on both bases.
 
@@ -253,9 +253,9 @@ Review check: every figure agrees to a signed WP and states its year; no covenan
 
 | Component | Requirement | Saher content | Evidence |
 |---|---|---|---|
-| Statements and periods | [IAS 34 ¶8][R3-8], [IAS 34 ¶20][R3-20]; [IAS 34 IE, A2][R17] | Balance sheet at 30 September 2027 and 30 June 2027; profit or loss and comprehensive income, quarter and year to date; changes in equity and cash flows (from operating profit, [IAS 7 ¶18(b)][R2-18]), year to date; each against FY2027's same periods; selected notes ([IAS 34 ¶15][R3-15]) | WP-04, 10 |
+| Statements and periods | [IAS 34 ¶8][R3-8], [IAS 34 ¶20][R3-20]; [IAS 34 IE, A2][R17] | Balance sheet at 30 September 2027 and 30 June 2027; profit or loss and comprehensive income, quarter and year to date; changes in equity and cash flows (from operating profit, [IAS 7 ¶18(b)][R2-18]), year to date; each against FY2027's same periods; selected notes ([IAS 34 ¶15][R3-15]) | WP-04, 10; balance sheet and equity: Financial Reporting Accountant |
 | Earnings per share | [IAS 34 ¶11–11A][R3-11] | Basic and diluted, with profit or loss | EPS computation, Financial Reporting Accountant |
-| Headings and subtotals | [¶C4][R1-C4] | Operating profit and profit before financing and income taxes, despite [IAS 34 ¶10][R3-10] | Mock statement |
+| Headings and subtotals | [¶C4][R1-C4] | Both new subtotals, despite [IAS 34 ¶10][R3-10] | Mock statement |
 | Transition reconciliation | [¶C5][R1-C5] | Each profit-or-loss line, previously reported to restated, for the comparative quarter and year to date | WP-04 |
 | Policy change | [IAS 34 ¶16A(a)][R3-16A] | Nature and effect of adopting IFRS 18 | Draft note |
 | MPMs | [IAS 34 ¶16A(m)][R3-16A] | The WP-08 note, or a cross-reference meeting [IAS 34 ¶16A][R3-16A] | WP-08 |
@@ -289,7 +289,7 @@ Preparers tick; the reviewer tests and signs; the Controller signs before each r
 | 9 | Reporting package | Four statements, EPS, headings, reconciliations and MPM note | WP-13 to 15 |
 | 10 | Deadline, filing and paper | Law in force and dates confirmed; submissions acknowledged; any departure from the CFO paper approved by the CFO | Close calendar; acknowledgements |
 
-**Open exceptions.** The reviewer logs each and may sign a rehearsal marked "dry run"; no output on hold is released until the reviewer records a decision and clearance.
+**Open exceptions.** The reviewer logs each and may sign a rehearsal marked "dry run"; no output on hold is released until its decision and clearance are recorded.
 
 | Exception | Evidence number | Owner | Clears by | Output on hold | Decision; cleared (date, initials) |
 |---|---|---|---|---|---|
@@ -416,6 +416,7 @@ Not relied on: ICAP, *Frequently Asked Questions on IFRS 18* (December 2026, dra
 [R2-18]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html#IAS07_18
 [R2-20]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html#IAS07_20
 [R2-31]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html#IAS07_31
+[R2-28]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html#IAS07_28
 [R2-33A]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html#IAS07_33A
 [R2-34A]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html#IAS07_34A
 [R2-45]: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html#IAS07_45

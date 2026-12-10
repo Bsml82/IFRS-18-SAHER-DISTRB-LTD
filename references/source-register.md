@@ -305,7 +305,7 @@ Tick each line after opening the source and confirming the point.
 
 # Part 2. Finance team transition manual (`manual/ifrs18-manual.md`)
 
-Updated for Draft 5 of the manual, dated 10 December 2026; checks run on 9–10 December 2026 (UTC). Part 1 above remains the register for the CFO paper. The manual reuses the paper's reference numbers R1–R19 and adds R20–R24 and R26–R29; R25, cited in Draft 2, is withdrawn. The verification levels are those defined at the top of this register.
+Updated for Draft 6 of the manual, dated 10 December 2026, and its Word version; checks run on 9–10 December 2026 (UTC). Part 1 above remains the register for the CFO paper. The manual reuses the paper's reference numbers R1–R19 and adds R20–R24 and R26–R29; R25, cited in Draft 2, is withdrawn. The verification levels are those defined at the top of this register.
 
 ## M1. Baseline
 
@@ -319,6 +319,7 @@ Updated for Draft 5 of the manual, dated 10 December 2026; checks run on 9–10 
 | Independent review of Draft 2 | Summary of six high-severity findings received 9 December 2026; full review (13 findings: six high, six medium, one low, with a preparer walkthrough and citation checks) received 10 December 2026. Every finding is answered in M10 |
 | Manual Draft 3 | Commit 1c42e52; SHA-256 073d37034967bae9598548335e7a52da45fcee86ea944fc8b66c2df9b77c07f2 |
 | Manual Draft 4 | Commit ee7ea5b; SHA-256 d3a075678ba40845e816b071e0d3a3164f35c69013f92160fb67712456af5455 |
+| Manual Draft 5 | Commit afe4c46; SHA-256 e91ed8a44b1fe3f7095360275731872840d4226813fe1176cda166591d98e3b5 |
 | Company facts | Assignment brief, version 1.3, pp. 6–7 (R6) |
 | Manual requirements | Assignment brief, p. 8; `briefs/02-Finance-Manual-Brief.md` |
 
@@ -328,7 +329,7 @@ Updated for Draft 5 of the manual, dated 10 December 2026; checks run on 9–10 
 |---|---|---|---|
 | P | The final CFO paper | Figures, judgements, decision-table owners and dates, open facts | Direct (text) |
 | R1 | IFRS 18 | Every IFRS 18 rule in the procedures | Direct (text): PDF (file 1) and saved page `ifrs18X.html` |
-| R2 | IAS 7 | WP-10, WP-14 | Direct (print); ¶16 and ¶45 also read in `ias7.html`; anchors checked there |
+| R2 | IAS 7 | WP-10, WP-14 | Direct (print); ¶16, ¶28, ¶32 and ¶45 also read in `ias7.html`; anchors checked there |
 | R3 | IAS 34 | Controller decision; WP-14 statements, EPS and first-year rules; open item 13 | Direct (text) from `ias34.html` |
 | R4 | S.R.O. 2444(I)/2025 | Adoption; early application | Direct (text) |
 | R6 | Assignment brief | Company facts | Direct (text) |
@@ -398,6 +399,8 @@ PDF pages are pages of your saved files; printed pages are the page numbers prin
 | M3.35 | Corporate briefing session: notice three days ahead, presentation one day ahead, video within two working days; notice, presentation and video kept three years; transcripts of sessions after 1 July 2027 kept three years | §1 Notice, filing and publication | R23 5.7A.3(a), (c), (e)(i); 5.7A.4; 5.7A.5 | Direct (text) for the February copy, p. 57 | Read in file 29 (finding 4). Under ¶B119 such a transcript is not itself a public communication for MPM purposes |
 | M3.36 | Earnings per share is presented in the statement of profit or loss when that statement is separate | WP-14 | R3 ¶11A | Direct (text) | Read in `ias34.html` (finding 1) |
 | M3.37 | IFRS 18's amendments to IAS 34 apply only when IFRS 18 applies, so FY2027 interim reports follow the earlier IAS 34 text | Open item 13 | R3 ¶61 | Direct (text) | The 2026 text was read; the pre-amendment text was not saved, so the conclusion rests on ¶61 (finding 13) |
+| M3.38 | The effect of exchange-rate changes on cash held or due in a foreign currency is reported to reconcile opening and closing cash | WP-10 step 4 | R2 ¶28 | Direct (text) | Read in `ias7.html` (finding 6, "applicable exchange effects") |
+| M3.39 | The tax effect of an MPM reconciling item may be a reasonable pro rata allocation of the entity's current and deferred tax | WP-09 step 1 | R1 ¶B141(b) | Direct (text) | Read in `ifrs18X.html` (walkthrough stage 4, "current/deferred effects") |
 
 ## M4. Statutory dates computed for Saher
 
@@ -451,6 +454,7 @@ Tested again for Drafts 3, 4 and 5 on 10 December 2026 (UTC) against your saved 
 | New in Draft 2 | 4 | `IAS34_7`, `IAS34_9`, `IAS34_23`, `IAS34_25`: all pass. `IAS34_28` is no longer cited |
 | New in Draft 3 | 3 | `IAS34_8`, `IAS34_11`, `IAS07_16`: all pass |
 | Draft 5 | 68 | Added `IFRS18_B84`, `IFRS18_124`, `IAS07_32`: all pass. No longer linked: `IFRS18_B121` (wrong pinpoint, finding 8), `IFRS18_C6` and the IE Note 1 anchor (sentences cut for length). IAS 8 ¶30 and ¶31 still share one link (R19) because no saved IAS 8 page exists to test anchors; R19 gives the printed page, A1203 |
+| Draft 6 | 69 | Added `IAS07_28`: passes |
 | PDF page fragments | 6 | R6 pp. 6–7 (repository copy), R8 p. 32, R12 p. 129, R13 p. 9, R14 p. 92 |
 | No fragment | 12 | R4, R10, R16, R17, R19, R20, R21, R22, R23, R24, R27, R28: the label gives the section, clause, paragraph or item. R26 is the bill's PDF; open item 11 gives each clause's PDF page |
 | Relative links | 2 | `../paper/ifrs18-paper.md` and the assignment brief: both targets exist |
@@ -589,3 +593,55 @@ None removes a procedure or a required citation:
 - two glossary entries already defined in the text (Saher's MPMs and Pre-adoption note).
 
 Body word count: 3,996 in Draft 4; 3,997 in Draft 5, same counting rule.
+
+## M11. Draft 5 to Draft 6, final checks and Word conversion
+
+The complete review attached again on 10 December 2026 is word for word the review answered in M10 (3,782 words; no differences). Each finding was checked again against the saved Draft 5.
+
+### M11.1 All 13 findings after Draft 6
+
+| # | Status | Where it is resolved | Draft 6 change |
+|---|---|---|---|
+| 1 | Resolved | WP-14 rows, closing sentence and dry run; WP-16 row 9 | Statements row names the owner of the balance sheet and equity statement (the Financial Reporting Accountant); the Draft 5 partial rejection on owners is closed |
+| 2 | Resolved | WP-12 row 3 (approved wording, after PSX release); WP-13 | None |
+| 3 | Resolved as far as official evidence allows | Open item 11 ("Enactment was not verified in the official sources checked"; Company Secretary follow-up); WP-00 review check | None |
+| 4 | Resolved | §1 "Notice, filing and publication"; registrar row; WP-12 row 3; WP-16 row 10 | None |
+| 5 | Resolved | WP-05 columns, inventory row, review check; WP-16 row 4 | WP-05 open cells read "Open", not "Blank", in line with the §0 status legend |
+| 6 | Resolved | WP-10 steps 1–4; "Keep both versions" | Step 2 adds working-capital changes; step 4 adds any exchange effect on cash (IAS 7 ¶28, M3.38) |
+| 7 | Resolved | WP-09 steps 1–2, table and review check; WP-08 step 3 and table | Step 1 adds pro rata allocation of current and deferred tax (¶B141(b), M3.39) |
+| 8 | Resolved; decision fields kept in WP-07 step 4 rather than a separate table, for length | WP-07 steps 1, 2 and 4 | Inventory table records "Date and period" |
+| 9 | Resolved | WP-04 template and review check | None |
+| 10 | Resolved | §0 evidence index and status legend; WP-16 exceptions log and "dry run" rule | See finding 5 |
+| 11 | Resolved | WP-14 dry run | None |
+| 12 | Resolved | WP-11 step 1; WP-01 review check; timetable 31 January and 28 February 2027 rows; WP-09 step 2 | None |
+| 13 | Partly adopted. Rejected: separate IAS 8 ¶30 and ¶31 links, because no saved IAS 8 page exists to test the anchors; R19 gives the printed page (A1203) | WP-02 ¶52 and ¶78; linked *Law* cells; R20 and R23 page lists; open items 8 and 13 | None |
+| Walkthrough | Resolved | Stage 1: WP-02 disposal schedule; stage 4: WP-09 | WP-02 review check names asset, proceeds and carrying amount |
+
+### M11.2 Reviewer's final checks on the saved Draft 6
+
+Run on the saved file (SHA-256 7bde6e0af6970d42e9e36d8e24bd4135e67e64cbb6e28a893cf449cab32b06e7), 10 December 2026:
+
+| Trace | Steps found | Arithmetic | Result |
+|---|---|---|---|
+| 30 vehicle-disposal gain | §0 index; WP-02 row and disposal-schedule fields; WP-03 line; WP-06 caption; WP-08 row and 1,030 + T check; WP-09 row, recording entity, signed ownership; WP-10 gain and bank-agreed proceeds; WP-16 log and "dry run" rule (13 of 13) | 140 + 40 + 30 + 100 = 310; 1,060 − 30 = 1,030 | Pass; T, recording entity and proceeds stay open |
+| 45 inventory write-down | WP-02 row and "45 to WP-05"; WP-05 row, roll-forward, gross review; WP-16 row 4 (6 of 6); open item 4 | – | Pass; gross or net stays open |
+| Four cash movements | WP-10 rows for 395, 135, 40 and 300; movement row; 300 listed; exchange effect; WP-16 row 7 (8 of 8) | 395 − 135 − 40 = 220; 135 + 40 = 175; 220 + 175 − 395 = 0; 1,665 − 1,510 = 155 = 410 − 255 | Pass |
+| First-quarter package | WP-14 form, statements and periods, selected notes, owners, EPS, headings, ¶C5, policy, MPMs, first-year sentence, dry run; WP-16 row 9 (14 of 14) | – | Pass |
+
+Body word count: 3,999. All five acceptance checks pass; 69 paragraph anchors resolve.
+
+### M11.3 Word version
+
+`manual/ifrs18-manual.docx` was built from the approved Markdown with pandoc 3.1.3 and docx-js (A4, Arial, body 11 pt, tables 8.5 pt, header rows repeated, a page break before "Could not verify", references as a hanging list). It passed the Office XML validation and renders as 14 pages. Compared with the Markdown, programmatically:
+
+| Element | Markdown | Word | Result |
+|---|---|---|---|
+| Tables (excluding references) | 15 | 15 | Identical, cell for cell |
+| Numeric tokens | 999 (255 distinct) | 999 | Same values and counts |
+| External citation links | 153 | 153, plus 22 reference URLs: 175 hyperlinks | Same labels and targets |
+| Relative links (CFO paper; course brief) | 12 | 12 as plain text | Full titles, version and pages in references P and R6 |
+| References | 24 | 24 | Same |
+| Working-paper headings | 15 | 15 | Same |
+| List items | 49 | 49 | Same |
+
+The page images were checked: no column header splits mid-word after the final width adjustments, and long tables break between rows with the header repeated.

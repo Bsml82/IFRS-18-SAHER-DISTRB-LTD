@@ -305,17 +305,18 @@ Tick each line after opening the source and confirming the point.
 
 # Part 2. Finance team transition manual (`manual/ifrs18-manual.md`)
 
-Added for Draft 1 of the manual, 9 December 2026. Part 1 above remains the register for the CFO paper. The manual reuses the paper's reference numbers R1–R19 and adds R20–R22. The verification levels are those defined at the top of this register.
+Updated for Draft 2 of the manual, dated 9 December 2026; checks run on 9–10 December 2026. Part 1 above remains the register for the CFO paper. The manual reuses the paper's reference numbers R1–R19 and adds R20–R25. The verification levels are those defined at the top of this register.
 
 ## M1. Baseline
 
 | Item | Value |
 |---|---|
-| Paper read | `paper/ifrs18-paper.md` at commit 30c4bed ("Final Paper Version", 9 December 2026), equal to `origin/main` |
+| Paper read | `paper/ifrs18-paper.md` at commit 30c4bed ("Final Paper Version", 9 December 2026) |
 | SHA-256 of the paper | 041c2377265396d41ed5f4579651c86767a2a5484e1943087b8d278d67131acf |
 | Word export | `paper/ifrs18-paper.docx`, SHA-256 da01a4f504fc4a2320e0e13dc4eade5b058ccc253a39f1c7e83f944bfdf3fa50 |
+| Manual Draft 1 | Commit 8e4b2eb |
 | Company facts | Assignment brief, version 1.3, pp. 6–7 (R6) |
-| Manual requirements | Assignment brief, p. 8; your four-part brief for the manual |
+| Manual requirements | Assignment brief, p. 8; `briefs/02-Finance-Manual-Brief.md` |
 
 ## M2. Sources the manual cites
 
@@ -324,7 +325,7 @@ Added for Draft 1 of the manual, 9 December 2026. Part 1 above remains the regis
 | P | The final CFO paper | Figures, judgements, decision-table owners and dates, open facts | Direct (text) |
 | R1 | IFRS 18 | Every IFRS 18 rule in the procedures | Direct (text): PDF (file 1) and saved page `ifrs18X.html` |
 | R2 | IAS 7 | WP-10, WP-14 | Direct (print); anchors checked in `ias7.html` |
-| R3 | IAS 34 | Controller decision, WP-14 | Direct (text) from `ias34.html`; print as before |
+| R3 | IAS 34 | Controller decision, WP-14 | Direct (text) from `ias34.html` |
 | R4 | S.R.O. 2444(I)/2025 | Adoption; early application | Direct (text) |
 | R6 | Assignment brief | Company facts | Direct (text) |
 | R8 | Agenda Paper 12A, Appendix G | WP-07 | Direct (text) |
@@ -335,43 +336,52 @@ Added for Draft 1 of the manual, 9 December 2026. Part 1 above remains the regis
 | R16 | IAS 7 Illustrative Examples, Example A | WP-10 layout | Direct (print) |
 | R17 | IAS 34 Illustrative Examples, A2 | WP-14 periods | Direct (print) |
 | R18 | IFRS 18 Illustrative Examples, Note 1 and IE8 | WP-05 and WP-08 layouts | Direct (text) |
-| R19 | IAS 8 ¶30–31 | WP-13; glossary | Direct (text), file 27, printed p. A1203 |
-| R20 | The Companies Act, 2017, updated 18 August 2022 (SECP) | Legal deadlines | Fetch |
+| R19 | IAS 8 ¶30–31 | WP-13; Controller decision; glossary | Direct (text), file 27, printed p. A1203 |
+| R20 | The Companies Act, 2017, updated 18 August 2022 (SECP) | Legal deadlines and notices | Direct (text), `Sources/28 - The-Company-Act-2017-updated-18.8.2022.pdf` (418 pp.) |
 | R21 | IFRS Foundation work plan page: Management-defined Performance Measures—Public Communications | Status at 9 December 2026 | Fetch |
 | R22 | IFRS Foundation work plan page: Presentation of Taxes or Other Charges that Are Not Tax Expense or Tax Income Applying IAS 12 | Status at 9 December 2026 | Fetch |
+| R23 | PSX Regulations (Rule Book), updated 23 September 2026 | Exchange notices, closed period, AGM extension, corporate briefing session | Direct (text) for your copy updated 9 February 2026 (`Sources/29 - PSX-Regulations-February-09-2026-new.pdf`); Fetch for the 23 September 2026 version cited |
+| R24 | SECP, Laws: Acts | Amendment check | Fetch |
+| R25 | SECP press release, 11 June 2026 | Amendment check | Fetch |
 
 Not cited: R5 (ICAP's report), R7, R9, R11 and R15. The manual makes no statement about ICAP's recommendation.
 
 ## M3. Claims new to the manual
 
+PDF pages are pages of your saved files; printed pages are the page numbers printed on them.
+
 | # | Claim | Manual section | Source and pinpoint | Level | What was verified |
 |---|---|---|---|---|---|
-| M3.1 | A listed company holds its AGM within 120 days after the year end; the Commission may extend by up to 30 days | §1 | R20, s. 132(1), printed p. 80 | Fetch | Wording of s. 132(1) and its proviso, read from SECP's PDF of the Act as updated to 18 August 2022 |
-| M3.2 | Financial statements are laid within 120 days after the year end | §1 | R20, s. 223(2), printed p. 128 | Fetch | Time limit; Commission may extend by up to 30 days for a listed company |
-| M3.3 | A listed company files its adopted statements with the registrar within 30 days of the AGM | §1 | R20, s. 233(1), printed p. 134 | Fetch | Time limit for listed companies (15 days for others) |
-| M3.4 | Quarterly statements are due within 30 days of the first and third quarter ends and 60 days of the second; the half-year figures receive the auditor's limited scope review; transmission to the Commission, exchange and registrar within the same period | §1; WP-14 | R20, s. 237(1)–(2), printed p. 135 | Fetch | Each time limit and the review requirement. SECP's guidance page on annual financial statements (https://www.secp.gov.pk/company-formation/running-a-company/accounts/, no date shown) states the same limits |
-| M3.5 | IAS 34 sets interim content; it has no requirement to mention a Standard issued but not yet applied | §1, Controller decision | R3 ¶1, ¶10, ¶15, ¶16A, ¶28, ¶61 | Direct (text) | Read in the saved `ias34.html`; the phrase "not yet effective" does not occur in the Standard |
-| M3.6 | Cash and cash equivalents in the statement of cash flows are reconciled to the statement of financial position | WP-10 | R2 ¶45 | Direct (text) | Read in the saved `ias7.html` |
-| M3.7 | Additional line items and subtotals must meet ¶24 | WP-06 | R1 ¶24 | Direct (text) | Read in `ifrs18X.html` |
-| M3.8 | Tax effects of MPM reconciling items use the statutory rate, a reasonable pro rata allocation or a more appropriate method | WP-09 | R1 ¶B141 | Direct (text) | Read in `ifrs18X.html` |
-| M3.9 | Labels and descriptions of MPMs | WP-08 | R1 ¶B134 | Direct (text) | Read in `ifrs18X.html` |
-| M3.10 | Depreciation in the by-nature note includes amounts under IFRS 16 ¶53(a) | WP-05 | R1 ¶83(a)(i) | Direct (text) | Read in `ifrs18X.html`; the manual therefore asks for the register "including right-of-use assets" |
-| M3.11 | At 9 December 2026 the IASB had not published an outcome on the public communications agenda decision | WP-07; Could not verify, item 8 | R21 | Fetch | The page says the Committee concluded in November 2026 and the IASB will consider the decision at its December 2026 meeting; no outcome or addendum shown. A search found no IASB Update for December 2026, and https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-december-2026/ returned an error |
-| M3.12 | At 9 December 2026 the exposure draft on taxes that are not IAS 12 income taxes had not been published | Could not verify, item 8 | R22 | Fetch | The page gives the next milestone as an exposure draft expected in Q4 2026; latest dated item 23 September 2026 |
+| M3.1 | AGM within 120 days after the year end; the Commission may extend by up to 30 days for a listed company | §1 | R20 s. 132(1), printed pp. 80–81 (PDF pp. 106–107) | Direct (text) | Wording of s. 132(1) and its proviso |
+| M3.2 | AGM notice at least 21 days before the meeting; for a listed company also sent to the Commission and published in English and Urdu newspapers | §1 | R20 s. 132(3), printed p. 81 | Direct (text) | Wording of s. 132(3) and its proviso; the manual states only the 21 days |
+| M3.3 | Statements laid within 120 days after the year end, extendable by up to 30 days | §1 | R20 s. 223(2), printed p. 128 (PDF p. 154) | Direct (text) | Wording and proviso |
+| M3.4 | Statements sent to members at least 21 days before the AGM; a listed company sends them at the same time to the Commission, registrar and securities exchange and posts them on its website | §1 | R20 s. 223(6)–(7), printed pp. 128–129 | Direct (text) | Wording of both subsections |
+| M3.5 | A listed company files adopted statements with the registrar within 30 days of the AGM | §1 | R20 s. 233(1), printed p. 134 (PDF p. 160) | Direct (text) | Time limit for listed companies |
+| M3.6 | Quarterly statements within 30 days of the first and third quarter ends and 60 days of the second, the half-year receiving the auditor's limited scope review; transmission to the Commission, exchange and registrar within the same period | §1; WP-14 | R20 s. 237(1)–(2), printed pp. 135–136 (PDF pp. 161–162) | Direct (text) | Each limit and the review requirement. A further proviso lets the Commission extend first-quarter filing by up to 30 days where the s. 223 period was extended; Draft 2 no longer states it, to save words, and the Company Secretary covers extensions |
+| M3.7 | No amendment to the Companies Act 2017 after the 18 August 2022 consolidation | Could not verify, item 11 | R24; R25 | Fetch | SECP's Acts page lists the Companies (Amendment) Act 2021 and the 18 August 2022 consolidation, then only Schedule changes. The 11 June 2026 press release says SECP submitted draft amendments to the Finance Division; it does not mention these sections. The saved Act's footnotes show the 2021 Act already incorporated |
+| M3.8 | PSX notices: price-sensitive information to the Commission and PSX first (5.6.1(a)); closed period before results (5.6.4 proviso); annual report to PSX 21 days before the AGM (5.6.9(a)); AGM extension letter within 48 hours (5.7.1(b)); corporate briefing session within 30 days of the AGM, presentation published a day ahead (5.7A.1, 5.7A.3(c)); board meeting on the accounts notified a week ahead (5.9.2) | §1; WP-07 | R23, pp. 54–59 of 196 (23 September 2026 version); pp. 53–58 in the 9 February 2026 copy | Direct (text) for the February copy; Fetch for September | Each clause read in your February copy (PDF pp. 77–82). A fetch read of the September 2026 version found the same requirements, each one page later |
+| M3.9 | A condensed interim report has no requirement to mention a Standard not yet applied; a complete set includes other Standards' disclosures, so IAS 8 ¶30–31 applies | §1, Controller decision | R3 ¶7, ¶9, ¶10, ¶15, ¶16A, ¶23, ¶25; R19 ¶30–31 | Direct (text) | ¶7: complete interim statements include the disclosures other IFRSs require. ¶9: form and content follow IFRS 18 for a complete set. ¶23 and ¶25: materiality judged on interim data. The phrases "not yet effective" and "issued but" do not occur in IAS 34. The case does not say which form Saher uses (open item 13) |
+| M3.10 | Cash and cash equivalents agree to the statement of financial position | WP-10 | R2 ¶45 | Direct (text) | Read in `ias7.html` |
+| M3.11 | Additional line items and subtotals must meet ¶24 | WP-06 | R1 ¶24 | Direct (text) | Read in `ifrs18X.html` |
+| M3.12 | Tax effects of MPM reconciling items: statutory rate, reasonable pro rata allocation or a more appropriate method | WP-09 | R1 ¶B141 | Direct (text) | Read in `ifrs18X.html` |
+| M3.13 | Labels and descriptions of MPMs | WP-08 | R1 ¶B134 | Direct (text) | Read in `ifrs18X.html` |
+| M3.14 | Depreciation in the by-nature note includes amounts under IFRS 16 ¶53(a) | WP-05 | R1 ¶83(a)(i) | Direct (text) | Hence "with right-of-use assets" in WP-05 |
+| M3.15 | No IASB outcome on the public communications agenda decision at 9 December 2026 | WP-07; Could not verify, item 8 | R21 | Fetch | Checked on 9 and again on 10 December 2026 (UTC): the page still says the IASB "will consider" the decision at its December 2026 meeting, with no outcome or addendum. The IASB Update December 2026 address returned an error both times, and searches found no such Update |
+| M3.16 | No exposure draft on taxes that are not IAS 12 income taxes at 9 December 2026 | Could not verify, item 8 | R22 | Fetch | The page gives the exposure draft as the next milestone, expected Q4 2026; latest dated item 23 September 2026 |
 
 ## M4. Statutory dates computed for Saher
 
-Each date is the period end plus the statutory number of days (M3.1–M3.4). Day-count convention, weekends, holidays and extensions: Company Secretary to confirm.
+Each date is the period end plus the statutory number of days (M3.1, M3.3, M3.6). Weekend and holiday treatment, the day count and any extension: Company Secretary to confirm.
 
 | Report | Period end | Limit | Computed date |
 |---|---|---|---|
 | Half-year, IAS 1 | 31 December 2026 | 60 days, s. 237(1) | 1 March 2027 |
 | Third quarter, IAS 1 | 31 March 2027 | 30 days, s. 237(1) | 30 April 2027 |
 | FY2027 statements laid at AGM | 30 June 2027 | 120 days, s. 132(1), s. 223(2) | 28 October 2027 |
-| First IFRS 18 quarter | 30 September 2027 | 30 days, s. 237(1) | 30 October 2027 (Saturday) |
+| First IFRS 18 quarter | 30 September 2027 | 30 days, s. 237(1) | 30 October 2027, a Saturday: Company Secretary to confirm |
 | Half-year | 31 December 2027 | 60 days, s. 237(1) | 29 February 2028 |
-| Third quarter | 31 March 2028 | 30 days, s. 237(1) | 30 April 2028 (Sunday) |
-| FY2028 statements laid at AGM | 30 June 2028 | 120 days, s. 132(1), s. 223(2) | 28 October 2028 (Saturday) |
+| Third quarter | 31 March 2028 | 30 days, s. 237(1) | 30 April 2028, a Sunday: Company Secretary to confirm |
+| FY2028 statements laid at AGM | 30 June 2028 | 120 days, s. 132(1), s. 223(2) | 28 October 2028, a Saturday: Company Secretary to confirm |
 
 ## M5. Paper-to-manual reconciliation
 
@@ -386,21 +396,38 @@ Each date is the period end plus the statutory number of days (M3.1–M3.4). Day
 | Decision-table owners and dates | Rows 1–9 | WP-00 to WP-15 keep each owner and date | Agrees |
 | Pre-adoption note | Known or reasonably estimable effect, IAS 8 ¶30–31 | Same (WP-13) | Agrees |
 | Workers' funds and employee benefits | 70 provisional in operating; 1,150 supplied; fund treatment open | Same; workers' fund adjustment left blank (WP-05) | Agrees, as you directed |
+| Interim statements | ¶C4–C5 applied, which presumes condensed statements | Same presumption; the Controller decision covers a complete set | Agrees; the form is open item 13 |
 | Open facts | Items 1–10 | Items 1–10, same headings | Agrees |
 | Paper item 11, live links | About the paper's own links | Not carried; the manual's anchors are recorded in M6 | Reconciled difference |
-| Status date | 8 December 2026 | 9 December 2026; both IASB items unchanged (M3.11–M3.12) | Reconciled difference |
-| New in the manual | – | Legal dates (item 11); sources read through a summarising tool (item 12); proposed roles for GL, fixed assets, inventory, payroll and the Company Secretary; internal dates for WP-02 and WP-03 approved by you | Additions, no conflict |
+| Status date | 8 December 2026 | 9 December 2026; both IASB items unchanged (M3.15–M3.16) | Reconciled difference |
+| PSX corporate briefing session | Not mentioned; the paper assumes written slides distributed publicly | WP-07 lists the briefing presentation PSX requires to be published (M3.8) | Supports the paper's assumption; no conflict |
+| New in the manual | – | Legal and PSX dates; risk-and-control table; templates; proposed roles; open items 11–13 | Additions, no conflict |
 
 ## M6. Paragraph anchors in the manual's links
 
-Tested on 9 December 2026 against your saved pages `ifrs18X.html`, `ias7.html`, `ias34.html` and `ifrs18-ie.html`.
+Tested on 10 December 2026 (UTC) against your saved pages `ifrs18X.html`, `ias7.html`, `ias34.html` and `ifrs18-ie.html`.
 
 | Link type | Count | Result |
 |---|---:|---|
-| IFRS 18, IAS 7, IAS 34 and IFRS 18 IE paragraph anchors | 62 | Each exists as an element id, and each element begins with the cited paragraph number |
-| New anchors, not in the paper | 5 | `IFRS18_24`, `IFRS18_B134`, `IAS07_45`, `IAS34_15`, `IAS34_28`: all pass |
-| PDF page fragments | 6 | R6 pp. 6–7 (repository copy), R8 p. 32, R12 p. 129, R13 p. 9, R14 p. 92: as verified for the paper |
-| No fragment | 10 | R4, R10, R16, R17, R19, R20, R21, R22: the label gives the section, paragraph or item |
-| Relative links | 2 | `../paper/ifrs18-paper.md` and the assignment brief: both targets exist in the repository |
+| IFRS 18, IAS 7, IAS 34 and IFRS 18 IE paragraph anchors | 65 | Each exists as an element id, and each element begins with the cited paragraph number |
+| New in Draft 2 | 4 | `IAS34_7`, `IAS34_9`, `IAS34_23`, `IAS34_25`: all pass. `IAS34_28` is no longer cited |
+| PDF page fragments | 6 | R6 pp. 6–7 (repository copy), R8 p. 32, R12 p. 129, R13 p. 9, R14 p. 92 |
+| No fragment | 11 | R4, R10, R16, R17, R19, R20, R21, R22, R23, R24, R25: the label gives the section, clause, paragraph or item |
+| Relative links | 2 | `../paper/ifrs18-paper.md` and the assignment brief: both targets exist |
 
 The live site was not opened from here; your live check of three IFRS 18 links is in section K of Part 1.
+
+## M7. Changes between manual Draft 1 and Draft 2
+
+| Passage | Draft 1 | Draft 2 | Evidence |
+|---|---|---|---|
+| §0 | Roles list | Risk-and-control table: five risks, each with WP, owner, reviewer's check, evidence and escalation trigger; roles now named in each WP | Your instruction 1 |
+| §1 timetable | Weekend dates flagged "(Sat)" or "(Sun)" | Each weekend date marked "Company Secretary to confirm"; quarterly status row moved to WP-07 and WP-09 | Your instruction 2 |
+| §1 notes | AGM extension and registrar filing | Adds PSX extension letter, board meeting notice, closed period, first release, annual report and AGM notice 21 days ahead, corporate briefing session | M3.2, M3.4, M3.8 |
+| §1 Controller decision | No IAS 34 requirement | Answer depends on condensed or complete statements; materiality judged on interim data | M3.9; your instruction 3 |
+| WP-06, WP-07, WP-09, WP-12 | Column lists | Fill-in templates; WP-07 lists the corporate briefing presentation | Your instruction 1 |
+| WP-04 | Period table | One sentence naming the same periods | Word count |
+| WP-11 | Own escalation step | Points to the risk table | Word count |
+| Could not verify | 12 items | 13 items: item 11 now records the direct read of the Act and the amendment check; item 12 the sources read through a summarising tool; item 13 the form of interim statements | M3.7–M3.9 |
+| References | R20–R22 | R20 updated with pages; R23–R25 added | M2 |
+| Body word count | 3,858 | 3,996 | Same counting rule |

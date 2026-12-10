@@ -702,3 +702,13 @@ Requested by Nasir Abbas: period and unit labels on slide 9, L and R defined bes
 | 15 | Amounts in the Head of Tax and Head of Financial Reporting cards carry Rs million |
 
 Rerun on the saved Draft 2: Office XML validation passes; 15 slides render; 415 numeric tokens trace to the paper or manual except the two slide 8 chart segment values; 21 dates and 187 paragraph pinpoints trace; all 45 paragraph anchors resolve in the saved copies; the spoken script is 1,372 words, 10:33 at 130 words a minute, within the 15:00 plan.
+
+## D7. Rehearsal and approval (10 December 2026)
+
+| Item | Record |
+|---|---|
+| Rehearsal | Nasir Abbas rehearsed the deck in Microsoft PowerPoint on 10 December 2026 |
+| Rehearsal time | Not yet recorded: the time was not supplied (the approval message carried the placeholder "[actual time]"). To be entered by Nasir Abbas: ____ minutes ____ seconds |
+| Slide 9 | Readable in PowerPoint, per the rehearsal |
+| Approval | Deck approved as final by Nasir Abbas on 10 December 2026 |
+| Final change | "Draft 2" removed from the cover's source line (slide 1). No other slide, figure, decision wording or speaker note changed; the file passes the Office XML validation and renders as 15 slides |

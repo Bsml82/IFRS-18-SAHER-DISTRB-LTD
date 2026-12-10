@@ -645,3 +645,43 @@ Body word count: 3,999. All five acceptance checks pass; 69 paragraph anchors re
 | List items | 49 | 49 | Same |
 
 The page images were checked: no column header splits mid-word after the final width adjustments, and long tables break between rows with the header repeated.
+
+# Part 3. Audit-committee deck (`deck/ifrs18-audit-committee.pptx`)
+
+## D1. Baseline
+
+Built on 10 December 2026 under brief 3, saved verbatim as `briefs/03-Audit-Committee-Deck-Brief.md` (SHA-256 b0d0badb14a007b23c92d9990a13b5ea1e520bd1ab9d8c31ba8363cb43b1995c). Inputs: the CFO paper as issued on 8 December 2026 (commit 30c4bed; Markdown SHA-256 041c2377…) and manual Draft 6 of 10 December 2026 (commit 1e991e3; Markdown SHA-256 7bde6e0a…). Approved by Nasir Abbas on 10 December 2026: the 15-slide outline; decision wording D1–D6; meeting date "December 2026", exact date for the Company Secretary to confirm; the CFO presents, supported by the Financial Controller; D6 kept as a proposed reporting arrangement for the committee to endorse.
+
+## D2. Sources the deck cites
+
+The deck cites only sources already recorded in Parts 1 and 2, plus the paper, the manual and the course brief in the public repository, with links pinned to commits 30c4bed (paper) and 1e991e3 (manual, course brief). Every source label on a slide carries its paragraph or page; full addresses are in the speaker notes.
+
+| Check | Result |
+|---|---|
+| Paragraph anchors (44 distinct) | All 44 were already used in the paper or manual; retested against the saved copies in `Sources/` (ifrs18X.html, ias7.html, ias34.html): 44 resolve |
+| Repository files at the pinned commits | Paper, manual and course brief returned HTTP 200 from raw.githubusercontent.com; the manual's SHA-256 matches. GitHub's page view itself could not be fetched (fetch-service rate limit) |
+| Course brief link | Opens GitHub's PDF view at page 1; the label gives the page (p. 6 or pp. 6–7) |
+| IAS 8 link | Opens the top of the page; the label gives printed p. A1203, as in the paper |
+
+## D3. Live rechecks for the deck, 10 December 2026
+
+| Item | Checked | Result | Effect on the deck |
+|---|---|---|---|
+| IASB decision on the agenda decision Management-defined Performance Measures—Public Communications (IASB meeting item 12, 9 December 2026) | IFRS project page (stored copy of 9 December 2026, 23:43 UTC); the IASB Update December 2026 address; a web search | No published IASB outcome located; the December Update address returned an error | Slides 9 (notes) and 15 say no published outcome was located at 10 December 2026 |
+| Companies (Amendment) Bill, 2026 | National Assembly government bills passed (to item 129, 10 December 2026); Acts list (now to Act No. LIX of 2026) | Neither lists the bill or a Companies (Amendment) Act. Senate and Gazette not checked | No date changed (slides 4, 12 and 15). The manual's record of the Acts list "to Act LVIII" is superseded by this check; its conclusion is unchanged |
+
+## D4. Figures, dates, pinpoints and wording traced to the paper and manual
+
+| Check | Result |
+|---|---|
+| Numeric tokens on the slides (text, tables, chart labels and data) | 409; all appear in the paper or manual except the two segment values that draw the slide 8 chart (1,965 / 410 − 4.0 = 0.7927; 2,145 / 410 − 4.0 = 1.2317) and a working-paper number |
+| Dates on the slides and in the notes | 21 distinct; all appear in the paper or manual |
+| Paragraph pinpoints on the slides and in the notes | 183; all appear in the paper or manual, ranges expanded (one source label narrowed from ¶B65–B68 to ¶B65 and ¶B67–B68 to match the paper) |
+| Decision wording | D1–D6 on slide 2, and in slide 14's notes, match the approved wording |
+| Year labels | "FY2026 worked example", "FY2027 comparative year" and "FY2028 first IFRS 18 year" (slide 4); each financial exhibit states its year and Rs million |
+| Description of Saher | No slide or note describes Saher as fictional |
+| Interim-form decision (manual §1) | Slide 15 dates it before the half-year report due 1 March 2027, because WP-00 lists the §1 decision as that report's input |
+
+## D5. Deck checks
+
+The file passes the Office XML validation, opens in python-pptx, and renders in LibreOffice as 15 slides at 13.33 × 7.5 inches. Microsoft PowerPoint was not available to this session; the LibreOffice render was used for the slideshow check. Smallest visible text: 10 pt (footer, circled numbers); source lines 11 pt; decision wording 13 pt; table figures 12–12.5 pt. Timing: slide slots total 15:00; the spoken script is 1,357 words, 10:26 at 130 words a minute, leaving 8–35 seconds a slide for members to read exhibits; 5:00 is kept for questions and decisions. Notes on slides 3 and 11 say how to shorten if the meeting runs late.
